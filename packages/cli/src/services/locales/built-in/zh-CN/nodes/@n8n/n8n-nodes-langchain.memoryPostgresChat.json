@@ -1,0 +1,21 @@
+{
+	"header": {
+		"description": "将聊天历史存储在 Postgres 表中。",
+		"displayName": "Postgres 聊天内存"
+	},
+	"nodeView": {
+		"contextWindowLength.displayName": "上下文窗口长度",
+		"contextWindowLength.hint": "模型接收多少次过往交互作为上下文",
+		"notice.displayName": "此节点必须连接到 AI 代理。<a data-action='openSelectiveNodeCreator' data-action-parameter-creatorview='AI'>插入一个</a>",
+		"scopedSessionHintNotice.displayName": "会话仅自动限定在此内存节点内。要在不同内存节点之间共享会话，请将“会话 ID”切换为“在下方定义”，并在每个节点中使用相同的键。",
+		"sessionIdType.displayName": "会话 ID",
+		"sessionIdType.options.customKey.description": "使用表达式引用之前节点中的数据，或输入静态文本",
+		"sessionIdType.options.customKey.displayName": "在下方定义",
+		"sessionIdType.options.fromInput.description": "查找来自直接连接的聊天触发器的名为 'sessionId' 的输入字段",
+		"sessionIdType.options.fromInput.displayName": "已连接的 Chat Trigger 节点",
+		"sessionKey.description": "用于在内存中存储会话 ID 的键",
+		"tableName.description": "用于存储聊天历史的表名。如果表不存在，将会创建。",
+		"tableName.displayName": "表名",
+		"sessionKey.displayName": "密钥"
+	}
+}

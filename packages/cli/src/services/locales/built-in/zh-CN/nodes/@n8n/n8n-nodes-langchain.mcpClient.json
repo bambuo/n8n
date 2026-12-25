@@ -1,0 +1,41 @@
+{
+	"header": {
+		"description": "独立 MCP 客户端",
+		"displayName": "MCP 客户端"
+	},
+	"nodeView": {
+		"authentication.description": "与端点进行身份验证的方式",
+		"authentication.displayName": "身份验证",
+		"authentication.options.bearerAuth.displayName": "Bearer 认证",
+		"authentication.options.headerAuth.displayName": "Header 认证",
+		"authentication.options.mcpOAuth2Api.displayName": "MCP OAuth2",
+		"authentication.options.multipleHeadersAuth.displayName": "多 Header 认证",
+		"authentication.options.none.displayName": "无",
+		"authentication.options.oAuth2Api.description": "使用通用 OAuth2 API 凭据。它没有 Resource URL 字段。如果您的服务器需要该字段，请使用 MCP OAuth2。",
+		"authentication.options.oAuth2Api.displayName": "通用 OAuth2 API",
+		"credentials.displayName": "凭据",
+		"endpointUrl.description": "要连接的 MCP 服务器 URL",
+		"endpointUrl.displayName": "MCP 端点 URL",
+		"endpointUrl.placeholder": "例如 https://my-mcp-server.ai/mcp",
+		"inputMode.displayName": "输入模式",
+		"inputMode.options.json.description": "将输入数据指定为 JSON 对象",
+		"inputMode.options.json.displayName": "JSON",
+		"inputMode.options.manual.description": "手动为每个工具参数指定输入数据",
+		"inputMode.options.manual.displayName": "手动",
+		"jsonInput.displayName": "JSON",
+		"options.description": "要添加的附加选项",
+		"options.displayName": "选项",
+		"options.options.convertToBinary.description": "是否将图像和音频转换为二进制数据。如果为 false，图像和音频将以 base64 编码字符串的形式返回。",
+		"options.options.convertToBinary.displayName": "转换为二进制",
+		"options.options.timeout.description": "等待工具调用完成的毫秒数",
+		"options.options.timeout.displayName": "超时",
+		"options.placeholder": "添加选项",
+		"parameters.displayName": "参数",
+		"serverTransport.description": "端点使用的传输方式",
+		"serverTransport.displayName": "服务器传输",
+		"serverTransport.options.httpStreamable.displayName": "HTTP 流式传输",
+		"serverTransport.options.sse.displayName": "服务器发送事件（已弃用）",
+		"tool.description": "要使用的工具",
+		"tool.displayName": "工具"
+	}
+}

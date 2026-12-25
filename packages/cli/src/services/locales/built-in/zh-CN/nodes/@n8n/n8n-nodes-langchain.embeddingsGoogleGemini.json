@@ -1,0 +1,11 @@
+{
+	"header": {
+		"description": "使用 Google Gemini Embeddings",
+		"displayName": "Embeddings Google Gemini"
+	},
+	"nodeView": {
+		"modelName.description": "将用于生成嵌入的模型。<a href=\"https://developers.generativeai.google/api/rest/generativelanguage/models/list\">了解更多</a>。",
+		"modelName.displayName": "模型",
+		"notice.displayName": "每个模型用于嵌入的维度密度不同。请确保为您的向量存储使用相同的维度。默认模型使用 768 维嵌入。"
+	}
+}

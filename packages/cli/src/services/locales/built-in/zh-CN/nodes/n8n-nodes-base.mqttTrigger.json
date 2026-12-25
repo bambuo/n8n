@@ -1,0 +1,18 @@
+{
+	"header": {
+		"description": "监听 MQTT 事件",
+		"displayName": "MQTT 触发器"
+	},
+	"nodeView": {
+		"options.displayName": "选项",
+		"options.options.jsonParseBody.description": "是否尝试将消息解析为对象",
+		"options.options.jsonParseBody.displayName": "JSON 解析正文",
+		"options.options.onlyMessage.description": "是否仅返回消息属性",
+		"options.options.onlyMessage.displayName": "仅消息",
+		"options.options.parallelProcessing.description": "是并行处理消息还是保持消息顺序",
+		"options.options.parallelProcessing.displayName": "并行处理",
+		"options.placeholder": "添加选项",
+		"topics.description": "要订阅的主题，可用逗号定义多个。支持通配符（+ 表示单层级，# 表示多层级）。默认所有订阅使用 QoS=0。要设置不同的 QoS，请在主题后加上冒号和所需 QoS。例如：topicA:1,topicB:2",
+		"topics.displayName": "主题"
+	}
+}

@@ -1,0 +1,22 @@
+{
+	"header": {
+		"description": "使用来自 build.nvidia.com 的 NVIDIA NeMo Retriever 嵌入模型或自托管的 NIM",
+		"displayName": "NVIDIA Nemotron Embeddings"
+	},
+	"nodeView": {
+		"model.description": "NeMo Retriever 嵌入模型。请从列表中选择，或为自托管的 NIM 指定 ID。input_type 会自动设置（索引时为 passage，搜索时为 query）。<a href=\"https://build.nvidia.com/models\">了解更多</a>。",
+		"model.displayName": "模型",
+		"notice.displayName": "此节点必须连接到向量存储。<a data-action='openSelectiveNodeCreator' data-action-parameter-connectiontype='ai_vectorStore'>插入一个</a>",
+		"options.description": "要添加的附加选项",
+		"options.displayName": "选项",
+		"options.options.batchSize.description": "每次请求中发送的最大文档数",
+		"options.options.batchSize.displayName": "批大小",
+		"options.options.dimensions.description": "输出嵌入应具有的维度数。仅支持具有动态（Matryoshka）嵌入的模型；留空以使用模型默认值。",
+		"options.options.dimensions.displayName": "维度",
+		"options.options.stripNewLines.description": "是否从输入文本中去除换行符",
+		"options.options.stripNewLines.displayName": "去除换行符",
+		"options.options.timeout.description": "请求允许的最长时间（秒）。设置为 -1 表示不超时。",
+		"options.options.timeout.displayName": "超时",
+		"options.placeholder": "添加选项"
+	}
+}

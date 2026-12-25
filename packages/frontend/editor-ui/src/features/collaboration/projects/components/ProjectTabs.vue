@@ -124,12 +124,15 @@ const options = computed<Array<TabOptions<string>>>(() => {
 	if (props.additionalTabs?.length) {
 		const processedAdditionalTabs = processDynamicTabs(props.additionalTabs, projectId.value);
 		for (const processed of processedAdditionalTabs) {
-			const { insertAfter, ...tab } = processed;
+			const { insertAfter, labelKey, ...tab } = processed;
+			const resolvedTab = labelKey
+				? { ...tab, label: locale.baseText(labelKey as BaseTextKey) }
+				: tab;
 			const anchorIndex = insertAfter ? tabs.findIndex((t) => t.value === insertAfter) : -1;
 			if (anchorIndex !== -1) {
-				tabs.splice(anchorIndex + 1, 0, tab);
+				tabs.splice(anchorIndex + 1, 0, resolvedTab);
 			} else {
-				tabs.push(tab);
+				tabs.push(resolvedTab);
 			}
 		}
 	}

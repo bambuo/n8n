@@ -1,0 +1,22 @@
+{
+	"header": {
+		"description": "通过 webhook 处理 WooCommerce 事件",
+		"displayName": "WooCommerce 触发器"
+	},
+	"nodeView": {
+		"event.description": "确定 webhook 针对哪些资源事件触发",
+		"event.displayName": "事件",
+		"event.options.coupon.created.displayName": "coupon.created",
+		"event.options.coupon.deleted.displayName": "coupon.deleted",
+		"event.options.coupon.updated.displayName": "coupon.updated",
+		"event.options.customer.created.displayName": "customer.created",
+		"event.options.customer.deleted.displayName": "customer.deleted",
+		"event.options.customer.updated.displayName": "customer.updated",
+		"event.options.order.created.displayName": "order.created",
+		"event.options.order.deleted.displayName": "order.deleted",
+		"event.options.order.updated.displayName": "order.updated",
+		"event.options.product.created.displayName": "product.created",
+		"event.options.product.deleted.displayName": "product.deleted",
+		"event.options.product.updated.displayName": "product.updated"
+	}
+}

@@ -1,0 +1,19 @@
+{
+	"header": {
+		"description": "通过 webhook 处理 Wise 事件",
+		"displayName": "Wise 触发器"
+	},
+	"nodeView": {
+		"event.displayName": "事件",
+		"event.options.balanceCredit.description": "每次余额账户入账时触发",
+		"event.options.balanceCredit.displayName": "余额入账",
+		"event.options.balanceUpdate.description": "每次余额账户入账或扣款时触发",
+		"event.options.balanceUpdate.displayName": "余额更新",
+		"event.options.tranferStateChange.description": "每次转账状态更新时触发",
+		"event.options.tranferStateChange.displayName": "转账状态已更改",
+		"event.options.transferActiveCases.description": "每次转账的活跃案例列表更新时触发",
+		"event.options.transferActiveCases.displayName": "转移活跃案例",
+		"profileId.description": "从列表中选择，或使用<a href=\"https://docs.n8n.io/code/expressions/\">表达式</a>指定 ID",
+		"profileId.displayName": "个人资料名称或 ID"
+	}
+}

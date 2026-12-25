@@ -109,4 +109,14 @@ describe('locale', () => {
 			expect(hasText('does.not.exist')).toBe(false);
 		});
 	});
+
+	describe('use()', () => {
+		it('loads the bundled Chinese catalog', async () => {
+			const { use, getTexts } = await loadLocale();
+
+			await use('zh-CN');
+
+			expect(getTexts()['generic.cancel']).toBe('取消');
+		});
+	});
 });

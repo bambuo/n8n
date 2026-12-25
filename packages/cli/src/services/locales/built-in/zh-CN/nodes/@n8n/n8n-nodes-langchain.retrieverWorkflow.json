@@ -1,0 +1,41 @@
+{
+	"header": {
+		"description": "使用 n8n 工作流作为检索器",
+		"displayName": "工作流检索器"
+	},
+	"nodeView": {
+		"executeNotice.displayName": "工作流将接收 \"query\" 作为输入，最后一个节点的输出将被返回并转换为文档",
+		"fields.description": "设置应在工作流中可用的值",
+		"fields.displayName": "工作流值",
+		"fields.options.values.displayName": "值",
+		"fields.options.values.values.arrayValue.displayName": "值",
+		"fields.options.values.values.arrayValue.placeholder": "例如 [ arrayItem1, arrayItem2, arrayItem3 ]",
+		"fields.options.values.values.booleanValue.displayName": "值",
+		"fields.options.values.values.booleanValue.options.false.displayName": "False",
+		"fields.options.values.values.booleanValue.options.true.displayName": "True",
+		"fields.options.values.values.name.description": "要设置值的字段名称。支持点号表示法。示例：data.person[0].name。",
+		"fields.options.values.values.name.displayName": "名称",
+		"fields.options.values.values.name.placeholder": "例如 fieldName",
+		"fields.options.values.values.numberValue.displayName": "值",
+		"fields.options.values.values.objectValue.displayName": "值",
+		"fields.options.values.values.stringValue.displayName": "值",
+		"fields.options.values.values.type.description": "字段值类型",
+		"fields.options.values.values.type.displayName": "类型",
+		"fields.options.values.values.type.options.arrayValue.displayName": "数组",
+		"fields.options.values.values.type.options.booleanValue.displayName": "布尔值",
+		"fields.options.values.values.type.options.numberValue.displayName": "数字",
+		"fields.options.values.values.type.options.objectValue.displayName": "对象",
+		"fields.options.values.values.type.options.stringValue.displayName": "字符串",
+		"fields.placeholder": "添加值",
+		"source.description": "从何处获取要执行的工作流",
+		"source.displayName": "来源",
+		"source.options.database.description": "按 ID 从数据库加载工作流",
+		"source.options.database.displayName": "数据库",
+		"source.options.parameter.description": "从参数加载工作流",
+		"source.options.parameter.displayName": "参数",
+		"workflowId.description": "要执行的工作流",
+		"workflowJson.description": "要执行的工作流 JSON 代码",
+		"workflowJson.displayName": "工作流 JSON",
+		"workflowId.displayName": "工作流"
+	}
+}

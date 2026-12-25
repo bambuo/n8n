@@ -1,0 +1,43 @@
+{
+	"header": {
+		"description": "当 TheHive 事件发生时启动工作流",
+		"displayName": "TheHive 触发器"
+	},
+	"nodeView": {
+		"events.description": "事件类型",
+		"events.displayName": "事件",
+		"events.options.*.description": "任意事件触发时（通配符事件）",
+		"events.options.*.displayName": "*",
+		"events.options.alert_create.description": "创建警报时触发",
+		"events.options.alert_create.displayName": "警报已创建",
+		"events.options.alert_delete.description": "删除警报时触发",
+		"events.options.alert_delete.displayName": "警报已删除",
+		"events.options.alert_update.description": "更新警报时触发",
+		"events.options.alert_update.displayName": "警报已更新",
+		"events.options.case_artifact_create.description": "创建可观测对象时触发",
+		"events.options.case_artifact_create.displayName": "可观测对象已创建",
+		"events.options.case_artifact_delete.description": "删除可观测对象时触发",
+		"events.options.case_artifact_delete.displayName": "可观测对象已删除",
+		"events.options.case_artifact_update.description": "更新可观测对象时触发",
+		"events.options.case_artifact_update.displayName": "可观测对象已更新",
+		"events.options.case_create.description": "创建案例时触发",
+		"events.options.case_create.displayName": "案例已创建",
+		"events.options.case_delete.description": "删除案例时触发",
+		"events.options.case_delete.displayName": "案例已删除",
+		"events.options.case_task_create.description": "创建任务时触发",
+		"events.options.case_task_create.displayName": "任务已创建",
+		"events.options.case_task_delete.description": "当任务被删除时触发",
+		"events.options.case_task_delete.displayName": "任务已删除",
+		"events.options.case_task_log_create.description": "创建任务日志时触发",
+		"events.options.case_task_log_create.displayName": "日志已创建",
+		"events.options.case_task_log_delete.description": "删除任务日志时触发",
+		"events.options.case_task_log_delete.displayName": "日志已删除",
+		"events.options.case_task_log_update.description": "更新任务日志时触发",
+		"events.options.case_task_log_update.displayName": "日志已更新",
+		"events.options.case_task_update.description": "更新任务时触发",
+		"events.options.case_task_update.displayName": "任务已更新",
+		"events.options.case_update.description": "更新案例时触发",
+		"events.options.case_update.displayName": "案例已更新",
+		"notice.displayName": "您必须在 TheHive 中设置 webhook — 说明见<a href=\"https://docs.n8n.io/integrations/builtin/trigger-nodes/n8n-nodes-base.thehivetrigger/#configure-a-webhook-in-thehive\" target=\"_blank\">此处</a>"
+	}
+}

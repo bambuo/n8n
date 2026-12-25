@@ -1,0 +1,24 @@
+{
+	"header": {
+		"defaultName": "Mailcheck",
+		"description": "使用 Mailcheck API",
+		"displayName": "Mailcheck 工具"
+	},
+	"nodeView": {
+		"descriptionType.displayName": "工具描述",
+		"descriptionType.options.auto.description": "根据资源和操作自动设置",
+		"descriptionType.options.auto.displayName": "自动设置",
+		"descriptionType.options.manual.description": "手动设置描述",
+		"descriptionType.options.manual.displayName": "手动设置",
+		"email.description": "要检查的电子邮件地址",
+		"email.displayName": "电子邮箱",
+		"email.placeholder": "name@email.com",
+		"operation.displayName": "操作",
+		"operation.options.check.action": "检查电子邮件",
+		"operation.options.check.displayName": "检查",
+		"resource.displayName": "资源",
+		"resource.options.email.displayName": "电子邮箱",
+		"toolDescription.description": "向 LLM 说明此工具的用途，良好且具体的描述可让 LLM 更频繁地产生预期结果",
+		"toolDescription.displayName": "描述"
+	}
+}

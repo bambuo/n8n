@@ -1,0 +1,11 @@
+{
+	"header": {
+		"defaultName": "请求审批",
+		"description": "通过已连接的渠道请求 Agent 审核",
+		"displayName": "Agent 渠道审批"
+	},
+	"nodeView": {
+		"channel.displayName": "渠道",
+		"parameters.displayName": "参数"
+	}
+}

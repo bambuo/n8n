@@ -1,0 +1,17 @@
+{
+	"header": {
+		"description": "使用 Peekalink API",
+		"displayName": "Peekalink"
+	},
+	"nodeView": {
+		"operation.displayName": "操作",
+		"operation.options.__CUSTOM_API_CALL__.displayName": "自定义 API 调用",
+		"operation.options.isAvailable.action": "检查给定链接的预览是否可用",
+		"operation.options.isAvailable.description": "检查给定链接的预览是否可用",
+		"operation.options.isAvailable.displayName": "是否可用",
+		"operation.options.preview.action": "返回链接的预览",
+		"operation.options.preview.description": "返回链接的预览",
+		"operation.options.preview.displayName": "预览",
+		"url.displayName": "URL"
+	}
+}

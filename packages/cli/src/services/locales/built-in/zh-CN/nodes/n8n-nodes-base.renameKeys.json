@@ -1,0 +1,39 @@
+{
+	"header": {
+		"description": "更新项字段名称",
+		"displayName": "重命名键"
+	},
+	"nodeView": {
+		"additionalOptions.displayName": "其他选项",
+		"additionalOptions.options.regexReplacement.description": "添加正则表达式",
+		"additionalOptions.options.regexReplacement.displayName": "正则表达式",
+		"additionalOptions.options.regexReplacement.options.replacements.displayName": "替换",
+		"additionalOptions.options.regexReplacement.options.replacements.values.options.displayName": "选项",
+		"additionalOptions.options.regexReplacement.options.replacements.values.options.options.caseInsensitive.description": "是否使用不区分大小写的匹配",
+		"additionalOptions.options.regexReplacement.options.replacements.values.options.options.caseInsensitive.displayName": "不区分大小写",
+		"additionalOptions.options.regexReplacement.options.replacements.values.options.options.depth.description": "替换键的最大深度",
+		"additionalOptions.options.regexReplacement.options.replacements.values.options.options.depth.displayName": "最大深度",
+		"additionalOptions.options.regexReplacement.options.replacements.values.options.options.depth.hint": "指定深度级别数字（-1 表示无限制，0 表示仅顶层）",
+		"additionalOptions.options.regexReplacement.options.replacements.values.options.placeholder": "添加正则表达式选项",
+		"additionalOptions.options.regexReplacement.options.replacements.values.regExNotice.displayName": "请注意，使用正则表达式可能会影响之前重命名的键",
+		"additionalOptions.options.regexReplacement.options.replacements.values.replaceRegex.description": "键应重命名为的名称。可以使用正则表达式捕获组，例如 $1、$2、...",
+		"additionalOptions.options.regexReplacement.options.replacements.values.replaceRegex.displayName": "替换为",
+		"additionalOptions.options.regexReplacement.options.replacements.values.replaceRegex.placeholder": "replacedName",
+		"additionalOptions.options.regexReplacement.options.replacements.values.searchRegex.description": "用于匹配键名称的正则表达式",
+		"additionalOptions.options.regexReplacement.options.replacements.values.searchRegex.displayName": "正则表达式",
+		"additionalOptions.options.regexReplacement.options.replacements.values.searchRegex.hint": "<a href=\"https://regex101.com/\">在此</a>了解更多并测试 RegEx",
+		"additionalOptions.options.regexReplacement.options.replacements.values.searchRegex.placeholder": "例如 [N-n]ame",
+		"additionalOptions.options.regexReplacement.placeholder": "添加新的正则表达式",
+		"additionalOptions.placeholder": "添加选项",
+		"keys.description": "添加应重命名的键",
+		"keys.displayName": "键",
+		"keys.options.key.displayName": "密钥",
+		"keys.options.key.values.currentKey.description": "键的当前名称。也可以使用点号表示法定义深层键，例如：\"level1.level2.currentKey\"。",
+		"keys.options.key.values.currentKey.displayName": "当前键名称",
+		"keys.options.key.values.currentKey.placeholder": "currentKey",
+		"keys.options.key.values.newKey.description": "键应重命名为的名称。也可以使用点号表示法定义深层键，例如：\"level1.level2.newKey\"。",
+		"keys.options.key.values.newKey.displayName": "新键名称",
+		"keys.options.key.values.newKey.placeholder": "newKey",
+		"keys.placeholder": "添加新键"
+	}
+}

@@ -1,0 +1,9 @@
+{
+	"header": {
+		"description": "无操作",
+		"displayName": "无操作，不执行任何操作"
+	},
+	"nodeView": {
+		"emptyGroupAnchor.displayName": "空分组锚点"
+	}
+}

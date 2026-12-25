@@ -1,0 +1,19 @@
+{
+	"header": {
+		"description": "通过 webhook 处理 ActiveCampaign 事件",
+		"displayName": "ActiveCampaign 触发器"
+	},
+	"nodeView": {
+		"events.description": "从列表中选择，或使用<a href=\"https://docs.n8n.io/code/expressions/\">表达式</a>指定 ID",
+		"events.displayName": "事件名称或 ID",
+		"sources.displayName": "来源",
+		"sources.options.admin.description": "当管理员用户触发操作时运行 hook",
+		"sources.options.admin.displayName": "管理员",
+		"sources.options.api.description": "当 API 调用触发操作时运行 hook",
+		"sources.options.api.displayName": "API",
+		"sources.options.public.description": "当联系人触发操作时运行 hook",
+		"sources.options.public.displayName": "公开",
+		"sources.options.system.description": "当自动化系统触发操作时运行 hook",
+		"sources.options.system.displayName": "系统"
+	}
+}

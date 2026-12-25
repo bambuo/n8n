@@ -1,0 +1,15 @@
+{
+	"header": {
+		"description": "用于 n8n 培训的虚拟节点",
+		"displayName": "客户数据存储（n8n 培训）"
+	},
+	"nodeView": {
+		"limit.description": "要返回的最大结果数",
+		"limit.displayName": "限制",
+		"operation.displayName": "操作",
+		"operation.options.getAllPeople.displayName": "获取所有人员",
+		"operation.options.getOnePerson.displayName": "获取一个人",
+		"returnAll.description": "是返回所有结果，还是仅返回到指定上限",
+		"returnAll.displayName": "返回全部"
+	}
+}

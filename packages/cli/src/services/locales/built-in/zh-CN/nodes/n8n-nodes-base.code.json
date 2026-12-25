@@ -1,0 +1,23 @@
+{
+	"header": {
+		"description": "运行自定义 JavaScript 或 Python 代码",
+		"displayName": "代码"
+	},
+	"nodeView": {
+		"jsCode.description": "要执行的 JavaScript 代码。<br><br>提示：可以使用 <code>$today</code> 这类 luxon 变量处理日期，使用 <code>$jmespath</code> 查询 JSON 结构。<a href=\"https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.code/\">了解详情</a>。",
+		"jsCode.displayName": "JavaScript",
+		"language.displayName": "语言",
+		"language.options.javaScript.action": "JavaScript 代码",
+		"language.options.javaScript.displayName": "JavaScript",
+		"language.options.pythonNative.action": "Python 代码",
+		"language.options.pythonNative.displayName": "Python",
+		"mode.displayName": "模式",
+		"mode.options.runOnceForAllItems.description": "无论有多少输入项，这段代码只运行一次",
+		"mode.options.runOnceForAllItems.displayName": "所有项运行一次",
+		"mode.options.runOnceForEachItem.description": "按输入项数量重复运行这段代码",
+		"mode.options.runOnceForEachItem.displayName": "每个项运行一次",
+		"pythonCode.description": "要执行的 Python 代码。它在无网络访问的沙箱中运行，并且只有当你的实例允许导入时，导入才能生效：从 <code>_items</code>（所有项模式）或 <code>_item</code>（逐项模式）读取输入项。<a href=\"https://docs.n8n.io/code/builtin/\">了解详情</a>。",
+		"pythonCode.displayName": "Python",
+		"notice.displayName": "调试：在浏览器控制台查看输出。输入 `$` 可查看特殊变量/方法列表；Python 模式不支持 `_` 语法与辅助函数（`_items`、`_item` 除外），且默认禁用导入。"
+	}
+}

@@ -1,0 +1,35 @@
+{
+	"header": {
+		"description": "收到新邮件时触发工作流",
+		"displayName": "邮件触发器 (IMAP)"
+	},
+	"nodeView": {
+		"dataPropertyAttachmentsPrefixName.description": "用于写入附件的二进制属性名称前缀。将添加从 0 开始的索引。因此，如果名称为 \"attachment_\"，第一个附件将保存到 \"attachment_0\"",
+		"dataPropertyAttachmentsPrefixName.displayName": "属性前缀名称",
+		"downloadAttachments.description": "是否下载邮件附件。仅在需要时设置，因为这会增加处理量。",
+		"downloadAttachments.displayName": "下载附件",
+		"format.description": "返回消息的格式",
+		"format.displayName": "格式",
+		"format.options.raw.description": "以 base64url 编码字符串形式在 raw 字段中返回包含正文内容的完整邮件消息数据；不使用 payload 字段",
+		"format.options.raw.displayName": "RAW",
+		"format.options.resolved.description": "返回解析了所有数据并将附件保存为二进制数据的完整邮件",
+		"format.options.resolved.displayName": "已解决",
+		"format.options.simple.description": "返回完整邮件；如果希望收集内联附件，请勿使用",
+		"format.options.simple.displayName": "简单",
+		"mailbox.displayName": "邮箱名称",
+		"options.displayName": "选项",
+		"options.options.allowUnauthorizedCerts.description": "即使无法验证 SSL 证书也进行连接",
+		"options.options.allowUnauthorizedCerts.displayName": "忽略 SSL 问题（不安全）",
+		"options.options.customEmailConfig.description": "自定义邮件获取规则。有关更多详细信息，请参阅 <a href=\"https://github.com/mscdex/node-imap\">node-imap</a> 的搜索函数。",
+		"options.options.customEmailConfig.displayName": "自定义邮件规则",
+		"options.options.trackLastMessageId.description": "是仅获取自上次运行以来的新邮件，还是获取与“自定义邮件规则”匹配的所有邮件（默认为 [\"UNSEEN\"]）",
+		"options.options.trackLastMessageId.displayName": "仅获取新邮件",
+		"options.placeholder": "添加选项",
+		"postProcessAction.description": "收到邮件后要执行的操作。如果选择“nothing”，邮件将被多次处理。",
+		"postProcessAction.displayName": "操作",
+		"postProcessAction.options.nothing.displayName": "无",
+		"postProcessAction.options.read.displayName": "标记为已读",
+		"options.options.forceReconnect.displayName": "强制重新连接",
+		"options.options.forceReconnect.description": "可靠性方面不需要，因为连接会被监控并自动重新建立。仅对强制限制最大连接时长的服务器有用。"
+	}
+}

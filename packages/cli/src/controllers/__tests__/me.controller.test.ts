@@ -945,4 +945,41 @@ describe('MeController', () => {
 			await expect(controller.storeSurveyAnswers(req)).rejects.toThrow(BadRequestError);
 		});
 	});
+
+	describe('updateCurrentUserSettings', () => {
+		it('validates and stores the locale and updates the other settings', async () => {
+			const settings = { locale: 'zh-CN', easyAIWorkflowOnboarded: true };
+			userService.updateSettings.mockResolvedValue(settings);
+			const req = mock<AuthenticatedRequest>({
+				user: Object.assign(new Person(), { id: '123' }),
+			});
+
+			const result = await controller.updateCurrentUserSettings(req, mock<Response>(), {
+				locale: 'zh-CN',
+				easyAIWorkflowOnboarded: true,
+			});
+
+			expect(userService.changeLocale).toHaveBeenCalledWith('123', 'zh-CN');
+			expect(userService.updateSettings).toHaveBeenCalledWith('123', {
+				easyAIWorkflowOnboarded: true,
+			});
+			expect(result).toEqual(settings);
+		});
+
+		it('does not validate a locale when the payload has none', async () => {
+			userService.updateSettings.mockResolvedValue({ easyAIWorkflowOnboarded: true });
+			const req = mock<AuthenticatedRequest>({
+				user: Object.assign(new Person(), { id: '123' }),
+			});
+
+			await controller.updateCurrentUserSettings(req, mock<Response>(), {
+				easyAIWorkflowOnboarded: true,
+			});
+
+			expect(userService.changeLocale).not.toHaveBeenCalled();
+			expect(userService.updateSettings).toHaveBeenCalledWith('123', {
+				easyAIWorkflowOnboarded: true,
+			});
+		});
+	});
 });

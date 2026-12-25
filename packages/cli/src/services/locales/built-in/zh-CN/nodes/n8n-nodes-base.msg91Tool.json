@@ -1,0 +1,30 @@
+{
+	"header": {
+		"defaultName": "MSG91",
+		"description": "通过 MSG91 发送事务性短信",
+		"displayName": "MSG91 工具"
+	},
+	"nodeView": {
+		"descriptionType.displayName": "工具描述",
+		"descriptionType.options.auto.description": "根据资源和操作自动设置",
+		"descriptionType.options.auto.displayName": "自动设置",
+		"descriptionType.options.manual.description": "手动设置描述",
+		"descriptionType.options.manual.displayName": "手动设置",
+		"from.description": "发送消息的号码",
+		"from.displayName": "发送方 ID",
+		"from.placeholder": "4155238886",
+		"message.description": "要发送的消息",
+		"message.displayName": "消息",
+		"operation.displayName": "操作",
+		"operation.options.send.action": "发送短信",
+		"operation.options.send.description": "发送短信",
+		"operation.options.send.displayName": "发送",
+		"resource.displayName": "资源",
+		"resource.options.sms.displayName": "短信",
+		"to.description": "要发送消息的号码（含国家代码）",
+		"to.displayName": "至",
+		"to.placeholder": "+14155238886",
+		"toolDescription.description": "向 LLM 说明此工具的用途，良好且具体的描述可让 LLM 更频繁地产生预期结果",
+		"toolDescription.displayName": "描述"
+	}
+}

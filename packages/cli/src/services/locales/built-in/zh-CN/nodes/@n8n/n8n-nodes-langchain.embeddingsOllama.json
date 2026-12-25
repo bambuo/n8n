@@ -1,0 +1,11 @@
+{
+	"header": {
+		"description": "使用 Ollama Embeddings",
+		"displayName": "Embeddings Ollama"
+	},
+	"nodeView": {
+		"model.description": "将用于生成补全内容的模型。要下载模型，请访问 <a href=\"https://ollama.ai/library\">Ollama 模型库</a>。",
+		"model.displayName": "模型",
+		"notice.displayName": "此节点必须连接到向量存储。<a data-action='openSelectiveNodeCreator' data-action-parameter-connectiontype='ai_vectorStore'>插入一个</a>"
+	}
+}

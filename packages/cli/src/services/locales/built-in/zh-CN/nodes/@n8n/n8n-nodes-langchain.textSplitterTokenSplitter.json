@@ -1,0 +1,13 @@
+{
+	"header": {
+		"description": "按 token 将文本拆分为块",
+		"displayName": "Token 拆分器"
+	},
+	"nodeView": {
+		"chunkOverlap.description": "相邻块之间共享的 token 数，用于保留上下文",
+		"chunkOverlap.displayName": "块重叠",
+		"chunkSize.description": "每个块的最大 token 数",
+		"chunkSize.displayName": "块大小",
+		"notice.displayName": "此节点必须连接到文档加载器。<a data-action='openSelectiveNodeCreator' data-action-parameter-connectiontype='ai_document'>插入一个</a>"
+	}
+}

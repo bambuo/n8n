@@ -1,0 +1,32 @@
+{
+	"header": {
+		"description": "通过 Mocean 发送短信和语音消息",
+		"displayName": "Mocean"
+	},
+	"nodeView": {
+		"from.description": "接收消息的号码",
+		"from.displayName": "来源",
+		"from.placeholder": "发送方号码",
+		"language.displayName": "语言",
+		"language.options.cmn-CN.displayName": "中文普通话（中国）",
+		"language.options.en-GB.displayName": "英语（英国）",
+		"language.options.en-US.displayName": "英语（美国）",
+		"language.options.ja-JP.displayName": "日语（日本）",
+		"language.options.ko-KR.displayName": "韩语（韩国）",
+		"message.description": "要发送的消息",
+		"message.displayName": "消息",
+		"operation.displayName": "操作",
+		"operation.options.send.action": "发送短信",
+		"operation.options.send.description": "发送短信/语音消息",
+		"operation.options.send.displayName": "发送",
+		"options.displayName": "选项",
+		"options.options.dlrUrl.displayName": "送达报告 URL",
+		"options.placeholder": "添加字段",
+		"resource.displayName": "资源",
+		"resource.options.sms.displayName": "短信",
+		"resource.options.voice.displayName": "声音",
+		"to.description": "发送消息的号码",
+		"to.displayName": "至",
+		"to.placeholder": "收件人号码"
+	}
+}

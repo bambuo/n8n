@@ -1,0 +1,41 @@
+{
+	"header": {
+		"defaultName": "Google Cloud Realtime Database",
+		"description": "与 Google Firebase - Realtime Database API 交互",
+		"displayName": "Google Cloud Realtime Database 工具"
+	},
+	"nodeView": {
+		"attributes.description": "要保存的属性",
+		"attributes.displayName": "列/属性",
+		"attributes.placeholder": "age, name, city",
+		"descriptionType.displayName": "工具描述",
+		"descriptionType.options.auto.description": "根据资源和操作自动设置",
+		"descriptionType.options.auto.displayName": "自动设置",
+		"descriptionType.options.manual.description": "手动设置描述",
+		"descriptionType.options.manual.displayName": "手动设置",
+		"operation.displayName": "操作",
+		"operation.options.create.action": "将数据写入数据库",
+		"operation.options.create.description": "将数据写入数据库",
+		"operation.options.create.displayName": "创建",
+		"operation.options.delete.action": "从数据库中删除数据",
+		"operation.options.delete.description": "从数据库中删除数据",
+		"operation.options.delete.displayName": "删除",
+		"operation.options.get.action": "从数据库中获取记录",
+		"operation.options.get.description": "从数据库中获取记录",
+		"operation.options.get.displayName": "获取",
+		"operation.options.push.action": "追加到数据列表",
+		"operation.options.push.description": "追加到数据列表",
+		"operation.options.push.displayName": "推送",
+		"operation.options.update.action": "更新数据库中的项",
+		"operation.options.update.description": "更新数据库中的项",
+		"operation.options.update.displayName": "更新",
+		"path.description": "数据库中的对象路径。不要附加 .json。",
+		"path.displayName": "对象路径",
+		"path.hint": "留空以获取整个数据库对象",
+		"path.placeholder": "例如 /app/users",
+		"projectId.description": "如 Firebase 控制台 URL 中所示。从列表中选择，或使用<a href=\"https://docs.n8n.io/code/expressions/\">表达式</a>指定 ID。",
+		"projectId.displayName": "项目名称或 ID",
+		"toolDescription.description": "向 LLM 说明此工具的用途，良好且具体的描述可让 LLM 更频繁地产生预期结果",
+		"toolDescription.displayName": "描述"
+	}
+}

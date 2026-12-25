@@ -1,5 +1,13 @@
 import path from 'path';
-import { writeFileSync, readFileSync, rmSync, existsSync, mkdirSync, copyFileSync } from 'fs';
+import {
+	writeFileSync,
+	readFileSync,
+	rmSync,
+	existsSync,
+	mkdirSync,
+	copyFileSync,
+	cpSync,
+} from 'fs';
 import { fileURLToPath, pathToFileURL } from 'url';
 import shell from 'shelljs';
 import { parse as parseYaml, stringify as stringifyYaml } from 'yaml';
@@ -23,6 +31,7 @@ generateUserManagementEmailTemplates();
 generateTimezoneData();
 copyAgentIntegrationAssets();
 copyMcpGuardVendorFiles();
+copyBuiltInLocaleTranslations();
 
 if (publicApiEnabled) {
 	createPublicApiDirectory();
@@ -62,6 +71,20 @@ function generateUserManagementEmailTemplates() {
 	}
 
 	shell.cp(path.resolve(sourceDir, 'n8n-logo.png'), destinationDir);
+}
+
+/**
+ * Copies the node and credential translation files that n8n ships for built-in locales.
+ * `LocalesService` reads them from `dist/services/locales/built-in`.
+ */
+function copyBuiltInLocaleTranslations() {
+	const sourceDir = path.resolve(ROOT_DIR, 'src', 'services', 'locales', 'built-in');
+	const destinationDir = path.resolve(ROOT_DIR, 'dist', 'services', 'locales', 'built-in');
+
+	rmSync(destinationDir, { recursive: true, force: true });
+	if (!existsSync(sourceDir)) return;
+
+	cpSync(sourceDir, destinationDir, { recursive: true });
 }
 
 function createPublicApiDirectory() {

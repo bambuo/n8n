@@ -26,8 +26,15 @@ const toast = vi.hoisted(() => ({
 	showError: vi.fn(),
 }));
 
+const loadUiCatalogMock = vi.hoisted(() => vi.fn());
+
 vi.mock('@n8n/composables/useToast', () => ({
 	useToast: () => toast,
+}));
+
+vi.mock('@/app/init/uiCatalog', async (importOriginal) => ({
+	...(await importOriginal<typeof import('@/app/init/uiCatalog')>()),
+	loadUiCatalog: loadUiCatalogMock,
 }));
 
 let pinia: ReturnType<typeof createPinia>;
@@ -485,6 +492,23 @@ describe('SettingsPersonalView', () => {
 
 			expect(uiStore.theme).toBe('dark');
 			expectShownTheme(getByRole('combobox', { name: 'Theme' }), 'Dark theme');
+		});
+	});
+
+	describe('when changing language', () => {
+		it('should store the language and load its catalog', async () => {
+			const updateUserSettingsSpy = vi
+				.spyOn(usersStore, 'updateUserSettings')
+				.mockResolvedValue(undefined);
+			const { getByRole } = renderComponent({ pinia });
+			await waitAllPromises();
+
+			await userEvent.click(getByRole('combobox', { name: 'Language' }));
+			await userEvent.click(await within(document.body).findByRole('option', { name: /中文/ }));
+			await waitAllPromises();
+
+			expect(updateUserSettingsSpy).toHaveBeenCalledWith({ locale: 'zh-CN' });
+			expect(loadUiCatalogMock).toHaveBeenCalledWith('zh-CN');
 		});
 	});
 

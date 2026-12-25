@@ -1,0 +1,23 @@
+{
+	"header": {
+		"description": "使用 Google Translate 翻译数据",
+		"displayName": "Google Translate"
+	},
+	"nodeView": {
+		"authentication.displayName": "身份验证",
+		"authentication.options.serviceAccount.displayName": "服务账号",
+		"operation.displayName": "操作",
+		"operation.options.__CUSTOM_API_CALL__.displayName": "自定义 API 调用",
+		"operation.options.translate.action": "翻译语言",
+		"operation.options.translate.description": "翻译数据",
+		"operation.options.translate.displayName": "翻译",
+		"resource.displayName": "资源",
+		"resource.options.__CUSTOM_API_CALL__.displayName": "自定义 API 调用",
+		"resource.options.language.displayName": "语言",
+		"text.description": "要翻译的输入文本",
+		"text.displayName": "文本",
+		"translateTo.description": "用于翻译输入文本的语言，设置为<a href=\"https://cloud.google.com/translate/docs/languages\">语言支持</a>中列出的语言代码之一。从列表中选择，或使用<a href=\"https://docs.n8n.io/code/expressions/\">表达式</a>指定 ID。",
+		"translateTo.displayName": "翻译为",
+		"authentication.options.oAuth2.displayName": "OAuth2"
+	}
+}

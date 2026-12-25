@@ -156,4 +156,17 @@ describe('ProjectTabs', () => {
 		expect(queryByText('Apps')).not.toBeInTheDocument();
 		expect(available).toHaveBeenCalledWith(undefined);
 	});
+
+	it('resolves the label from labelKey instead of the static label', () => {
+		const { getByText, queryByText } = renderComponent({
+			props: {
+				additionalTabs: [
+					{ label: 'Static fallback', labelKey: 'dataTable.dataTables', value: 'dataTables' },
+				],
+			},
+		});
+
+		expect(getByText('Data tables')).toBeInTheDocument();
+		expect(queryByText('Static fallback')).not.toBeInTheDocument();
+	});
 });

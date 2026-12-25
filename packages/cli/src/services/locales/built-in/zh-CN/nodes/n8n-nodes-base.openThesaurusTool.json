@@ -1,0 +1,40 @@
+{
+	"header": {
+		"defaultName": "OpenThesaurus",
+		"description": "使用 OpenThesaurus API 获取德语单词的同义词",
+		"displayName": "OpenThesaurus 工具"
+	},
+	"nodeView": {
+		"descriptionType.displayName": "工具描述",
+		"descriptionType.options.auto.description": "根据资源和操作自动设置",
+		"descriptionType.options.auto.displayName": "自动设置",
+		"descriptionType.options.manual.description": "手动设置描述",
+		"descriptionType.options.manual.displayName": "手动设置",
+		"operation.displayName": "操作",
+		"operation.options.getSynonyms.action": "获取同义词",
+		"operation.options.getSynonyms.description": "获取德语单词的德语同义词",
+		"operation.options.getSynonyms.displayName": "获取同义词",
+		"options.displayName": "选项",
+		"options.options.baseform.description": "如果搜索词不是基本形式，则指定其基本形式",
+		"options.options.baseform.displayName": "基本形式",
+		"options.options.similar.description": "还会为每个答案返回最多五个拼写相似的单词。这有助于在用户可能输入错误时向其提供建议。",
+		"options.options.similar.displayName": "相似",
+		"options.options.startswith.description": "类似于 substring = true，但只查找以指定搜索词开头的单词",
+		"options.options.startswith.displayName": "开头为",
+		"options.options.substring.description": "是否为每个答案返回最多十个仅将搜索词作为部分单词包含的单词",
+		"options.options.substring.displayName": "子字符串",
+		"options.options.substringFromResults.description": "指定从哪个条目开始返回部分单词匹配结果。仅与 substring = true 一起使用。",
+		"options.options.substringFromResults.displayName": "子字符串起始结果",
+		"options.options.substringMaxResults.description": "指定总共应返回多少个部分单词匹配结果。仅与 substring = true 一起使用。",
+		"options.options.substringMaxResults.displayName": "子字符串最大结果数",
+		"options.options.subsynsets.description": "是否为每个同义词组提供其（可选的）子术语",
+		"options.options.subsynsets.displayName": "子同义词集",
+		"options.options.supersynsets.description": "是否为每个同义词组提供其（可选的）通用术语",
+		"options.options.supersynsets.displayName": "父同义词集",
+		"options.placeholder": "添加选项",
+		"text.description": "要获取同义词的单词",
+		"text.displayName": "文本",
+		"toolDescription.description": "向 LLM 说明此工具的用途，良好且具体的描述可让 LLM 更频繁地产生预期结果",
+		"toolDescription.displayName": "描述"
+	}
+}

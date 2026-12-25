@@ -1,0 +1,17 @@
+{
+	"header": {
+		"description": "通过 webhook 处理 form.io 事件",
+		"displayName": "Form.io 触发器"
+	},
+	"nodeView": {
+		"events.displayName": "触发事件",
+		"events.options.create.displayName": "提交已创建",
+		"events.options.update.displayName": "提交已更新",
+		"formId.description": "从列表中选择，或使用<a href=\"https://docs.n8n.io/code/expressions/\">表达式</a>指定 ID",
+		"formId.displayName": "表单名称或 ID",
+		"projectId.description": "从列表中选择，或使用<a href=\"https://docs.n8n.io/code/expressions/\">表达式</a>指定 ID",
+		"projectId.displayName": "项目名称或 ID",
+		"simple.description": "是否返回简化版响应而非原始数据",
+		"simple.displayName": "简化"
+	}
+}

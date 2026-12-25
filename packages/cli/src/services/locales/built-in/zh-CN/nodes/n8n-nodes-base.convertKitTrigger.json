@@ -1,0 +1,29 @@
+{
+	"header": {
+		"description": "通过 webhook 处理 ConvertKit 事件",
+		"displayName": "ConvertKit 触发器"
+	},
+	"nodeView": {
+		"courseId.description": "从列表中选择，或使用<a href=\"https://docs.n8n.io/code/expressions/\">表达式</a>指定 ID",
+		"courseId.displayName": "序列名称或 ID",
+		"event.description": "可触发 webhook 的事件以及是否启用",
+		"event.displayName": "事件",
+		"event.options.courseComplete.displayName": "序列完成",
+		"event.options.courseSubscribe.displayName": "序列订阅",
+		"event.options.formSubscribe.displayName": "表单订阅",
+		"event.options.linkClick.displayName": "链接点击",
+		"event.options.productPurchase.displayName": "产品购买",
+		"event.options.purchaseCreate.displayName": "购买已创建",
+		"event.options.subscriberActivate.displayName": "订阅者已激活",
+		"event.options.subscriberUnsubscribe.displayName": "订阅者取消订阅",
+		"event.options.tagAdd.displayName": "添加标签",
+		"event.options.tagRemove.displayName": "移除标签",
+		"formId.description": "从列表中选择，或使用<a href=\"https://docs.n8n.io/code/expressions/\">表达式</a>指定 ID",
+		"formId.displayName": "表单名称或 ID",
+		"link.description": "发起链接的 URL",
+		"link.displayName": "发起链接",
+		"productId.displayName": "产品 ID",
+		"tagId.description": "从列表中选择，或使用<a href=\"https://docs.n8n.io/code/expressions/\">表达式</a>指定 ID",
+		"tagId.displayName": "标签名称或 ID"
+	}
+}

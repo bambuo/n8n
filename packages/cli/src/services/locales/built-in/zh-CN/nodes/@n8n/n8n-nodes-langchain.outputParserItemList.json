@@ -1,0 +1,15 @@
+{
+	"header": {
+		"description": "将结果作为单独的项返回",
+		"displayName": "项列表输出解析器"
+	},
+	"nodeView": {
+		"notice.displayName": "此节点必须连接到 AI 链。<a data-action='openSelectiveNodeCreator' data-action-parameter-creatorview='AI'>插入一个</a>",
+		"options.displayName": "选项",
+		"options.options.numberOfItems.description": "定义最多应返回多少个项。如果设置为 -1，则没有限制。",
+		"options.options.numberOfItems.displayName": "项数",
+		"options.options.separator.description": "定义用于将结果拆分为单独项的分隔符。默认为换行符，但可以根据要返回的数据进行更改。",
+		"options.options.separator.displayName": "分隔符",
+		"options.placeholder": "添加选项"
+	}
+}

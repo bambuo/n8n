@@ -1,0 +1,16 @@
+{
+	"header": {
+		"description": "通过 webhook 处理 Autopilot 事件",
+		"displayName": "Autopilot 触发器"
+	},
+	"nodeView": {
+		"event.displayName": "事件",
+		"event.options.contactAdded.displayName": "已添加联系人",
+		"event.options.contactAddedToList.displayName": "联系人已添加到列表",
+		"event.options.contactEnteredSegment.displayName": "联系人进入细分群组",
+		"event.options.contactLeftSegment.displayName": "联系人离开细分群组",
+		"event.options.contactRemovedFromList.displayName": "联系人已从列表移除",
+		"event.options.contactUnsubscribed.displayName": "联系人已取消订阅",
+		"event.options.contactUpdated.displayName": "联系人已更新"
+	}
+}

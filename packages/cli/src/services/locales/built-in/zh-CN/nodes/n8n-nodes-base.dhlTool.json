@@ -1,0 +1,26 @@
+{
+	"header": {
+		"defaultName": "DHL",
+		"description": "使用 DHL API",
+		"displayName": "DHL 工具"
+	},
+	"nodeView": {
+		"descriptionType.displayName": "工具描述",
+		"descriptionType.options.auto.description": "根据资源和操作自动设置",
+		"descriptionType.options.auto.displayName": "自动设置",
+		"descriptionType.options.manual.description": "手动设置描述",
+		"descriptionType.options.manual.displayName": "手动设置",
+		"operation.displayName": "操作",
+		"operation.options.get.action": "获取货件跟踪详情",
+		"operation.options.get.displayName": "获取跟踪详情",
+		"options.displayName": "选项",
+		"options.options.recipientPostalCode.description": "提供收件人邮政编码后，DHL 将返回更详细的货件信息——这相当于一个验证步骤",
+		"options.options.recipientPostalCode.displayName": "收件人邮政编码",
+		"options.placeholder": "添加选项",
+		"resource.displayName": "资源",
+		"resource.options.shipment.displayName": "货件",
+		"toolDescription.description": "向 LLM 说明此工具的用途，良好且具体的描述可让 LLM 更频繁地产生预期结果",
+		"toolDescription.displayName": "描述",
+		"trackingNumber.displayName": "跟踪号码"
+	}
+}

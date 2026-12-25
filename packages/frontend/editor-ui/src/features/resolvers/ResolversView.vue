@@ -111,7 +111,7 @@ function onAction(action: string, resolver: CredentialResolver) {
 						<div :class="$style.iconCard"><N8nIcon icon="user" /></div>
 					</div>
 					<N8nText tag="h2" step="md" align="center" class="mb-2xs">
-						Resolve end-user credentials from user identity
+						{{ i18n.baseText('credentialResolver.view.emptyTitle') }}
 					</N8nText>
 					<div>
 						{{ i18n.baseText('credentialResolver.view.description') }}
@@ -124,7 +124,7 @@ function onAction(action: string, resolver: CredentialResolver) {
 						:href="END_USER_CREDENTIALS_DOCS_URL"
 						target="_blank"
 					>
-						Learn more <N8nIcon icon="arrow-up-right" />
+						{{ i18n.baseText('generic.learnMore') }} <N8nIcon icon="arrow-up-right" />
 					</N8nButton>
 					<N8nButton variant="solid" @click="createResolver">
 						{{ i18n.baseText('credentialResolver.addNew') }}

@@ -1,0 +1,21 @@
+{
+	"header": {
+		"description": "当 Help Scout 事件发生时启动工作流",
+		"displayName": "Help Scout 触发器"
+	},
+	"nodeView": {
+		"events.displayName": "事件",
+		"events.options.convo.agent.reply.created.displayName": "对话客服回复 - 已创建",
+		"events.options.convo.assigned.displayName": "对话 - 已分配",
+		"events.options.convo.created.displayName": "对话 - 已创建",
+		"events.options.convo.customer.reply.created.displayName": "对话客户回复 - 已创建",
+		"events.options.convo.deleted.displayName": "对话 - 已删除",
+		"events.options.convo.merged.displayName": "对话 - 已合并",
+		"events.options.convo.moved.displayName": "对话 - 已移动",
+		"events.options.convo.note.created.displayName": "对话备注 - 已创建",
+		"events.options.convo.status.displayName": "对话 - 状态",
+		"events.options.convo.tags.displayName": "对话 - 标签",
+		"events.options.customer.created.displayName": "客户 - 已创建",
+		"events.options.satisfaction.ratings.displayName": "评分 - 已收到"
+	}
+}

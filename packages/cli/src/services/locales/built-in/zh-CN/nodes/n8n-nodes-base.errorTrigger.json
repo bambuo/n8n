@@ -1,0 +1,9 @@
+{
+	"header": {
+		"description": "当另一个工作流出错时触发此工作流",
+		"displayName": "错误触发器"
+	},
+	"nodeView": {
+		"notice.displayName": "只要另一个工作流已设置为在出错时触发，当该工作流发生错误时，此节点就会触发。<a href=\"https://docs.n8n.io/integrations/core-nodes/n8n-nodes-base.errortrigger\" target=\"_blank\">更多信息</a>"
+	}
+}

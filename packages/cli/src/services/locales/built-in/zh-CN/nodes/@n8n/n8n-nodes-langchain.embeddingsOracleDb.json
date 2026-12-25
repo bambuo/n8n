@@ -1,0 +1,11 @@
+{
+	"header": {
+		"description": "使用 Oracle Database 生成嵌入（ONNX 模型）",
+		"displayName": "Embeddings Oracle Database"
+	},
+	"nodeView": {
+		"model.description": "模型。请从列表中选择，或指定 ID。",
+		"model.displayName": "模型",
+		"notice.displayName": "此节点必须连接到向量存储。<a data-action='openSelectiveNodeCreator' data-action-parameter-connectiontype='ai_vectorStore'>插入一个</a>"
+	}
+}

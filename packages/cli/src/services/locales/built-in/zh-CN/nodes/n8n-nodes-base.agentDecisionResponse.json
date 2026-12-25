@@ -1,0 +1,12 @@
+{
+	"header": {
+		"description": "将批准或拒绝结果返回给 Agent",
+		"displayName": "回复 Agent"
+	},
+	"nodeView": {
+		"approved.description": "Agent 是否可以运行该工具",
+		"approved.displayName": "已批准",
+		"reason.description": "说明决策",
+		"reason.displayName": "原因"
+	}
+}

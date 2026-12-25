@@ -1,0 +1,24 @@
+{
+	"header": {
+		"description": "通过 webhook 处理 Taiga 事件",
+		"displayName": "Taiga 触发器"
+	},
+	"nodeView": {
+		"operations.description": "要监听的操作",
+		"operations.displayName": "操作",
+		"operations.options.all.displayName": "全部",
+		"operations.options.change.displayName": "更新",
+		"operations.options.create.displayName": "创建",
+		"operations.options.delete.displayName": "删除",
+		"projectId.description": "从列表中选择，或使用<a href=\"https://docs.n8n.io/code/expressions/\">表达式</a>指定 ID",
+		"projectId.displayName": "项目名称或 ID",
+		"resources.description": "要监听的资源",
+		"resources.displayName": "资源",
+		"resources.options.all.displayName": "全部",
+		"resources.options.issue.displayName": "问题",
+		"resources.options.milestone.displayName": "里程碑（Sprint）",
+		"resources.options.task.displayName": "任务",
+		"resources.options.userstory.displayName": "用户故事",
+		"resources.options.wikipage.displayName": "Wiki 页面"
+	}
+}

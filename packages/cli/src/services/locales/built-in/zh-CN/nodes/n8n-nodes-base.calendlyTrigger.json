@@ -1,0 +1,21 @@
+{
+	"header": {
+		"description": "当 Calendly 事件发生时启动工作流",
+		"displayName": "Calendly 触发器"
+	},
+	"nodeView": {
+		"authentication.displayName": "身份验证",
+		"authentication.options.apiKey.displayName": "个人访问令牌",
+		"authentication.options.oAuth2.displayName": "OAuth2（推荐）",
+		"events.displayName": "事件",
+		"events.options.invitee.canceled.description": "当 Calendly 事件被取消时接收通知",
+		"events.options.invitee.canceled.displayName": "事件已取消",
+		"events.options.invitee.created.description": "当创建新的 Calendly 事件时接收通知",
+		"events.options.invitee.created.displayName": "事件已创建",
+		"scope.displayName": "作用域",
+		"scope.options.organization.description": "为组织内所有已订阅事件触发 webhook",
+		"scope.options.organization.displayName": "组织",
+		"scope.options.user.description": "为属于当前用户的已订阅事件触发 webhook",
+		"scope.options.user.displayName": "用户"
+	}
+}

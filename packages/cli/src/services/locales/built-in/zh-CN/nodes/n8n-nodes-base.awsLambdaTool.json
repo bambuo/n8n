@@ -1,0 +1,35 @@
+{
+	"header": {
+		"defaultName": "AWS Lambda",
+		"description": "调用 AWS Lambda 上的函数",
+		"displayName": "AWS Lambda 工具"
+	},
+	"nodeView": {
+		"authentication.displayName": "身份验证",
+		"authentication.options.assumeRole.displayName": "AWS（代入角色）",
+		"authentication.options.iam.displayName": "AWS（IAM）",
+		"descriptionType.displayName": "工具描述",
+		"descriptionType.options.auto.description": "根据资源和操作自动设置",
+		"descriptionType.options.auto.displayName": "自动设置",
+		"descriptionType.options.manual.description": "手动设置描述",
+		"descriptionType.options.manual.displayName": "手动设置",
+		"function.description": "要调用的函数。请从列表中选择，或使用<a href=\"https://docs.n8n.io/code/expressions/\">表达式</a>指定 ID。",
+		"function.displayName": "函数名称或 ID",
+		"invocationType.description": "指定工作流是否应等待函数返回结果",
+		"invocationType.displayName": "调用类型",
+		"invocationType.options.Event.description": "调用函数并立即继续工作流",
+		"invocationType.options.Event.displayName": "继续工作流",
+		"invocationType.options.RequestResponse.description": "同步调用函数并等待响应",
+		"invocationType.options.RequestResponse.displayName": "等待结果",
+		"operation.displayName": "操作",
+		"operation.options.invoke.action": "调用函数",
+		"operation.options.invoke.description": "调用函数",
+		"operation.options.invoke.displayName": "调用",
+		"payload.description": "要作为输入提供给 Lambda 函数的 JSON",
+		"payload.displayName": "JSON 输入",
+		"qualifier.description": "指定版本或别名以调用已发布的函数版本",
+		"qualifier.displayName": "限定符",
+		"toolDescription.description": "向 LLM 说明此工具的用途，良好且具体的描述可让 LLM 更频繁地产生预期结果",
+		"toolDescription.displayName": "描述"
+	}
+}

@@ -1,0 +1,35 @@
+{
+	"header": {
+		"description": "使用 Hugging Face Inference Embeddings",
+		"displayName": "Embeddings Hugging Face Inference"
+	},
+	"nodeView": {
+		"modelName.description": "要从 HuggingFace 库使用的模型名称",
+		"modelName.displayName": "模型名称",
+		"options.description": "要添加的附加选项",
+		"options.displayName": "选项",
+		"options.options.endpointUrl.description": "自定义端点 URL",
+		"options.options.endpointUrl.displayName": "自定义推理端点",
+		"options.options.provider.displayName": "提供商",
+		"options.options.provider.options.auto.displayName": "auto",
+		"options.options.provider.options.black-forest-labs.displayName": "black-forest-labs",
+		"options.options.provider.options.cerebras.displayName": "cerebras",
+		"options.options.provider.options.cohere.displayName": "cohere",
+		"options.options.provider.options.fal-ai.displayName": "fal-ai",
+		"options.options.provider.options.featherless-ai.displayName": "featherless-ai",
+		"options.options.provider.options.fireworks-ai.displayName": "fireworks-ai",
+		"options.options.provider.options.groq.displayName": "groq",
+		"options.options.provider.options.hf-inference.displayName": "hf-inference",
+		"options.options.provider.options.hyperbolic.displayName": "hyperbolic",
+		"options.options.provider.options.nebius.displayName": "nebius",
+		"options.options.provider.options.novita.displayName": "novita",
+		"options.options.provider.options.nscale.displayName": "nscale",
+		"options.options.provider.options.openai.displayName": "openai",
+		"options.options.provider.options.ovhcloud.displayName": "ovhcloud",
+		"options.options.provider.options.replicate.displayName": "replicate",
+		"options.options.provider.options.sambanova.displayName": "sambanova",
+		"options.options.provider.options.together.displayName": "together",
+		"options.placeholder": "添加选项",
+		"notice.displayName": "每个模型用于嵌入的维度密度不同。请确保为您的向量存储使用相同的维度。默认模型使用 768 维嵌入。"
+	}
+}

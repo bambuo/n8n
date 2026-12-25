@@ -339,6 +339,19 @@ export const useViewStacks = defineStore('nodeCreatorViewStacks', () => {
 		return [clientToolSection, ...rest];
 	}
 
+	function translateSectionTitle(title: string): string {
+		const suffix = ` (${i18n.baseText('nodeCreator.subnodes')})`;
+		let base = title;
+		let tail = '';
+		if (base.endsWith(suffix)) {
+			base = base.slice(0, -suffix.length);
+			tail = suffix;
+		}
+		const key = `nodeCreator.subcategoryNames.${camelCase(base)}` as BaseTextKey;
+		const translated = i18n.baseText(key);
+		return (translated === key ? base : translated) + tail;
+	}
+
 	// This function accepts a list of nodes and if they're in the AI category,
 	// it groups them into collapsible sections
 	function groupIfAiNodes(
@@ -348,8 +361,14 @@ export const useViewStacks = defineStore('nodeCreatorViewStacks', () => {
 	) {
 		const aiNodes = items.filter((node): node is NodeCreateElement => isAINode(node));
 		const canvasHasAINodes = workflowDocumentStore.value.aiNodes.length > 0;
-		const isVectorStoresCategory = stack?.title === AI_CATEGORY_VECTOR_STORES;
-		const isToolsCategory = stack?.title === AI_CATEGORY_TOOLS;
+		const isVectorStoresCategory =
+			stack?.connectionType === NodeConnectionTypes.AiVectorStore ||
+			stack?.subcategory === AI_CATEGORY_VECTOR_STORES ||
+			stack?.title === AI_CATEGORY_VECTOR_STORES;
+		const isToolsCategory =
+			stack?.connectionType === NodeConnectionTypes.AiTool ||
+			stack?.subcategory === AI_CATEGORY_TOOLS ||
+			stack?.title === AI_CATEGORY_TOOLS;
 		if (
 			aiNodes.length > 0 &&
 			(canvasHasAINodes || isAiRootView(getLastActiveStack()) || isVectorStoresCategory)
@@ -363,10 +382,10 @@ export const useViewStacks = defineStore('nodeCreatorViewStacks', () => {
 				const section = subcategories[AI_SUBCATEGORY]?.[0];
 				if (section) {
 					// Don't show sub sections for Vector Stores if we're currently viewing a 'Tools' stack
-					const subSection =
-						section === AI_CATEGORY_VECTOR_STORES && stack?.title === AI_CATEGORY_TOOLS
-							? undefined
-							: subcategories[section]?.[0];
+						const subSection =
+							section === AI_CATEGORY_VECTOR_STORES && isToolsCategory
+								? undefined
+								: subcategories[section]?.[0];
 
 					const sectionKey = subSection ?? section;
 					const currentItems = sectionsMap.get(sectionKey)?.items ?? [];
@@ -405,7 +424,7 @@ export const useViewStacks = defineStore('nodeCreatorViewStacks', () => {
 							return {
 								type: 'section',
 								key: section.key,
-								title: section.title,
+								title: i18n.baseText('nodeCreator.subcategoryNames.recommendedTools'),
 								children: nodeTypesToCreateElements(section.items, aiSubNodes),
 								showSeparator: true,
 							};
@@ -439,7 +458,14 @@ export const useViewStacks = defineStore('nodeCreatorViewStacks', () => {
 			return [
 				...nonAiNodes,
 				...aiRootNodes,
-				...groupItemsInSections(aiSubNodes, sections, sortAlphabetically),
+				...groupItemsInSections(
+					aiSubNodes,
+					sections.map((section) => ({
+						...section,
+						title: translateSectionTitle(section.title),
+					})),
+					sortAlphabetically,
+				),
 			];
 		}
 
@@ -499,9 +525,15 @@ export const useViewStacks = defineStore('nodeCreatorViewStacks', () => {
 		await nextTick();
 
 		const iconName = getThemedValue(relatedAIView?.properties.icon, useUIStore().appliedTheme);
+		let relatedTitle = relatedAIView?.properties.title;
+		if (relatedTitle) {
+			const titleKey = `nodeCreator.subcategoryNames.${camelCase(relatedTitle)}` as BaseTextKey;
+			const translatedTitle = i18n.baseText(titleKey);
+			if (translatedTitle !== titleKey) relatedTitle = translatedTitle;
+		}
 		pushViewStack(
 			{
-				title: relatedAIView?.properties.title,
+				title: relatedTitle,
 				...extendedInfo,
 				rootView: AI_OTHERS_NODE_CREATOR_VIEW,
 				mode: 'nodes',

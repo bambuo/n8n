@@ -1,0 +1,12 @@
+{
+	"header": {
+		"description": "当 Venafi 事件发生时启动工作流",
+		"displayName": "Venafi TLS Protect Cloud 触发器"
+	},
+	"nodeView": {
+		"resource.description": "从列表中选择，或使用<a href=\"https://docs.n8n.io/code/expressions/\">表达式</a>指定 ID。从列表中选择，或使用<a href=\"https://docs.n8n.io/code/expressions/\">表达式</a>指定 ID。从列表中选择，或使用<a href=\"https://docs.n8n.io/code/expressions/\">表达式</a>指定 ID。",
+		"resource.displayName": "资源",
+		"triggerOn.description": "从列表中选择，或使用<a href=\"https://docs.n8n.io/code/expressions/\">表达式</a>指定 ID。从列表中选择，或使用<a href=\"https://docs.n8n.io/code/expressions/\">表达式</a>指定 ID。从列表中选择，或使用<a href=\"https://docs.n8n.io/code/expressions/\">表达式</a>指定 ID。从列表中选择，或使用<a href=\"https://docs.n8n.io/code/expressions/\">表达式</a>指定 ID。",
+		"triggerOn.displayName": "触发条件"
+	}
+}

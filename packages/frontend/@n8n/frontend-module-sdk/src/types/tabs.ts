@@ -5,6 +5,11 @@ import type { TabOptions } from '@n8n/design-system';
  * the current project id at render time by the shell's `processDynamicTab`.
  */
 export type DynamicTabOptions = TabOptions<string> & {
+	/**
+	 * Optional i18n key the shell resolves at render time. When set, it takes
+	 * precedence over `label`, so the tab text follows locale changes.
+	 */
+	labelKey?: string;
 	/** Show a Preview badge after the tab label. */
 	hasPreviewBadge?: boolean;
 	dynamicRoute?: {

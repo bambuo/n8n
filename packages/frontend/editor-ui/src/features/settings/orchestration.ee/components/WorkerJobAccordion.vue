@@ -29,15 +29,18 @@ function runningSince(started: Date): string {
 			<div v-if="props.items.length > 0" :class="$style.accordionItems">
 				<div v-for="item in props.items" :key="item.executionId" :class="$style.accordionItem">
 					<a :href="'/workflow/' + item.workflowId + '/executions/' + item.executionId">
-						Execution {{ item.executionId }} - {{ item.workflowName }}</a
+						{{
+							i18n.baseText('workerList.job.execution', {
+								interpolate: { id: String(item.executionId), workflowName: item.workflowName },
+							})
+						}}</a
 					>
 					<N8nText color="text-base" size="small" align="left">
-						| Started at:
-						{{ new Date(item.startedAt)?.toLocaleTimeString() }} | Running for
-						{{ runningSince(new Date(item.startedAt)) }}
-						{{ item.retryOf ? `| Retry of: ${item.retryOf}` : '' }} |
+						| {{ i18n.baseText('workerList.job.startedAt', { interpolate: { time: String(new Date(item.startedAt)?.toLocaleTimeString()) } }) }} |
+						{{ i18n.baseText('workerList.job.runningFor', { interpolate: { duration: runningSince(new Date(item.startedAt)) } }) }}
+						{{ item.retryOf ? '| ' + i18n.baseText('workerList.job.retryOf', { interpolate: { id: String(item.retryOf) } }) : '' }} |
 					</N8nText>
-					<a target="_blank" :href="'/workflow/' + item.workflowId"> (Open workflow)</a>
+					<a target="_blank" :href="'/workflow/' + item.workflowId"> {{ i18n.baseText('workerList.job.openWorkflow') }}</a>
 				</div>
 			</div>
 			<div v-else :class="$style.accordionItems">

@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { WORKFLOW_ACTIVATION_CONFLICTING_WEBHOOK_MODAL_KEY } from '@/app/constants';
 import { useUIStore } from '@/app/stores/ui.store';
+import { useI18n } from '@n8n/i18n';
 
 import { useRootStore } from '@n8n/stores/useRootStore';
 import { computed } from 'vue';
@@ -17,6 +18,7 @@ import {
 } from '@n8n/design-system';
 
 defineOptions({ inheritAttrs: false });
+const i18n = useI18n();
 const uiStore = useUIStore();
 const rootStore = useRootStore();
 
@@ -37,31 +39,43 @@ const webhookUrl = computed(() => {
 });
 
 const webhookTypeUi = computed((): { title: string; callout: string; suggestion: string } => {
-	const suggestionBase = ' and activate this one, or ';
+	const suggestionBase = i18n.baseText('workflowActivator.conflictingWebhook.suggestionBase');
+	const typeKey = (value: 'form' | 'chat' | 'webhook' | 'trigger') =>
+		i18n.baseText(`workflowActivator.conflictingWebhook.type.${value}`);
+	const triggerKey = (value: 'form' | 'chat' | 'webhook' | 'trigger') =>
+		i18n.baseText(`workflowActivator.conflictingWebhook.triggerType.${value}`);
 
 	if (data.triggerType === FORM_TRIGGER_NODE_TYPE)
 		return {
-			title: 'Form',
-			callout: 'form trigger',
-			suggestion: suggestionBase + 'adjust the following URL path in either workflow:',
+			title: typeKey('form'),
+			callout: triggerKey('form'),
+			suggestion:
+				suggestionBase +
+				i18n.baseText('workflowActivator.conflictingWebhook.suggestion.adjustPath'),
 		};
 	if (data.triggerType === CHAT_TRIGGER_NODE_TYPE)
 		return {
-			title: 'Chat',
-			callout: 'chat trigger',
-			suggestion: suggestionBase + 'insert a new Chat Trigger node in either workflow:',
+			title: typeKey('chat'),
+			callout: triggerKey('chat'),
+			suggestion:
+				suggestionBase +
+				i18n.baseText('workflowActivator.conflictingWebhook.suggestion.newChatTrigger'),
 		};
 	if (data.triggerType === WEBHOOK_NODE_TYPE)
 		return {
-			title: 'Webhook',
-			callout: 'webhook trigger',
-			suggestion: suggestionBase + 'adjust the following URL path in either workflow:',
+			title: typeKey('webhook'),
+			callout: triggerKey('webhook'),
+			suggestion:
+				suggestionBase +
+				i18n.baseText('workflowActivator.conflictingWebhook.suggestion.adjustPath'),
 		};
 
 	return {
-		title: 'Trigger',
-		callout: 'trigger',
-		suggestion: suggestionBase + 'insert a new trigger node of the same type in either workflow:',
+		title: typeKey('trigger'),
+		callout: triggerKey('trigger'),
+		suggestion:
+			suggestionBase +
+			i18n.baseText('workflowActivator.conflictingWebhook.suggestion.newTrigger'),
 	};
 });
 
@@ -88,17 +102,24 @@ function onDialogOpenUpdate(open: boolean) {
 		:open="modalOpen"
 		size="large"
 		stacked
-		:header="`Conflicting ${webhookTypeUi.title} Path`"
+		:header="i18n.baseText('workflowActivator.conflictingWebhook.dialogTitle', { interpolate: { type: webhookTypeUi.title } })"
 		@update:open="onDialogOpenUpdate"
 	>
 		<N8nDialogBody :class="$style.body" data-test-id="workflowActivationConflictingWebhook-modal">
 			<N8nCallout theme="danger" data-test-id="conflicting-webhook-callout">
-				A {{ webhookTypeUi.callout }} '{{ data.node }}' in the workflow '{{ data.workflowName }}'
-				uses a conflicting URL path, so this workflow cannot be activated
+				{{
+					i18n.baseText('workflowActivator.conflictingWebhook.callout', {
+						interpolate: {
+							triggerType: webhookTypeUi.callout,
+							node: data.node,
+							workflowName: data.workflowName,
+						},
+					})
+				}}
 			</N8nCallout>
 			<div>
 				<div>
-					<N8nText color="text-base"> You can deactivate </N8nText>
+					<N8nText color="text-base">{{ i18n.baseText('workflowActivator.conflictingWebhook.deactivate') }}</N8nText>
 					<N8nLink :to="workflowUrl" :underline="true">{{ data.workflowName }}</N8nLink>
 					{{ ' ' }}
 					<N8nText color="text-base" data-test-id="conflicting-webhook-suggestion">
@@ -115,7 +136,7 @@ function onDialogOpenUpdate(open: boolean) {
 		</N8nDialogBody>
 		<N8nDialogFooter>
 			<N8nButton
-				label="Done"
+				:label="i18n.baseText('workflowActivator.conflictingWebhook.done')"
 				size="medium"
 				float="right"
 				data-test-id="close-button"

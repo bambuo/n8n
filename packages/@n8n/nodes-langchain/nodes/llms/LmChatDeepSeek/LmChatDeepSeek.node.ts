@@ -163,19 +163,62 @@ export class LmChatDeepSeek implements INodeType {
 						default: 0,
 						typeOptions: { maxValue: 2, minValue: -2, numberPrecision: 1 },
 						description:
-							"Positive values penalize new tokens based on their existing frequency in the text so far, decreasing the model's likelihood to repeat the same line verbatim",
+							"Deprecated by DeepSeek and ignored in current models. Positive values penalize new tokens based on their existing frequency in the text so far.",
 						type: 'number',
+					},
+					{
+						displayName: 'Log Probabilities',
+						name: 'logprobs',
+						default: false,
+						description: 'Whether to return log probabilities of the output tokens',
+						type: 'boolean',
 					},
 					{
 						displayName: 'Maximum Number of Tokens',
 						name: 'maxTokens',
 						default: -1,
 						description:
-							'The maximum number of tokens to generate in the completion. Most models have a context length of 2048 tokens (except for the newest models, which support 32,768).',
+							'The maximum number of tokens to generate in the completion. DeepSeek supports 1 to 393216 tokens.',
 						type: 'number',
 						typeOptions: {
-							maxValue: 32768,
+							maxValue: 393216,
 						},
+					},
+					{
+						displayName: 'Presence Penalty',
+						name: 'presencePenalty',
+						default: 0,
+						typeOptions: { maxValue: 2, minValue: -2, numberPrecision: 1 },
+						description:
+							"Deprecated by DeepSeek and ignored in current models. Positive values penalize new tokens based on whether they appear in the text so far.",
+						type: 'number',
+					},
+					{
+						displayName: 'Reasoning Effort',
+						name: 'reasoningEffort',
+						default: 'high',
+						type: 'options',
+						options: [
+							{
+								name: 'None',
+								value: 'none',
+								description: 'Disable thinking',
+							},
+							{
+								name: 'Low',
+								value: 'low',
+							},
+							{
+								name: 'High',
+								value: 'high',
+							},
+							{
+								name: 'Max',
+								value: 'max',
+							},
+						],
+						description:
+							'Thinking effort for supported models. None disables thinking. Thinking Mode takes precedence when both are set.',
 					},
 					{
 						displayName: 'Response Format',
@@ -197,28 +240,74 @@ export class LmChatDeepSeek implements INodeType {
 						],
 					},
 					{
-						displayName: 'Presence Penalty',
-						name: 'presencePenalty',
-						default: 0,
-						typeOptions: { maxValue: 2, minValue: -2, numberPrecision: 1 },
-						description:
-							"Positive values penalize new tokens based on whether they appear in the text so far, increasing the model's likelihood to talk about new topics",
-						type: 'number',
+						displayName: 'Safety Check Level',
+						name: 'safetyCheckLevel',
+						default: 'low',
+						type: 'options',
+						options: [
+							{
+								name: 'Low',
+								value: 'low',
+								description: 'Default safety check behavior',
+							},
+							{
+								name: 'High',
+								value: 'high',
+								description: 'Enable basic high-level risk control',
+							},
+						],
+						description: 'Safety check level for the request',
 					},
 					{
 						displayName: 'Sampling Temperature',
 						name: 'temperature',
-						default: 0.7,
+						default: 1,
 						typeOptions: { maxValue: 2, minValue: 0, numberPrecision: 1 },
 						description:
-							'Controls randomness: Lowering results in less random completions. As the temperature approaches zero, the model will become deterministic and repetitive.',
+							'Controls randomness. DeepSeek ignores this option in thinking mode.',
 						type: 'number',
+					},
+					{
+						displayName: 'Stop Sequences',
+						name: 'stop',
+						default: '',
+						description:
+							'Stop sequences separated by commas. Up to 16 sequences, each up to 512 bytes.',
+						type: 'string',
+					},
+					{
+						displayName: 'Thinking Mode',
+						name: 'thinkingMode',
+						default: 'enabled',
+						type: 'options',
+						options: [
+							{
+								name: 'Enabled',
+								value: 'enabled',
+								description: 'Use thinking mode',
+							},
+							{
+								name: 'Disabled',
+								value: 'disabled',
+								description: 'Disable thinking mode',
+							},
+						],
+						description:
+							'Whether to use thinking mode. Disabled turns off reasoning tokens. Takes precedence over Reasoning Effort.',
 					},
 					{
 						displayName: 'Timeout',
 						name: 'timeout',
 						default: 360000,
 						description: 'Maximum amount of time a request is allowed to take in milliseconds',
+						type: 'number',
+					},
+					{
+						displayName: 'Top Log Probabilities',
+						name: 'topLogprobs',
+						default: 0,
+						typeOptions: { maxValue: 20, minValue: 0 },
+						description: 'Number of most likely tokens to return at each position. Requires Log Probabilities.',
 						type: 'number',
 					},
 					{
@@ -237,6 +326,13 @@ export class LmChatDeepSeek implements INodeType {
 							'Controls diversity via nucleus sampling: 0.5 means half of all likelihood-weighted options are considered. We generally recommend altering this or temperature but not both.',
 						type: 'number',
 					},
+					{
+						displayName: 'User ID',
+						name: 'userId',
+						default: '',
+						description: 'Custom user identifier for safety review and cache isolation. Up to 512 bytes.',
+						type: 'string',
+					},
 				],
 			},
 		],
@@ -249,14 +345,64 @@ export class LmChatDeepSeek implements INodeType {
 
 		const options = this.getNodeParameter('options', itemIndex, {}) as {
 			frequencyPenalty?: number;
+			logprobs?: boolean;
 			maxTokens?: number;
 			maxRetries: number;
+			reasoningEffort?: 'none' | 'low' | 'high' | 'max';
+			safetyCheckLevel?: 'low' | 'high';
+			stop?: string;
+			thinkingMode?: 'enabled' | 'disabled';
 			timeout: number;
+			topLogprobs?: number;
 			presencePenalty?: number;
 			temperature?: number;
 			topP?: number;
 			responseFormat?: 'text' | 'json_object';
+			userId?: string;
 		};
+
+		const {
+			thinkingMode,
+			reasoningEffort,
+			stop,
+			logprobs,
+			topLogprobs,
+			userId,
+			safetyCheckLevel,
+			...chatOptions
+		} = options;
+
+		const modelKwargs: Record<string, unknown> = {};
+		if (options.responseFormat) {
+			modelKwargs.response_format = { type: options.responseFormat };
+		}
+		if (thinkingMode) {
+			modelKwargs.thinking = { type: thinkingMode };
+		}
+		if (reasoningEffort) {
+			modelKwargs.reasoning_effort = reasoningEffort;
+		}
+		if (stop) {
+			const sequences = stop
+				.split(',')
+				.map((sequence) => sequence.trim())
+				.filter((sequence) => sequence !== '');
+			if (sequences.length > 0) {
+				modelKwargs.stop = sequences.length === 1 ? sequences[0] : sequences;
+			}
+		}
+		if (logprobs !== undefined) {
+			modelKwargs.logprobs = logprobs;
+		}
+		if (topLogprobs !== undefined) {
+			modelKwargs.top_logprobs = topLogprobs;
+		}
+		if (userId) {
+			modelKwargs.user_id = userId;
+		}
+		if (safetyCheckLevel) {
+			modelKwargs.safety_check = { level: safetyCheckLevel };
+		}
 
 		const timeout = options.timeout;
 		const configuration: ClientOptions = {
@@ -278,16 +424,12 @@ export class LmChatDeepSeek implements INodeType {
 		const model = new ChatOpenAI({
 			apiKey: getRequiredApiKey(this.getNode(), credentials.apiKey),
 			model: modelName,
-			...options,
+			...chatOptions,
 			timeout,
 			maxRetries: options.maxRetries ?? 2,
 			configuration,
 			callbacks: [new N8nLlmTracing(this)],
-			modelKwargs: options.responseFormat
-				? {
-						response_format: { type: options.responseFormat },
-					}
-				: undefined,
+			modelKwargs: Object.keys(modelKwargs).length > 0 ? modelKwargs : undefined,
 			onFailedAttempt: makeN8nLlmFailedAttemptHandler(this, openAiFailedAttemptHandler),
 		});
 

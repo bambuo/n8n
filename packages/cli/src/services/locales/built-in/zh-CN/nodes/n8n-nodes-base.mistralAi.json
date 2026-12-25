@@ -1,0 +1,42 @@
+{
+	"header": {
+		"description": "使用 Mistral AI API",
+		"displayName": "Mistral AI"
+	},
+	"nodeView": {
+		"binaryProperty.description": "包含待处理文件的输入二进制字段名称",
+		"binaryProperty.displayName": "输入二进制字段",
+		"binaryProperty.hint": "上传的文档文件不得超过 50 MB，且页数不应超过 1,000 页。",
+		"binaryProperty.placeholder": "例如 data",
+		"documentType.description": "要处理的文档类型",
+		"documentType.displayName": "文档类型",
+		"documentType.options.document_url.displayName": "文档",
+		"documentType.options.image_url.displayName": "图像",
+		"inputType.description": "文档的提供方式",
+		"inputType.displayName": "输入类型",
+		"inputType.options.binary.displayName": "二进制数据",
+		"inputType.options.url.displayName": "URL",
+		"model.description": "要使用的 OCR 模型",
+		"model.displayName": "模型",
+		"model.options.mistral-ocr-latest.displayName": "mistral-ocr-latest",
+		"operation.displayName": "操作",
+		"operation.options.__CUSTOM_API_CALL__.displayName": "自定义 API 调用",
+		"operation.options.extractText.action": "提取文本",
+		"operation.options.extractText.description": "使用 OCR 从文档中提取文本",
+		"operation.options.extractText.displayName": "提取文本",
+		"options.displayName": "选项",
+		"options.options.batch.description": "是否在单次 API 调用中处理多个文档（更具成本效益）",
+		"options.options.batch.displayName": "启用批处理",
+		"options.options.batchSize.description": "单批次中处理的最大文档数",
+		"options.options.batchSize.displayName": "批大小",
+		"options.options.deleteFiles.description": "处理完成后是否删除 Mistral Cloud 上的文件",
+		"options.options.deleteFiles.displayName": "处理后删除文件",
+		"options.placeholder": "添加选项",
+		"resource.displayName": "资源",
+		"resource.options.__CUSTOM_API_CALL__.displayName": "自定义 API 调用",
+		"resource.options.document.displayName": "文档",
+		"url.description": "要处理的文档或图片 URL",
+		"url.displayName": "URL",
+		"url.placeholder": "例如 https://example.com/document.pdf"
+	}
+}

@@ -1,0 +1,24 @@
+{
+	"header": {
+		"description": "通过 webhook 处理 Gumroad 事件",
+		"displayName": "Gumroad 触发器"
+	},
+	"nodeView": {
+		"authentication.displayName": "身份验证",
+		"authentication.options.accessToken.displayName": "访问令牌",
+		"authentication.options.oAuth2.displayName": "OAuth2",
+		"resource.description": "将触发事件的资源",
+		"resource.displayName": "资源",
+		"resource.options.__CUSTOM_API_CALL__.displayName": "自定义 API 调用",
+		"resource.options.cancellation.description": "订阅此资源后，您将收到用户订阅者取消的通知",
+		"resource.options.cancellation.displayName": "取消",
+		"resource.options.dispute.description": "订阅此资源后，您将收到针对用户销售提出的争议通知",
+		"resource.options.dispute.displayName": "争议",
+		"resource.options.dispute_won.description": "订阅此资源后，您将收到销售争议胜诉的通知",
+		"resource.options.dispute_won.displayName": "争议胜诉",
+		"resource.options.refund.description": "订阅此资源后，您将收到用户销售退款的通知",
+		"resource.options.refund.displayName": "退款",
+		"resource.options.sale.description": "订阅此资源后，您将收到用户销售的通知",
+		"resource.options.sale.displayName": "销售"
+	}
+}

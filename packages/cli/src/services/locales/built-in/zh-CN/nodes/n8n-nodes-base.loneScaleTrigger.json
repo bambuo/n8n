@@ -1,0 +1,10 @@
+{
+	"header": {
+		"description": "触发 LoneScale 工作流",
+		"displayName": "LoneScale 触发器"
+	},
+	"nodeView": {
+		"workflow.description": "选择一个工作流。从列表中选择",
+		"workflow.displayName": "工作流名称"
+	}
+}

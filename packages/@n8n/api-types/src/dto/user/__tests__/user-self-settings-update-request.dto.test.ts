@@ -178,4 +178,17 @@ describe('UserSelfSettingsUpdateRequestDto', () => {
 			}
 		});
 	});
+
+	describe('locale', () => {
+		it.each(['zh-CN', 'en', null])('should pass validation with locale %s', (locale) => {
+			expect(UserSelfSettingsUpdateRequestDto.safeParse({ locale }).success).toBe(true);
+		});
+
+		it('should fail validation with a locale that is not a string', () => {
+			const result = UserSelfSettingsUpdateRequestDto.safeParse({ locale: 42 });
+
+			expect(result.success).toBe(false);
+			expect(result.error?.issues[0].path).toEqual(['locale']);
+		});
+	});
 });

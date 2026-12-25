@@ -108,5 +108,47 @@ describe('LmChatDeepSeek', () => {
 			);
 			expect(result).toEqual({ response: expect.any(Object) });
 		});
+
+		it('should send thinking and official DeepSeek parameters in modelKwargs', async () => {
+			const ctx = setupMockContext();
+			ctx.getNodeParameter = vi.fn().mockImplementation((paramName: string) => {
+				if (paramName === 'model') return 'deepseek-flash';
+				if (paramName === 'options') {
+					return {
+						thinkingMode: 'disabled',
+						reasoningEffort: 'low',
+						responseFormat: 'json_object',
+						stop: 'END, STOP',
+						logprobs: true,
+						topLogprobs: 5,
+						userId: 'user-1',
+						safetyCheckLevel: 'high',
+					};
+				}
+				return undefined;
+			});
+
+			await node.supplyData.call(ctx, 0);
+
+			expect(MockedChatOpenAI).toHaveBeenCalledWith(
+				expect.objectContaining({
+					modelKwargs: {
+						response_format: { type: 'json_object' },
+						thinking: { type: 'disabled' },
+						reasoning_effort: 'low',
+						stop: ['END', 'STOP'],
+						logprobs: true,
+						top_logprobs: 5,
+						user_id: 'user-1',
+						safety_check: { level: 'high' },
+					},
+				}),
+			);
+			const callArgs = MockedChatOpenAI.mock.calls[0]?.[0] as unknown as Record<string, unknown>;
+			expect(callArgs).not.toHaveProperty('thinkingMode');
+			expect(callArgs).not.toHaveProperty('reasoningEffort');
+			expect(callArgs).not.toHaveProperty('userId');
+			expect(callArgs).not.toHaveProperty('safetyCheckLevel');
+		});
 	});
 });

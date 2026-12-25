@@ -1,0 +1,26 @@
+{
+	"header": {
+		"description": "将 n8n 工具公开为 MCP 服务器端点",
+		"displayName": "MCP 服务器触发器"
+	},
+	"nodeView": {
+		"authentication.description": "身份验证方式",
+		"authentication.displayName": "身份验证",
+		"authentication.options.bearerAuth.displayName": "Bearer 认证",
+		"authentication.options.headerAuth.displayName": "Header 认证",
+		"authentication.options.n8nOAuth2.description": "要求用户同意使用其 n8n 账户",
+		"authentication.options.n8nOAuth2.displayName": "n8n 用户认证（OAuth2）",
+		"authentication.options.none.displayName": "无",
+		"includeUserInOutput.description": "是否在触发器输出以及连接工具收到的请求中包含调用用户的 ID、电子邮件和姓名",
+		"includeUserInOutput.displayName": "在输出中包含用户",
+		"instructions.description": "MCP 客户端连接时发送给它们。支持服务器指令的客户端通常会将它们添加到模型的系统提示中——用于跨多个工具的指导，例如工具选择规则或多步骤工作流。",
+		"instructions.displayName": "指令",
+		"path.description": "此 MCP 服务器的基础路径",
+		"path.displayName": "路径",
+		"path.placeholder": "webhook",
+		"requireExecuteAccess.description": "触发用户是否还必须拥有在其所属项目中执行工作流的权限",
+		"requireExecuteAccess.displayName": "需要工作流执行权限",
+		"trustedSource.description": "其访问令牌可调用此 MCP 服务器的身份提供商",
+		"trustedSource.displayName": "受信任来源名称或 ID"
+	}
+}

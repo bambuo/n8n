@@ -1,0 +1,20 @@
+{
+	"header": {
+		"description": "通过 webhook 处理 Bitbucket 事件",
+		"displayName": "Bitbucket 触发器"
+	},
+	"nodeView": {
+		"authentication.displayName": "身份验证",
+		"authentication.options.accessToken.displayName": "访问令牌",
+		"authentication.options.password.displayName": "密码（已弃用）",
+		"events.description": "要监听的事件。从列表中选择，或使用<a href=\"https://docs.n8n.io/code/expressions/\">表达式</a>指定 ID。",
+		"events.displayName": "事件名称或 ID",
+		"repository.description": "要监听事件的仓库。从列表中选择，或使用<a href=\"https://docs.n8n.io/code/expressions/\">表达式</a>指定 ID。",
+		"repository.displayName": "仓库名称或 ID",
+		"resource.displayName": "资源",
+		"resource.options.repository.displayName": "仓库",
+		"resource.options.workspace.displayName": "工作区",
+		"workspace.description": "要监听事件的仓库。从列表中选择，或使用<a href=\"https://docs.n8n.io/code/expressions/\">表达式</a>指定 ID。",
+		"workspace.displayName": "工作区名称或 ID"
+	}
+}

@@ -844,7 +844,7 @@ onMounted(() => {
 			</N8nNotice>
 
 			<div v-if="otherFiles.length" class="mb-xs">
-				<N8nText bold size="medium">Additional changes to be pulled:</N8nText>
+				<N8nText bold size="medium">{{ i18n.baseText('sourceControl.pull.additionalChanges') }}</N8nText>
 				<N8nText size="small">{{ otherFilesText }}</N8nText>
 			</div>
 			<N8nCallout

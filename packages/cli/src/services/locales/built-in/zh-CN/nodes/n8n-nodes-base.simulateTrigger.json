@@ -1,0 +1,15 @@
+{
+	"header": {
+		"description": "模拟触发节点",
+		"displayName": "模拟触发器"
+	},
+	"nodeView": {
+		"executionDuration.description": "执行持续时间（毫秒）",
+		"executionDuration.displayName": "执行持续时间（毫秒）",
+		"icon.description": "选择节点类型以显示相应图标",
+		"icon.displayName": "画布上显示的图标",
+		"jsonOutput.displayName": "输出（JSON）",
+		"subtitle.displayName": "副标题",
+		"subtitle.placeholder": "例如 'record: read'"
+	}
+}

@@ -1,0 +1,28 @@
+{
+	"header": {
+		"defaultName": "AMQP 发送器",
+		"description": "通过 AMQP 1.0 发送原始消息，每个条目执行一次",
+		"displayName": "AMQP 发送器工具"
+	},
+	"nodeView": {
+		"headerParametersJson.description": "以 JSON（扁平对象）形式表示的标头参数。作为 amqp-message 元信息中的 application_properties 发送。",
+		"headerParametersJson.displayName": "标头",
+		"options.displayName": "选项",
+		"options.options.containerId.description": "将作为 container_id 传递给 RHEA 后端",
+		"options.options.containerId.displayName": "容器 ID",
+		"options.options.dataAsObject.description": "是否将数据作为对象发送",
+		"options.options.dataAsObject.displayName": "数据作为对象",
+		"options.options.reconnect.description": "断开连接时是否自动重新连接",
+		"options.options.reconnect.displayName": "重新连接",
+		"options.options.reconnectLimit.description": "最大重新连接尝试次数",
+		"options.options.reconnectLimit.displayName": "重新连接限制",
+		"options.options.sendOnlyProperty.description": "要发送的唯一属性。如果为空，则发送整个条目。",
+		"options.options.sendOnlyProperty.displayName": "发送属性",
+		"options.placeholder": "添加选项",
+		"sink.description": "要发布到的队列或主题名称",
+		"sink.displayName": "队列 / 主题",
+		"sink.placeholder": "例如 topic://sourcename.something",
+		"toolDescription.description": "向 LLM 说明此工具的用途，良好且具体的描述可让 LLM 更频繁地产生预期结果",
+		"toolDescription.displayName": "描述"
+	}
+}

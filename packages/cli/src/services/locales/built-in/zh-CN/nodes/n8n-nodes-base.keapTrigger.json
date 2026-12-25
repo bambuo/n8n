@@ -1,0 +1,12 @@
+{
+	"header": {
+		"description": "当 Infusionsoft 事件发生时启动工作流",
+		"displayName": "Keap 触发器"
+	},
+	"nodeView": {
+		"eventId.description": "从列表中选择，或使用<a href=\"https://docs.n8n.io/code/expressions/\">表达式</a>指定 ID",
+		"eventId.displayName": "活动名称或 ID",
+		"rawData.description": "是否完全按照从 API 接收到的原样返回数据",
+		"rawData.displayName": "原始数据"
+	}
+}

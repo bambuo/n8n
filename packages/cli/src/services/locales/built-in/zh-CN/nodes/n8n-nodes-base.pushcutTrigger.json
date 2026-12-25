@@ -1,0 +1,10 @@
+{
+	"header": {
+		"description": "当 Pushcut 事件发生时启动工作流",
+		"displayName": "Pushcut 触发器"
+	},
+	"nodeView": {
+		"actionName.description": "选择任意名称。它将在应用中显示为服务器操作。",
+		"actionName.displayName": "操作名称"
+	}
+}

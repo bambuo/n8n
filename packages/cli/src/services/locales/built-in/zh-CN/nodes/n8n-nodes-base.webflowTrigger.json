@@ -1,0 +1,22 @@
+{
+	"header": {
+		"description": "通过 Webhook 处理 Webflow 事件",
+		"displayName": "Webflow 触发器"
+	},
+	"nodeView": {
+		"authentication.displayName": "身份验证",
+		"authentication.options.accessToken.displayName": "访问令牌",
+		"authentication.options.oAuth2.displayName": "OAuth2",
+		"event.displayName": "事件",
+		"event.options.collection_item_changed.displayName": "集合项目已更新",
+		"event.options.collection_item_created.displayName": "集合项目已创建",
+		"event.options.collection_item_deleted.displayName": "集合项目已删除",
+		"event.options.ecomm_inventory_changed.displayName": "电商库存已变更",
+		"event.options.ecomm_new_order.displayName": "电商新订单",
+		"event.options.ecomm_order_changed.displayName": "电商订单已变更",
+		"event.options.form_submission.displayName": "表单提交",
+		"event.options.site_publish.displayName": "站点发布",
+		"site.description": "将触发事件的站点。从列表中选择，或使用<a href=\"https://docs.n8n.io/code/expressions/\">表达式</a>指定 ID。",
+		"site.displayName": "站点名称或 ID"
+	}
+}

@@ -1,0 +1,24 @@
+{
+	"header": {
+		"description": "当 Figma 事件发生时启动工作流",
+		"displayName": "Figma 触发器（Beta）"
+	},
+	"nodeView": {
+		"authentication.displayName": "身份验证",
+		"authentication.options.accessToken.displayName": "访问令牌",
+		"authentication.options.oAuth2.displayName": "OAuth2",
+		"teamId.description": "触发器将监控此 Figma 团队的变更。在 Web 浏览器中查看 Figma 团队页面时，可以在其 URL 中找到团队 ID：figma.com/files/team/{TEAM-ID}/。",
+		"teamId.displayName": "团队 ID",
+		"triggerOn.displayName": "触发条件",
+		"triggerOn.options.fileComment.description": "当有人评论文件时触发",
+		"triggerOn.options.fileComment.displayName": "文件已评论",
+		"triggerOn.options.fileDelete.description": "每当文件被删除时触发。如果文件夹被删除，则不会触发该文件夹内的所有文件。",
+		"triggerOn.options.fileDelete.displayName": "文件已删除",
+		"triggerOn.options.fileUpdate.description": "每当文件保存或被删除时触发。这会在文件关闭时或更改后 30 秒内发生。",
+		"triggerOn.options.fileUpdate.displayName": "文件已更新",
+		"triggerOn.options.fileVersionUpdate.description": "每当在文件的版本历史中创建命名版本时触发",
+		"triggerOn.options.fileVersionUpdate.displayName": "文件版本已更新",
+		"triggerOn.options.libraryPublish.description": "每当发布库文件时触发",
+		"triggerOn.options.libraryPublish.displayName": "库发布"
+	}
+}

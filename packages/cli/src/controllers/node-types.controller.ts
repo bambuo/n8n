@@ -87,9 +87,6 @@ export class NodeTypesController {
 		}
 
 		const description = await this.nodeTypes.getDescriptionWithTranslation(name, version, 'en');
-		// A tool variant of a node stays English.
-		return this.nodeTypes.resolveBaseName(name).isSyntheticTool
-			? description
-			: await this.nodeTranslationsService.translateNode(locale, name, description);
+		return await this.nodeTranslationsService.translateNode(locale, name, description);
 	}
 }

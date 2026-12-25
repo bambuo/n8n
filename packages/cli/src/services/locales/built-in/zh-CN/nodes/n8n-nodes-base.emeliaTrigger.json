@@ -1,0 +1,17 @@
+{
+	"header": {
+		"description": "通过 webhook 处理 Emelia 营销活动活动事件",
+		"displayName": "Emelia 触发器"
+	},
+	"nodeView": {
+		"campaignId.description": "从列表中选择，或使用<a href=\"https://docs.n8n.io/code/expressions/\">表达式</a>指定 ID",
+		"campaignId.displayName": "营销活动名称或 ID",
+		"events.displayName": "事件",
+		"events.options.bounced.displayName": "邮件退回",
+		"events.options.clicked.displayName": "链接已点击",
+		"events.options.opened.displayName": "邮件已打开",
+		"events.options.replied.displayName": "邮件已回复",
+		"events.options.sent.displayName": "邮件已发送",
+		"events.options.unsubscribed.displayName": "联系人已退订"
+	}
+}

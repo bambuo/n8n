@@ -1,0 +1,14 @@
+{
+	"header": {
+		"description": "在 Twilio 更新时启动工作流",
+		"displayName": "Twilio 触发器"
+	},
+	"nodeView": {
+		"callTriggerNotice.displayName": "“新通话”事件最多可能需要三十分钟才能触发",
+		"updates.displayName": "触发条件",
+		"updates.options.com.twilio.messaging.inbound-message.received.description": "收到短信时",
+		"updates.options.com.twilio.messaging.inbound-message.received.displayName": "新短信",
+		"updates.options.com.twilio.voice.insights.call-summary.complete.description": "收到通话时",
+		"updates.options.com.twilio.voice.insights.call-summary.complete.displayName": "新通话"
+	}
+}

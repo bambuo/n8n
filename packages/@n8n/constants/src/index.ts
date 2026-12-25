@@ -4,6 +4,7 @@ export * from './client';
 export * from './community-nodes';
 export * from './csp';
 export * from './instance';
+export * from './locale';
 export * from './execution';
 export * from './logstreaming';
 export * from './nodes';

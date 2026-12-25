@@ -1,0 +1,10 @@
+{
+	"header": {
+		"description": "使用向量存储作为检索器",
+		"displayName": "向量存储检索器"
+	},
+	"nodeView": {
+		"topK.description": "要返回的最大结果数",
+		"topK.displayName": "限制"
+	}
+}

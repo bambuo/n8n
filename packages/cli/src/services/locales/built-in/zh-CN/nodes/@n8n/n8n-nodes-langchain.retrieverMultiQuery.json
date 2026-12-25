@@ -1,0 +1,13 @@
+{
+	"header": {
+		"description": "自动进行提示调优、生成多样化查询并扩展文档池以增强检索。",
+		"displayName": "多查询检索器"
+	},
+	"nodeView": {
+		"options.description": "要添加的附加选项",
+		"options.displayName": "选项",
+		"options.options.queryCount.description": "要生成的给定问题的不同版本数量",
+		"options.options.queryCount.displayName": "查询数量",
+		"options.placeholder": "添加选项"
+	}
+}

@@ -1,0 +1,11 @@
+{
+	"header": {
+		"description": "当发生服务器发送事件时触发工作流",
+		"displayName": "SSE 触发器"
+	},
+	"nodeView": {
+		"url.description": "接收 SSE 的 URL",
+		"url.displayName": "URL",
+		"url.placeholder": "http://example.com"
+	}
+}

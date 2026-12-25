@@ -1,0 +1,30 @@
+{
+	"header": {
+		"description": "当 Onfleet 事件发生时启动工作流",
+		"displayName": "Onfleet 触发器"
+	},
+	"nodeView": {
+		"additionalFields.displayName": "附加字段",
+		"additionalFields.options.name.description": "用于标识的 webhook 名称",
+		"additionalFields.options.name.displayName": "名称",
+		"additionalFields.placeholder": "添加字段",
+		"triggerOn.displayName": "触发条件",
+		"triggerOn.options.SMSRecipientOptOut.displayName": "短信收件人退订",
+		"triggerOn.options.smsRecipientResponseMissed.displayName": "短信收件人未响应",
+		"triggerOn.options.taskArrival.displayName": "任务到达",
+		"triggerOn.options.taskAssigned.displayName": "任务已分配",
+		"triggerOn.options.taskCloned.displayName": "任务已克隆",
+		"triggerOn.options.taskCompleted.displayName": "任务已完成",
+		"triggerOn.options.taskCreated.displayName": "任务已创建",
+		"triggerOn.options.taskDelayed.displayName": "任务已延迟",
+		"triggerOn.options.taskDeleted.displayName": "任务已删除",
+		"triggerOn.options.taskEta.displayName": "任务预计完成时间",
+		"triggerOn.options.taskFailed.displayName": "任务失败",
+		"triggerOn.options.taskStarted.displayName": "任务已开始",
+		"triggerOn.options.taskUnassigned.displayName": "任务已取消分配",
+		"triggerOn.options.taskUpdated.displayName": "任务已更新",
+		"triggerOn.options.workerCreated.displayName": "工作人员已创建",
+		"triggerOn.options.workerDeleted.displayName": "工作人员已删除",
+		"triggerOn.options.workerDuty.displayName": "工作人员值班"
+	}
+}

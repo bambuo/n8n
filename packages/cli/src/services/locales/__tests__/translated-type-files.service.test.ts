@@ -76,6 +76,12 @@ describe('TranslatedTypeFilesService', () => {
 
 	const messages = (level: 'warn' | 'info') => logger[level].mock.calls.map(([message]) => message);
 
+	// The built-in translations of zh-CN apply in every write; a separate test covers them.
+	const operatorMessages = (level: 'warn' | 'info') =>
+		messages(level).filter(
+			(message) => !message.startsWith('Applied the node translations of the locale "zh-CN".'),
+		);
+
 	beforeEach(() => {
 		rootDir = mkdtempSync(path.join(tmpdir(), 'n8n-translated-types-test-'));
 		localesDir = path.join(rootDir, 'locales');
@@ -147,12 +153,14 @@ describe('TranslatedTypeFilesService', () => {
 		expect(readdirSync(typesDir).sort()).toEqual([
 			'credentials.de.json',
 			'credentials.es.json',
+			'credentials.zh-CN.json',
 			'nodes.de.json',
 			'nodes.es.json',
+			'nodes.zh-CN.json',
 		]);
 		expect(displayNames('nodes.es.json')).toEqual([
 			'Correo Gmail',
-			'Gmail Tool',
+			'Herramienta Gmail',
 			'Agente de IA',
 			'Slack',
 		]);
@@ -169,11 +177,57 @@ describe('TranslatedTypeFilesService', () => {
 		// A language without node files gets a copy with the English text
 		expect(readTypeFile('nodes.de.json')).toEqual(TYPES.nodes);
 		expect(readTypeFile('credentials.de.json')).toEqual(TYPES.credentials);
-		expect(messages('info')).toEqual([
+		expect(operatorMessages('info')).toEqual([
 			'Applied the node translations of the locale "de". Files that match no installed node or credential type: 0. Keys that match no parameter: 0. Keys in files of node packages that match no parameter: 0.',
-			'Applied the node translations of the locale "es". Files that match no installed node or credential type: 2 (nodes/n8n-nodes-base.gmailTool.json, nodes/n8n-nodes-base.notInstalled.json). Keys that match no parameter: 1. Keys in files of node packages that match no parameter: 0.',
+			'Applied the node translations of the locale "es". Files that match no installed node or credential type: 1 (nodes/n8n-nodes-base.notInstalled.json). Keys that match no parameter: 1. Keys in files of node packages that match no parameter: 0.',
 		]);
 		expect(messages('warn')).toEqual([]);
+	});
+
+	it('writes the translations that n8n ships for a built-in node type', async () => {
+		await localesService.loadFromDir(localesDir);
+		const openAiNode = {
+			displayName: 'OpenAI',
+			name: '@n8n/n8n-nodes-langchain.openAi',
+			description: 'Message an assistant or GPT, analyze images, generate audio, etc.',
+			version: 2.3,
+			properties: [
+				{ displayName: 'Text Input', name: 'text', type: 'string', default: '' },
+				{
+					displayName: 'Resource',
+					name: 'resource',
+					type: 'options',
+					default: 'image',
+					options: [{ name: 'Image', value: 'image' }],
+				},
+			],
+		} as INodeTypeDescription;
+
+		await service.write({ nodes: [openAiNode], credentials: [] });
+
+		expect(readTypeFile('nodes.zh-CN.json')[0]).toEqual({
+			displayName: 'OpenAI',
+			name: '@n8n/n8n-nodes-langchain.openAi',
+			description: '向助手或 GPT 发送消息、分析图片、生成音频等。',
+			version: 2.3,
+			properties: [
+				{
+					displayName: '文本输入',
+					englishDisplayName: 'Text Input',
+					name: 'text',
+					type: 'string',
+					default: '',
+				},
+				{
+					displayName: '资源',
+					englishDisplayName: 'Resource',
+					name: 'resource',
+					type: 'options',
+					default: 'image',
+					options: [{ name: '图片', value: 'image' }],
+				},
+			],
+		});
 	});
 
 	it('shows English text for a file that n8n must not use, and names the file in the log', async () => {
@@ -199,16 +253,21 @@ describe('TranslatedTypeFilesService', () => {
 		writeLocaleFile('es/nodes/n8n-nodes-base.gmail.json', { header: { displayName: 'Correo' } });
 		mkdirSync(path.join(localesDir, 'de'));
 		await localesService.loadFromDir(localesDir);
-		// The languages are written in the order "de", "es". The first node of "es" fails.
+		// The languages are written in the order "zh-CN", "de", "es". The first node of "es" fails.
 		let calls = 0;
 		recognizesNode = () => {
-			if (++calls === TYPES.nodes.length + 1) throw new Error('no translation');
+			if (++calls === TYPES.nodes.length * 2 + 1) throw new Error('no translation');
 			return true;
 		};
 
 		await service.write(TYPES);
 
-		expect(readdirSync(typesDir).sort()).toEqual(['credentials.de.json', 'nodes.de.json']);
+		expect(readdirSync(typesDir).sort()).toEqual([
+			'credentials.de.json',
+			'credentials.zh-CN.json',
+			'nodes.de.json',
+			'nodes.zh-CN.json',
+		]);
 		expect(messages('warn')).toEqual([
 			'Could not write the translated node descriptions of the locale "es". Its node and credential text shows in English.',
 		]);
@@ -232,9 +291,11 @@ describe('TranslatedTypeFilesService', () => {
 		expect(readdirSync(typesDir).sort()).toEqual([
 			'credentials.es.json',
 			'credentials.json',
+			'credentials.zh-CN.json',
 			'node-versions.json',
 			'nodes.es.json',
 			'nodes.json',
+			'nodes.zh-CN.json',
 		]);
 	});
 
@@ -323,7 +384,7 @@ describe('TranslatedTypeFilesService', () => {
 			expect(
 				readTypeFile('credentials.es.json')[0].properties.map(({ displayName }) => displayName),
 			).toEqual(['Secreto del operador', 'Región del paquete']);
-			expect(messages('info')).toEqual([
+			expect(operatorMessages('info')).toEqual([
 				'Applied the node translations of the locale "es". Files that match no installed node or credential type: 0. Keys that match no parameter: 0. Keys in files of node packages that match no parameter: 1.',
 			]);
 		});

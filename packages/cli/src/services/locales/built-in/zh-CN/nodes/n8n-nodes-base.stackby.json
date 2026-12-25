@@ -1,0 +1,33 @@
+{
+	"header": {
+		"description": "在 Stackby 中读取、写入和删除数据",
+		"displayName": "Stackby"
+	},
+	"nodeView": {
+		"additionalFields.displayName": "附加字段",
+		"additionalFields.options.view.description": "Stories 表中视图的名称或 ID。如果设置，则仅返回该视图中的记录。记录将按照视图的顺序排序。",
+		"additionalFields.options.view.displayName": "视图",
+		"additionalFields.options.view.placeholder": "所有 Stories",
+		"additionalFields.placeholder": "添加字段",
+		"columns.description": "用作新行各列的属性列表，以逗号分隔",
+		"columns.displayName": "列",
+		"columns.placeholder": "id,name,description",
+		"id.description": "要返回的记录的 ID",
+		"id.displayName": "ID",
+		"limit.description": "要返回的最大结果数",
+		"limit.displayName": "限制",
+		"operation.displayName": "操作",
+		"operation.options.append.displayName": "追加",
+		"operation.options.delete.displayName": "删除",
+		"operation.options.list.displayName": "列表",
+		"operation.options.read.displayName": "读取",
+		"operation.placeholder": "要执行的操作",
+		"returnAll.description": "是返回所有结果，还是仅返回到指定上限",
+		"returnAll.displayName": "返回全部",
+		"stackId.description": "要访问的堆栈 ID",
+		"stackId.displayName": "堆栈 ID",
+		"table.description": "输入表名称",
+		"table.displayName": "表",
+		"table.placeholder": "Stories"
+	}
+}

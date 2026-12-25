@@ -1,0 +1,26 @@
+{
+	"header": {
+		"defaultName": "MQTT",
+		"description": "将消息推送到 MQTT",
+		"displayName": "MQTT 工具"
+	},
+	"nodeView": {
+		"message.description": "要发布的消息",
+		"message.displayName": "消息",
+		"options.displayName": "选项",
+		"options.options.qos.description": "QoS 订阅级别",
+		"options.options.qos.displayName": "QoS",
+		"options.options.qos.options.0.displayName": "最多接收一次",
+		"options.options.qos.options.1.displayName": "至少接收一次",
+		"options.options.qos.options.2.displayName": "恰好接收一次",
+		"options.options.retain.description": "通常，如果发布者向某个主题发布消息，而没有人订阅该主题，消息会被代理直接丢弃。不过，发布者可以通过将 retain 标志设为 true，告知代理保留该主题上的最后一条消息。",
+		"options.options.retain.displayName": "保留",
+		"options.placeholder": "添加选项",
+		"sendInputData.description": "是否将节点接收的数据作为 JSON 发送",
+		"sendInputData.displayName": "发送输入数据",
+		"toolDescription.description": "向 LLM 说明此工具的用途，良好且具体的描述可让 LLM 更频繁地产生预期结果",
+		"toolDescription.displayName": "描述",
+		"topic.description": "要发布到的主题",
+		"topic.displayName": "主题"
+	}
+}

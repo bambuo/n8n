@@ -2,6 +2,9 @@
 import ChatMarkdown from '@/features/ai/shared/components/ChatMarkdown/ChatMarkdown.vue';
 import type { ChatMessageContentChunk } from '@n8n/api-types';
 import ChatHubButtons from './ChatHubButtons.vue';
+import { useI18n } from '@n8n/i18n';
+
+const i18n = useI18n();
 
 const {
 	source,
@@ -35,14 +38,14 @@ const emit = defineEmits<{ openArtifact: [title: string] }>();
 		:class="$style.command"
 		@click="emit('openArtifact', source.command.title)"
 	>
-		Updated <b>{{ source.command.title }}</b>
+		{{ i18n.baseText('chatHub.markdown.updated') }} <b>{{ source.command.title }}</b>
 	</button>
 	<button
 		v-else-if="source.type === 'artifact-create' && !source.isIncomplete"
 		:class="$style.command"
 		@click="emit('openArtifact', source.command.title)"
 	>
-		Created <b>{{ source.command.title }}</b>
+		{{ i18n.baseText('chatHub.markdown.created') }} <b>{{ source.command.title }}</b>
 	</button>
 </template>
 

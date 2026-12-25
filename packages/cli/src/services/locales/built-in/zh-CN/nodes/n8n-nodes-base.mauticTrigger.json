@@ -1,0 +1,17 @@
+{
+	"header": {
+		"description": "通过 webhook 处理 Mautic 事件",
+		"displayName": "Mautic 触发器"
+	},
+	"nodeView": {
+		"authentication.displayName": "身份验证",
+		"authentication.options.credentials.displayName": "凭据",
+		"authentication.options.oAuth2.displayName": "OAuth2",
+		"events.description": "从列表中选择，或使用<a href=\"https://docs.n8n.io/code/expressions/\">表达式</a>指定 ID",
+		"events.displayName": "事件名称或 ID",
+		"eventsOrder.description": "单个 webhook 中排队事件的排序方向。可为“DESC”或“ASC”。",
+		"eventsOrder.displayName": "事件顺序",
+		"eventsOrder.options.ASC.displayName": "ASC",
+		"eventsOrder.options.DESC.displayName": "DESC"
+	}
+}

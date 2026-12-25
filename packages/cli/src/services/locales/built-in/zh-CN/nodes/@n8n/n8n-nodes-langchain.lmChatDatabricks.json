@@ -1,0 +1,33 @@
+{
+	"header": {
+		"description": "用于 AI 链的高级用法",
+		"displayName": "Databricks 聊天模型"
+	},
+	"nodeView": {
+		"model.description": "Unity AI Gateway 模型服务。请从列表中选择，或输入其完整名称（catalog.schema.service）。",
+		"model.displayName": "模型",
+		"options.description": "要添加的附加选项",
+		"options.displayName": "选项",
+		"options.options.frequencyPenalty.description": "正值会根据新词元在目前文本中已有的出现频率对其进行惩罚，从而降低模型逐字重复同一行的可能性",
+		"options.options.frequencyPenalty.displayName": "频率惩罚",
+		"options.options.maxRetries.description": "尝试的最大重试次数",
+		"options.options.maxRetries.displayName": "最大重试次数",
+		"options.options.maxTokens.description": "补全内容中可生成的最大 token 数。大多数模型的上下文长度为 2048 个 token（最新模型除外，其支持 32,768 个）。",
+		"options.options.maxTokens.displayName": "最大 Token 数",
+		"options.options.presencePenalty.description": "正值会根据新词元是否已在目前文本中出现对其进行惩罚，从而提高模型谈论新话题的可能性",
+		"options.options.presencePenalty.displayName": "存在惩罚",
+		"options.options.responseFormat.displayName": "响应格式",
+		"options.options.responseFormat.options.json_object.description": "启用 JSON 模式，可确保模型生成的消息为有效 JSON",
+		"options.options.responseFormat.options.json_object.displayName": "JSON",
+		"options.options.responseFormat.options.text.description": "常规文本响应",
+		"options.options.responseFormat.options.text.displayName": "文本",
+		"options.options.temperature.description": "控制随机性：降低该值可减少补全内容的随机性。当温度接近零时，模型会变得确定且重复。",
+		"options.options.temperature.displayName": "采样温度",
+		"options.options.timeout.description": "请求允许的最长时间（毫秒）",
+		"options.options.timeout.displayName": "超时",
+		"options.options.topP.description": "通过核采样控制多样性：0.5 表示考虑所有按可能性加权的选项中的一半。通常建议调整此项或温度，但不要同时调整两者。",
+		"options.options.topP.displayName": "Top P",
+		"options.placeholder": "添加选项",
+		"notice.displayName": "如果使用 JSON 响应格式，您必须在链或代理的提示中包含单词 \"json\"。此外，请确保所选模型服务支持 JSON 模式。"
+	}
+}

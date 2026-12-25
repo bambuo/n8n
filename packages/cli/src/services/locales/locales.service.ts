@@ -1,9 +1,11 @@
 import type { FrontendSettings } from '@n8n/api-types';
 import { Logger } from '@n8n/backend-common';
 import { GlobalConfig } from '@n8n/config';
+import { BUILT_IN_LOCALES } from '@n8n/constants';
 import { Service } from '@n8n/di';
 import { InstanceSettings } from 'n8n-core';
 import { createHash } from 'node:crypto';
+import { existsSync } from 'node:fs';
 import { mkdir, readdir, realpath, rm, stat, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 
@@ -19,6 +21,9 @@ const UI_CATALOG_FILE = 'ui.json';
 /** The English catalog has about 1 MB. A larger file is not a catalog of UI text. */
 const MAX_UI_CATALOG_SIZE_MB = 10;
 
+/** Folder with the node and credential translation files that n8n ships for a built-in locale. */
+const BUILT_IN_TRANSLATIONS_DIR = path.join(__dirname, 'built-in');
+
 type AvailableLocale = FrontendSettings['availableLocales'][number];
 
 type UiCatalog = { fileName: string; content: string };
@@ -33,8 +38,8 @@ const toRealPath = async (target: string) => {
 };
 
 /**
- * Holds the languages that the operator supplies in a locales folder. English is always
- * available and has no folder.
+ * Holds the languages that the operator supplies in a locales folder, and the languages that the
+ * editor ships in its bundle. English is always available and has no folder.
  */
 @Service()
 export class LocalesService {
@@ -47,7 +52,9 @@ export class LocalesService {
 		private readonly globalConfig: GlobalConfig,
 		private readonly instanceSettings: InstanceSettings,
 		private readonly nodeTranslationsService: NodeTranslationsService,
-	) {}
+	) {
+		this.registerBuiltInTranslations();
+	}
 
 	/**
 	 * Reads the languages of a locales folder and writes the copies that the server serves. A bad
@@ -57,6 +64,7 @@ export class LocalesService {
 		this.isLoaded = true;
 		this.locales.clear();
 		this.nodeTranslationsService.clear();
+		this.registerBuiltInTranslations();
 
 		if (await this.overlapsCatalogsDir(localesDir)) {
 			this.logger.warn(
@@ -126,7 +134,13 @@ export class LocalesService {
 	}
 
 	getAvailableLocales(): AvailableLocale[] {
-		return [{ code: 'en' }, ...this.locales.values()];
+		// A locale folder of the operator supplies a built-in locale too. Its entry replaces the
+		// built-in entry, so that the editor uses the catalog of the folder.
+		const builtInLocales = BUILT_IN_LOCALES.filter((code) => !this.locales.has(code)).map(
+			(code) => ({ code }),
+		);
+
+		return [{ code: 'en' }, ...builtInLocales, ...this.locales.values()];
 	}
 
 	/** Accepts a code in any letter case, for example `pt-br` for the locale `pt-BR`. */
@@ -159,9 +173,24 @@ export class LocalesService {
 	toAvailableCode(code: string): string | undefined {
 		const canonicalCode = toLocaleCode(code);
 		const isAvailable =
-			canonicalCode === 'en' || (canonicalCode !== undefined && this.locales.has(canonicalCode));
+			canonicalCode === 'en' ||
+			this.isBuiltIn(canonicalCode) ||
+			this.locales.has(canonicalCode ?? '');
 
 		return isAvailable ? canonicalCode : undefined;
+	}
+
+	/** Returns true for a language whose UI catalog the editor ships in its bundle. */
+	private isBuiltIn(code: string | undefined): boolean {
+		return code !== undefined && (BUILT_IN_LOCALES as readonly string[]).includes(code);
+	}
+
+	/** Registers the node and credential translation files that n8n ships for built-in locales. */
+	private registerBuiltInTranslations(): void {
+		for (const code of BUILT_IN_LOCALES) {
+			const folder = path.join(BUILT_IN_TRANSLATIONS_DIR, code);
+			if (existsSync(folder)) this.nodeTranslationsService.addLocale(code, folder, folder);
+		}
 	}
 
 	private get catalogsDir(): string {

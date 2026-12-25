@@ -1,0 +1,16 @@
+{
+	"header": {
+		"description": "在您的 n8n 实例上处理事件并执行操作",
+		"displayName": "n8n 触发器"
+	},
+	"nodeView": {
+		"events.description": "指定执行发生的条件：\n\t\t\t\t<ul>\n\t\t\t\t\t<li><b>已发布工作流已更新</b>：当工作流版本从已发布状态发布时触发（工作流之前已发布）</li>\n\t\t\t\t\t<li><b>实例已启动</b>：当此 n8n 实例启动或重新启动时触发</li>\n\t\t\t\t\t<li><b>工作流已发布</b>：当工作流版本从未发布状态发布时触发（工作流之前未发布）</li>\n\t\t\t\t</ul>",
+		"events.displayName": "事件",
+		"events.options.activate.description": "当工作流版本从未发布状态发布时触发（工作流之前未发布）",
+		"events.options.activate.displayName": "工作流已发布",
+		"events.options.init.description": "当此 n8n 实例启动或重新启动时触发",
+		"events.options.init.displayName": "实例已启动",
+		"events.options.update.description": "当工作流版本从已发布状态发布时触发（工作流之前已发布）",
+		"events.options.update.displayName": "已发布工作流已更新"
+	}
+}

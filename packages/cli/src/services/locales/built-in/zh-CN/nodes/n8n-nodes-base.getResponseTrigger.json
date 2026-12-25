@@ -1,0 +1,28 @@
+{
+	"header": {
+		"description": "当 GetResponse 事件发生时启动工作流",
+		"displayName": "GetResponse 触发器"
+	},
+	"nodeView": {
+		"authentication.displayName": "身份验证",
+		"authentication.options.apiKey.displayName": "API 密钥",
+		"authentication.options.oAuth2.displayName": "OAuth2",
+		"events.displayName": "事件",
+		"events.options.click.description": "当电子邮件被点击时接收通知",
+		"events.options.click.displayName": "邮件已点击",
+		"events.options.open.description": "当电子邮件被打开时接收通知",
+		"events.options.open.displayName": "邮件已打开",
+		"events.options.subscribe.description": "当客户订阅列表时接收通知",
+		"events.options.subscribe.displayName": "客户已订阅",
+		"events.options.survey.description": "当调查被提交时接收通知",
+		"events.options.survey.displayName": "调查已提交",
+		"events.options.unsubscribe.description": "当客户从列表退订时接收通知",
+		"events.options.unsubscribe.displayName": "客户已退订",
+		"listIds.description": "从列表中选择，或使用<a href=\"https://docs.n8n.io/code/expressions/\">表达式</a>指定 ID",
+		"listIds.displayName": "列表名称或 ID",
+		"options.displayName": "选项",
+		"options.options.delete.description": "是否删除当前订阅",
+		"options.options.delete.displayName": "删除当前订阅",
+		"options.placeholder": "添加选项"
+	}
+}

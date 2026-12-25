@@ -1,0 +1,28 @@
+{
+	"header": {
+		"description": "通过 webhook 处理 Cal.com 事件",
+		"displayName": "Cal.com 触发器"
+	},
+	"nodeView": {
+		"events.displayName": "事件",
+		"events.options.BOOKING_CANCELLED.description": "当 Cal 事件被取消时接收通知",
+		"events.options.BOOKING_CANCELLED.displayName": "预约已取消",
+		"events.options.BOOKING_CREATED.description": "当创建新的 Cal 事件时接收通知",
+		"events.options.BOOKING_CREATED.displayName": "预约已创建",
+		"events.options.BOOKING_RESCHEDULED.description": "当 Cal 事件被重新安排时接收通知",
+		"events.options.BOOKING_RESCHEDULED.displayName": "预约已重新安排",
+		"events.options.MEETING_ENDED.description": "当 Cal 事件或会议结束时接收通知",
+		"events.options.MEETING_ENDED.displayName": "会议已结束",
+		"options.displayName": "选项",
+		"options.options.appId.description": "要监控的应用 ID",
+		"options.options.appId.displayName": "App ID",
+		"options.options.eventTypeId.description": "要监控的 EventType。从列表中选择，或使用<a href=\"https://docs.n8n.io/code/expressions/\">表达式</a>指定 ID。",
+		"options.options.eventTypeId.displayName": "EventType 名称或 ID",
+		"options.options.payloadTemplate.description": "用于自定义 webhook 负载的模板",
+		"options.options.payloadTemplate.displayName": "负载模板",
+		"options.placeholder": "添加字段",
+		"version.displayName": "API 版本",
+		"version.options.1.displayName": "v2.0 之前",
+		"version.options.2.displayName": "v2.0 及之后"
+	}
+}

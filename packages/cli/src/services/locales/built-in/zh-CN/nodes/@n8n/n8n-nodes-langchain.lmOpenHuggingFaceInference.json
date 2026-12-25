@@ -1,0 +1,27 @@
+{
+	"header": {
+		"description": "HuggingFaceInference 语言模型",
+		"displayName": "Hugging Face Inference 模型"
+	},
+	"nodeView": {
+		"model.displayName": "模型",
+		"notice.displayName": "此节点必须连接到 AI 链。<a data-action='openSelectiveNodeCreator' data-action-parameter-creatorview='AI'>插入一个</a>",
+		"options.description": "要添加的附加选项",
+		"options.displayName": "选项",
+		"options.options.endpointUrl.description": "自定义端点 URL",
+		"options.options.endpointUrl.displayName": "自定义推理端点",
+		"options.options.frequencyPenalty.description": "正值会根据新词元在目前文本中已有的出现频率对其进行惩罚，从而降低模型逐字重复同一行的可能性",
+		"options.options.frequencyPenalty.displayName": "频率惩罚",
+		"options.options.maxTokens.description": "补全内容中可生成的最大 token 数。大多数模型的上下文长度为 2048 个 token（最新模型除外，其支持 32,768 个）。",
+		"options.options.maxTokens.displayName": "最大 Token 数",
+		"options.options.presencePenalty.description": "正值会根据新词元是否已在目前文本中出现对其进行惩罚，从而提高模型谈论新话题的可能性",
+		"options.options.presencePenalty.displayName": "存在惩罚",
+		"options.options.temperature.description": "控制随机性：降低该值可减少补全内容的随机性。当温度接近零时，模型会变得确定且重复。",
+		"options.options.temperature.displayName": "采样温度",
+		"options.options.topK.description": "控制在采样操作中考虑用于生成新文本的顶部 token",
+		"options.options.topK.displayName": "Top K",
+		"options.options.topP.description": "通过核采样控制多样性：0.5 表示考虑所有按可能性加权的选项中的一半。通常建议调整此项或温度，但不要同时调整两者。",
+		"options.options.topP.displayName": "Top P",
+		"options.placeholder": "添加选项"
+	}
+}

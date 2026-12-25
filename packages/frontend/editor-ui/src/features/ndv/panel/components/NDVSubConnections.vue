@@ -326,7 +326,7 @@ defineExpose({
 									"
 								>
 									<template #content>
-										Add {{ connection.displayName }}
+										{{ i18n.baseText('ndvSubConnections.add', { interpolate: { connection: connection.displayName } }) }}
 										<template v-if="hasInputIssues(getConnectionContext(connection, index))">
 											<TitledList
 												:title="`${i18n.baseText('node.issues')}:`"

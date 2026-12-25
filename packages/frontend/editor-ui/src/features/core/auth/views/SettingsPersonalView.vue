@@ -3,7 +3,9 @@ import { ref, computed, reactive, onMounted, onBeforeUnmount } from 'vue';
 import { ROLE, type Role, type ChangeEmailRequestDto } from '@n8n/api-types';
 import { useI18n } from '@n8n/i18n';
 import { useToast } from '@n8n/composables/useToast';
+import { BUILT_IN_LOCALES } from '@n8n/constants';
 import { useDocumentTitle } from '@/app/composables/useDocumentTitle';
+import { loadUiCatalog, resolveLocale } from '@/app/init/uiCatalog';
 import type { ThemeOption } from '@/Interface';
 import type { IUser } from '@n8n/rest-api-client/api/users';
 import { MFA_DOCS_URL, VALID_EMAIL_REGEX } from '@/app/constants';
@@ -259,6 +261,36 @@ const themeItems = computed(
 function onThemeChange(value: SelectValue | undefined) {
 	const item = themeItems.value.find((option) => option.value === value);
 	if (item && item.value !== uiStore.theme) uiStore.setTheme(item.value);
+}
+
+/** Native name of a language, for example "English" or "中文（中国）". */
+function languageLabel(code: string): string {
+	try {
+		return new Intl.DisplayNames([code], { type: 'language', fallback: 'code' }).of(code) ?? code;
+	} catch {
+		return code;
+	}
+}
+
+const currentLocale = computed((): string => resolveLocale(currentUser.value?.settings?.locale));
+
+const languageItems = computed((): Array<SelectOptionBase<string>> => {
+	const codes = new Set<string>([
+		...(settingsStore.settings.availableLocales ?? []).map(({ code }) => code),
+		...BUILT_IN_LOCALES,
+	]);
+	return [...codes].map((code) => ({ value: code, label: languageLabel(code) }));
+});
+
+async function onLanguageChange(value: SelectValue | undefined) {
+	if (typeof value !== 'string' || value === currentLocale.value) return;
+
+	try {
+		await usersStore.updateUserSettings({ locale: value });
+		await loadUiCatalog(value);
+	} catch (e) {
+		showError(e, i18n.baseText('settings.personal.language.updateError'));
+	}
 }
 
 onMounted(() => {
@@ -629,6 +661,22 @@ onBeforeUnmount(() => {
 								</span>
 							</template>
 						</N8nSelect2>
+					</template>
+				</N8nSettingsRow>
+				<N8nSettingsRow
+					:title="i18n.baseText('settings.personal.language')"
+					:description="i18n.baseText('settings.personal.language.description')"
+					data-test-id="language-row"
+				>
+					<template #action>
+						<N8nSelect2
+							:model-value="currentLocale"
+							:items="languageItems"
+							size="medium"
+							:aria-label="i18n.baseText('settings.personal.language')"
+							data-test-id="language-select"
+							@update:model-value="onLanguageChange"
+						/>
 					</template>
 				</N8nSettingsRow>
 			</N8nSettingsRowGroup>

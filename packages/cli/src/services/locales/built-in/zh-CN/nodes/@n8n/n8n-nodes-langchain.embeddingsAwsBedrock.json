@@ -1,0 +1,23 @@
+{
+	"header": {
+		"description": "使用 Embeddings AWS Bedrock",
+		"displayName": "Embeddings AWS Bedrock"
+	},
+	"nodeView": {
+		"authentication.displayName": "身份验证",
+		"authentication.options.assumeRole.displayName": "AWS（代入角色）",
+		"authentication.options.iam.displayName": "AWS（IAM）",
+		"model.description": "将用于生成嵌入的模型或推理配置文件。<a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/foundation-models.html\">了解更多</a>。",
+		"model.displayName": "模型",
+		"notice.displayName": "此节点必须连接到向量存储。<a data-action='openSelectiveNodeCreator' data-action-parameter-connectiontype='ai_vectorStore'>插入一个</a>",
+		"options.description": "要添加的附加选项",
+		"options.displayName": "选项",
+		"options.options.additionalModelRequestFields.description": "以 JSON 形式传递的模型特定请求字段（例如 Titan <code>dimensions</code>/<code>normalize</code>、Cohere <code>input_type</code>/<code>truncate</code>）。请参阅 <a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/model-parameters.html\">AWS 模型参数文档</a>。",
+		"options.options.additionalModelRequestFields.displayName": "其他模型请求字段",
+		"options.options.maxRetries.description": "请求失败时尝试的最大重试次数",
+		"options.options.maxRetries.displayName": "最大重试次数",
+		"options.options.timeout.description": "请求允许的最长时间（毫秒）。设置为 0 可禁用。",
+		"options.options.timeout.displayName": "超时",
+		"options.placeholder": "添加选项"
+	}
+}

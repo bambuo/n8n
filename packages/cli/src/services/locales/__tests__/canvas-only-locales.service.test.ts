@@ -67,6 +67,7 @@ describe('CanvasOnlyLocalesService', () => {
 
 		expect(localesService.getAvailableLocales()).toEqual([
 			{ code: 'en' },
+			{ code: 'zh-CN' },
 			{ code: 'de', uiCatalogUrl: 'locales/de.6fa8ce5ab2f85192.json' },
 		]);
 		expect(localesService.getDefaultLocale()).toBe('de');
@@ -85,7 +86,7 @@ describe('CanvasOnlyLocalesService', () => {
 
 		await service.init();
 
-		expect(localesService.getAvailableLocales()).toEqual([{ code: 'en' }]);
+		expect(localesService.getAvailableLocales()).toEqual([{ code: 'en' }, { code: 'zh-CN' }]);
 		expect(localesService.getDefaultLocale()).toBe('de');
 		expect(existsSync(path.join(staticCacheDir, 'locales'))).toBe(false);
 		expect(warnings()).toEqual([
@@ -102,7 +103,7 @@ describe('CanvasOnlyLocalesService', () => {
 
 		await service.init();
 
-		expect(localesService.getAvailableLocales()).toEqual([{ code: 'en' }]);
+		expect(localesService.getAvailableLocales()).toEqual([{ code: 'en' }, { code: 'zh-CN' }]);
 		expect(localesService.getDefaultLocale()).toBe('de');
 		expect(existsSync(path.join(staticCacheDir, 'locales'))).toBe(false);
 		expect(warnings()).toEqual([]);
@@ -119,7 +120,7 @@ describe('CanvasOnlyLocalesService', () => {
 
 		expect(localesService.getDefaultLocale()).toBe('en');
 		expect(warnings()).toEqual([
-			'The default locale "fr" is not available. The editor shows English. Available locales: en, de.',
+			'The default locale "fr" is not available. The editor shows English. Available locales: en, zh-CN, de.',
 		]);
 	});
 });

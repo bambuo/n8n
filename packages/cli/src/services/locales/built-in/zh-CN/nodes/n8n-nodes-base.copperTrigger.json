@@ -1,0 +1,25 @@
+{
+	"header": {
+		"description": "通过 webhook 处理 Copper 事件",
+		"displayName": "Copper 触发器"
+	},
+	"nodeView": {
+		"event.description": "要监听的事件",
+		"event.displayName": "事件",
+		"event.options.delete.description": "现有记录被移除",
+		"event.options.delete.displayName": "删除",
+		"event.options.new.description": "创建新记录",
+		"event.options.new.displayName": "新建",
+		"event.options.update.description": "现有实体记录中的任意字段发生更改",
+		"event.options.update.displayName": "更新",
+		"resource.description": "将触发事件的资源",
+		"resource.displayName": "资源",
+		"resource.options.__CUSTOM_API_CALL__.displayName": "自定义 API 调用",
+		"resource.options.company.displayName": "公司",
+		"resource.options.lead.displayName": "潜在客户",
+		"resource.options.opportunity.displayName": "商机",
+		"resource.options.person.displayName": "人员",
+		"resource.options.project.displayName": "项目",
+		"resource.options.task.displayName": "任务"
+	}
+}

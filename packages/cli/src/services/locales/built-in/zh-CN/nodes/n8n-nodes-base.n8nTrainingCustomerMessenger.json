@@ -1,0 +1,10 @@
+{
+	"header": {
+		"description": "用于 n8n 培训的虚拟节点",
+		"displayName": "客户 Messenger（n8n 培训）"
+	},
+	"nodeView": {
+		"customerId.displayName": "客户 ID",
+		"message.displayName": "消息"
+	}
+}

@@ -1,0 +1,15 @@
+{
+	"header": {
+		"description": "当发生 Asana 事件时启动工作流。",
+		"displayName": "Asana 触发器"
+	},
+	"nodeView": {
+		"authentication.displayName": "身份验证",
+		"authentication.options.accessToken.displayName": "访问令牌",
+		"authentication.options.oAuth2.displayName": "OAuth2",
+		"resource.description": "要订阅的资源 ID。资源可以是任务或项目。",
+		"resource.displayName": "资源",
+		"workspace.description": "资源注册所在的工作区 ID。仅当您希望允许覆盖现有 webhook 时才需要。从列表中选择，或使用<a href=\"https://docs.n8n.io/code/expressions/\">表达式</a>指定 ID。",
+		"workspace.displayName": "工作区名称或 ID"
+	}
+}

@@ -1,0 +1,10 @@
+{
+	"header": {
+		"defaultName": "Wolfram Alpha",
+		"description": "连接到 WolframAlpha 的计算智能引擎。",
+		"displayName": "Wolfram|Alpha"
+	},
+	"nodeView": {
+		"notice.displayName": "此节点必须连接到 AI 代理。<a data-action='openSelectiveNodeCreator' data-action-parameter-creatorview='AI'>插入一个</a>"
+	}
+}

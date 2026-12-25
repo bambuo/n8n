@@ -1,0 +1,41 @@
+{
+	"header": {
+		"description": "监听 Postgres 消息",
+		"displayName": "Postgres 触发器"
+	},
+	"nodeView": {
+		"additionalFields.displayName": "附加字段",
+		"additionalFields.options.channelName.description": "要监听的通道名称",
+		"additionalFields.options.channelName.displayName": "通道名称",
+		"additionalFields.options.channelName.placeholder": "例如 n8n_channel",
+		"additionalFields.options.functionName.description": "要创建的函数名称",
+		"additionalFields.options.functionName.displayName": "函数名称",
+		"additionalFields.options.functionName.placeholder": "例如 n8n_trigger_function()",
+		"additionalFields.options.replaceIfExists.description": "是否替换同名的现有函数和触发器",
+		"additionalFields.options.replaceIfExists.displayName": "如果存在则替换",
+		"additionalFields.options.triggerName.description": "要创建的触发器名称",
+		"additionalFields.options.triggerName.displayName": "触发器名称",
+		"additionalFields.options.triggerName.placeholder": "例如 n8n_trigger",
+		"additionalFields.placeholder": "添加字段",
+		"channelName.description": "要监听的通道名称",
+		"channelName.displayName": "通道名称",
+		"channelName.placeholder": "例如 n8n_channel",
+		"firesOn.displayName": "要监听的事件",
+		"firesOn.options.DELETE.displayName": "删除",
+		"firesOn.options.INSERT.displayName": "插入",
+		"firesOn.options.UPDATE.displayName": "更新",
+		"options.displayName": "选项",
+		"options.options.connectionTimeout.description": "用于连接数据库的秒数",
+		"options.options.connectionTimeout.displayName": "连接超时",
+		"options.options.delayClosingIdleConnection.description": "空闲连接可被关闭前等待的秒数",
+		"options.options.delayClosingIdleConnection.displayName": "延迟关闭空闲连接",
+		"options.placeholder": "添加选项",
+		"schema.displayName": "模式名称",
+		"tableName.displayName": "表名",
+		"triggerMode.displayName": "监听",
+		"triggerMode.options.createTrigger.description": "插入、更新或删除",
+		"triggerMode.options.createTrigger.displayName": "表行变更事件",
+		"triggerMode.options.listenTrigger.description": "监听现有的 Postgres 通道",
+		"triggerMode.options.listenTrigger.displayName": "高级"
+	}
+}

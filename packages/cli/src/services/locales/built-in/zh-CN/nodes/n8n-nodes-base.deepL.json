@@ -1,0 +1,43 @@
+{
+	"header": {
+		"description": "使用 DeepL 翻译数据",
+		"displayName": "DeepL"
+	},
+	"nodeView": {
+		"additionalFields.displayName": "附加字段",
+		"additionalFields.options.formality.description": "目标文本应使用的正式或非正式语气。可能并非所有语言都支持。",
+		"additionalFields.options.formality.displayName": "正式程度",
+		"additionalFields.options.formality.options.default.displayName": "中性",
+		"additionalFields.options.formality.options.less.displayName": "非正式",
+		"additionalFields.options.formality.options.more.displayName": "正式",
+		"additionalFields.options.preserveFormatting.description": "翻译引擎是否应保留原始格式，即使它通常会纠正某些方面",
+		"additionalFields.options.preserveFormatting.displayName": "保留格式",
+		"additionalFields.options.preserveFormatting.options.0.description": "修正句子开头和结尾的标点，并修正开头的大小写",
+		"additionalFields.options.preserveFormatting.options.0.displayName": "应用更正",
+		"additionalFields.options.preserveFormatting.options.1.description": "尽可能保持文本与原文相似",
+		"additionalFields.options.preserveFormatting.options.1.displayName": "不更正",
+		"additionalFields.options.sourceLang.description": "要翻译的源语言。请从列表中选择，或使用<a href=\"https://docs.n8n.io/code/expressions/\">表达式</a>指定 ID。",
+		"additionalFields.options.sourceLang.displayName": "源语言名称或 ID",
+		"additionalFields.options.splitSentences.description": "翻译引擎应如何拆分句子",
+		"additionalFields.options.splitSentences.displayName": "拆分句子",
+		"additionalFields.options.splitSentences.options.0.description": "将所有文本视为单个句子",
+		"additionalFields.options.splitSentences.options.0.displayName": "不拆分",
+		"additionalFields.options.splitSentences.options.1.description": "按标点和换行符拆分文本",
+		"additionalFields.options.splitSentences.options.1.displayName": "按标点和换行符",
+		"additionalFields.options.splitSentences.options.nonewlines.description": "仅按标点拆分文本，忽略换行符",
+		"additionalFields.options.splitSentences.options.nonewlines.displayName": "仅按标点",
+		"additionalFields.placeholder": "添加字段",
+		"operation.displayName": "操作",
+		"operation.options.__CUSTOM_API_CALL__.displayName": "自定义 API 调用",
+		"operation.options.translate.action": "翻译语言",
+		"operation.options.translate.description": "翻译数据",
+		"operation.options.translate.displayName": "翻译",
+		"resource.displayName": "资源",
+		"resource.options.__CUSTOM_API_CALL__.displayName": "自定义 API 调用",
+		"resource.options.language.displayName": "语言",
+		"text.description": "要翻译的输入文本",
+		"text.displayName": "文本",
+		"translateTo.description": "要翻译到的目标语言。请从列表中选择，或使用<a href=\"https://docs.n8n.io/code/expressions/\">表达式</a>指定 ID。",
+		"translateTo.displayName": "目标语言名称或 ID"
+	}
+}

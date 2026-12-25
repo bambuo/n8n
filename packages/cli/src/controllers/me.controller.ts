@@ -251,6 +251,11 @@ export class MeController {
 		_: Response,
 		@Body payload: UserSelfSettingsUpdateRequestDto,
 	): Promise<User['settings']> {
-		return await this.userService.updateSettings(req.user.id, payload);
+		const { locale, ...settings } = payload;
+		// The locale needs validation and canonicalization, so it goes through changeLocale.
+		if (locale !== undefined) {
+			await this.userService.changeLocale(req.user.id, locale);
+		}
+		return await this.userService.updateSettings(req.user.id, settings);
 	}
 }

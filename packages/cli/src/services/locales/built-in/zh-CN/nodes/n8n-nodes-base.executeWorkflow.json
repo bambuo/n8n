@@ -1,0 +1,34 @@
+{
+	"header": {
+		"defaultName": "执行工作流",
+		"description": "执行另一个工作流",
+		"displayName": "执行子工作流"
+	},
+	"nodeView": {
+		"executeWorkflowNotice.displayName": "你传入此节点的任何数据都将由 Execute Workflow Trigger 输出。<a href=\"https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.executeworkflow/\" target=\"_blank\">更多信息</a>",
+		"mode.displayName": "模式",
+		"mode.options.each.description": "为每个项单独调用子工作流",
+		"mode.options.each.displayName": "为每个项运行一次",
+		"mode.options.once.description": "将所有项传入子工作流的单次执行",
+		"mode.options.once.displayName": "使用所有项运行一次",
+		"operation.displayName": "操作",
+		"operation.options.call_workflow.displayName": "执行子工作流",
+		"options.displayName": "选项",
+		"options.options.waitForSubWorkflow.description": "主工作流是否应等待子工作流完成执行后再继续",
+		"options.options.waitForSubWorkflow.displayName": "等待子工作流完成",
+		"options.placeholder": "添加选项",
+		"outdatedVersionWarning.displayName": "此节点已过时。请将其移除并添加新节点以进行升级",
+		"source.description": "从何处获取要执行的工作流",
+		"source.displayName": "来源",
+		"source.options.database.description": "按 ID 从数据库加载工作流",
+		"source.options.database.displayName": "数据库",
+		"workflowId.description": "在此处使用表达式的说明：如果此节点设置为使用所有项运行一次，则所有项都会发送到<em>同一个</em>工作流。该工作流的 ID 将通过计算<strong>第一个输入项</strong>的表达式得出。",
+		"workflowId.hint": "可在工作流的 URL 中找到",
+		"workflowInputs.displayName": "工作流输入",
+		"workflowJson.description": "要执行的工作流 JSON 代码",
+		"workflowJson.displayName": "工作流 JSON",
+		"source.options.parameter.displayName": "在下方定义",
+		"source.options.parameter.description": "从参数加载工作流",
+		"workflowId.displayName": "工作流"
+	}
+}

@@ -5,6 +5,7 @@ import { createI18n } from 'vue-i18n';
 import type { I18n } from 'vue-i18n';
 
 import englishBaseText from './locales/en.json';
+import chineseBaseText from './locales/zh-CN.json';
 import type { BaseTextKey, LocaleMessages, INodeTranslationHeaders } from './types';
 import {
 	deriveMiddleKey,
@@ -23,7 +24,9 @@ export const i18nInstance: I18n<LooseSchema, LooseSchema, LooseSchema, string, f
 	legacy: false,
 	locale: 'en',
 	fallbackLocale: 'en',
-	messages: { en: englishBaseText },
+	// The bundled catalogs of the built-in locales. An operator catalog of the same locale
+	// replaces them when it loads.
+	messages: { en: englishBaseText, 'zh-CN': chineseBaseText },
 	warnHtmlMessage: false,
 });
 

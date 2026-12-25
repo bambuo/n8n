@@ -1,0 +1,39 @@
+{
+	"header": {
+		"description": "监听 AMQP 1.0 消息",
+		"displayName": "AMQP 触发器"
+	},
+	"nodeView": {
+		"clientname.description": "对于非持久主题订阅或队列，请留空",
+		"clientname.displayName": "客户端名称",
+		"clientname.hint": "用于持久/永久主题订阅",
+		"clientname.placeholder": "例如 n8n",
+		"options.displayName": "选项",
+		"options.options.containerId.description": "将作为 container_id 传递给 RHEA 后端",
+		"options.options.containerId.displayName": "容器 ID",
+		"options.options.jsonConvertByteArrayToString.description": "是否将 JSON 正文内容（[\"body\"][\"content\"]）从字节数组转换为字符串。Azure Service Bus 需要此设置。",
+		"options.options.jsonConvertByteArrayToString.displayName": "将正文转换为字符串",
+		"options.options.jsonParseBody.description": "是否将正文解析为对象",
+		"options.options.jsonParseBody.displayName": "JSON 解析正文",
+		"options.options.onlyBody.description": "是否仅返回 body 属性",
+		"options.options.onlyBody.displayName": "仅正文",
+		"options.options.parallelProcessing.description": "是否并行处理消息",
+		"options.options.parallelProcessing.displayName": "并行处理",
+		"options.options.pullMessagesNumber.description": "每个周期从总线拉取的消息数量",
+		"options.options.pullMessagesNumber.displayName": "每周期消息数",
+		"options.options.reconnect.description": "断开连接时是否自动重新连接",
+		"options.options.reconnect.displayName": "重新连接",
+		"options.options.reconnectLimit.description": "最大重新连接尝试次数",
+		"options.options.reconnectLimit.displayName": "重新连接限制",
+		"options.options.sleepTime.description": "每个周期后休眠的毫秒数",
+		"options.options.sleepTime.displayName": "休眠时间",
+		"options.placeholder": "添加选项",
+		"sink.description": "要监听的队列或主题名称",
+		"sink.displayName": "队列 / 主题",
+		"sink.placeholder": "topic://sourcename.something",
+		"subscription.description": "对于非持久主题订阅或队列，请留空",
+		"subscription.displayName": "订阅",
+		"subscription.hint": "用于持久/永久主题订阅",
+		"subscription.placeholder": "例如 order-worker"
+	}
+}

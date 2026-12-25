@@ -3,6 +3,7 @@ import type { RouteLocationRaw } from 'vue-router';
 import type { TabOptions } from '@n8n/design-system';
 
 export type ProcessedDynamicTab = TabOptions<string> & {
+	labelKey?: string;
 	hasPreviewBadge?: boolean;
 	insertAfter?: string;
 };

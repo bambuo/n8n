@@ -1,0 +1,30 @@
+{
+	"header": {
+		"description": "递归地按字符将文本拆分为块，推荐用于大多数场景",
+		"displayName": "递归字符文本拆分器"
+	},
+	"nodeView": {
+		"chunkOverlap.displayName": "块重叠",
+		"chunkSize.displayName": "块大小",
+		"notice.displayName": "此节点必须连接到文档加载器。<a data-action='openSelectiveNodeCreator' data-action-parameter-connectiontype='ai_document'>插入一个</a>",
+		"options.description": "要添加的附加选项",
+		"options.displayName": "选项",
+		"options.options.splitCode.displayName": "拆分代码",
+		"options.options.splitCode.options.cpp.displayName": "cpp",
+		"options.options.splitCode.options.go.displayName": "go",
+		"options.options.splitCode.options.html.displayName": "html",
+		"options.options.splitCode.options.java.displayName": "java",
+		"options.options.splitCode.options.js.displayName": "js",
+		"options.options.splitCode.options.latex.displayName": "latex",
+		"options.options.splitCode.options.markdown.displayName": "markdown",
+		"options.options.splitCode.options.php.displayName": "php",
+		"options.options.splitCode.options.proto.displayName": "proto",
+		"options.options.splitCode.options.python.displayName": "python",
+		"options.options.splitCode.options.rst.displayName": "rst",
+		"options.options.splitCode.options.ruby.displayName": "ruby",
+		"options.options.splitCode.options.rust.displayName": "rust",
+		"options.options.splitCode.options.scala.displayName": "scala",
+		"options.options.splitCode.options.swift.displayName": "swift",
+		"options.placeholder": "添加选项"
+	}
+}

@@ -1,0 +1,18 @@
+{
+	"header": {
+		"description": "使用 Cohere Embeddings",
+		"displayName": "Embeddings Cohere"
+	},
+	"nodeView": {
+		"modelName.description": "将用于生成嵌入的模型。<a href=\"https://docs.cohere.com/docs/models\">了解更多</a>。",
+		"modelName.displayName": "模型",
+		"modelName.options.embed-english-light-v2.0.displayName": "Embed-English-Light-v2.0（1024 维）",
+		"modelName.options.embed-english-light-v3.0.displayName": "Embed-English-Light-v3.0（384 维）",
+		"modelName.options.embed-english-v2.0.displayName": "Embed-English-v2.0（4096 维）",
+		"modelName.options.embed-english-v3.0.displayName": "Embed-English-v3.0（1024 维）",
+		"modelName.options.embed-multilingual-light-v3.0.displayName": "Embed-Multilingual-Light-v3.0（384 维）",
+		"modelName.options.embed-multilingual-v2.0.displayName": "Embed-Multilingual-v2.0（768 维）",
+		"modelName.options.embed-multilingual-v3.0.displayName": "Embed-Multilingual-v3.0（1024 维）",
+		"notice.displayName": "每个模型用于嵌入的维度密度不同。请确保为您的向量存储使用相同的维度。默认模型使用 768 维嵌入。"
+	}
+}

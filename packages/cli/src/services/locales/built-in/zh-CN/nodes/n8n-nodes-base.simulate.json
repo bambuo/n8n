@@ -1,0 +1,21 @@
+{
+	"header": {
+		"description": "模拟节点",
+		"displayName": "模拟"
+	},
+	"nodeView": {
+		"executionDuration.description": "执行持续时间（毫秒）",
+		"executionDuration.displayName": "执行持续时间（毫秒）",
+		"icon.description": "选择节点类型以显示相应图标",
+		"icon.displayName": "画布上显示的图标",
+		"jsonOutput.displayName": "JSON",
+		"numberOfItems.description": "要返回的项目数量，如果大于输入长度，则返回所有项目",
+		"numberOfItems.displayName": "项目数量",
+		"output.displayName": "输出",
+		"output.options.all.displayName": "返回所有输入项目",
+		"output.options.custom.displayName": "将输出指定为 JSON",
+		"output.options.specify.displayName": "指定要返回的输入项目数量",
+		"subtitle.displayName": "副标题",
+		"subtitle.placeholder": "例如 'record: read'"
+	}
+}

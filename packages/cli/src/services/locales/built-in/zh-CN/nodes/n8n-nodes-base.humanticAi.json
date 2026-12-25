@@ -1,0 +1,37 @@
+{
+	"header": {
+		"description": "使用 Humantic AI API",
+		"displayName": "Humantic AI"
+	},
+	"nodeView": {
+		"binaryPropertyName.displayName": "输入二进制字段",
+		"binaryPropertyName.hint": "包含 PDF 或 DOCX 格式简历的输入二进制字段名称",
+		"operation.displayName": "操作",
+		"operation.options.create.action": "创建个人资料",
+		"operation.options.create.description": "创建个人资料",
+		"operation.options.create.displayName": "创建",
+		"operation.options.get.action": "获取个人资料",
+		"operation.options.get.description": "检索个人资料",
+		"operation.options.get.displayName": "获取",
+		"operation.options.update.action": "更新个人资料",
+		"operation.options.update.description": "更新个人资料",
+		"operation.options.update.displayName": "更新",
+		"options.displayName": "选项",
+		"options.options.persona.description": "获取用户特定人格类型的 Humantic 个人资料。可使用逗号作为分隔符支持多个人格值。",
+		"options.options.persona.displayName": "画像",
+		"options.options.persona.options.hiring.displayName": "招聘",
+		"options.options.persona.options.sales.displayName": "销售",
+		"options.placeholder": "添加选项",
+		"resource.displayName": "资源",
+		"resource.options.profile.displayName": "个人资料",
+		"sendResume.description": "是否发送简历以进行基于简历的分析",
+		"sendResume.displayName": "发送简历",
+		"sendResume.operation.update.description": "是否发送用户简历",
+		"text.description": "用户撰写的附加文本",
+		"text.displayName": "文本",
+		"userId.description": "用于创建 Humantic 个人资料的 LinkedIn 个人资料 URL 或邮箱 ID。如果发送简历，则应为唯一字符串。",
+		"userId.displayName": "用户 ID",
+		"userId.operation.get.description": "此值与创建分析时提供的用户 ID 相同。可以是 LinkedIn URL、邮箱 ID，或在基于简历的分析中为唯一字符串。",
+		"userId.operation.update.description": "此值与创建分析时提供的用户 ID 相同。目前仅支持使用 LinkedIn URL 创建的个人资料。"
+	}
+}

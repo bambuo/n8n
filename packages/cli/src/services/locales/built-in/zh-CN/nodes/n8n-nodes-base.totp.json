@@ -1,0 +1,28 @@
+{
+	"header": {
+		"description": "生成基于时间的一次性密码",
+		"displayName": "TOTP"
+	},
+	"nodeView": {
+		"operation.displayName": "操作",
+		"operation.options.generateSecret.action": "生成密钥",
+		"operation.options.generateSecret.displayName": "生成密钥",
+		"options.displayName": "选项",
+		"options.options.algorithm.description": "HMAC 哈希算法。默认为 SHA1。",
+		"options.options.algorithm.displayName": "算法",
+		"options.options.algorithm.options.SHA1.displayName": "SHA1",
+		"options.options.algorithm.options.SHA224.displayName": "SHA224",
+		"options.options.algorithm.options.SHA256.displayName": "SHA256",
+		"options.options.algorithm.options.SHA3-224.displayName": "SHA3-224",
+		"options.options.algorithm.options.SHA3-256.displayName": "SHA3-256",
+		"options.options.algorithm.options.SHA3-384.displayName": "SHA3-384",
+		"options.options.algorithm.options.SHA3-512.displayName": "SHA3-512",
+		"options.options.algorithm.options.SHA384.displayName": "SHA384",
+		"options.options.algorithm.options.SHA512.displayName": "SHA512",
+		"options.options.digits.description": "生成的 TOTP 代码位数。默认为 6 位。",
+		"options.options.digits.displayName": "位数",
+		"options.options.period.description": "生成的 TOTP 代码有效秒数。默认为 30 秒。",
+		"options.options.period.displayName": "周期",
+		"options.placeholder": "添加选项"
+	}
+}

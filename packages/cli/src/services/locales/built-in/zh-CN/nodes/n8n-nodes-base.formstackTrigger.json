@@ -1,0 +1,15 @@
+{
+	"header": {
+		"description": "在 Formstack 表单提交时启动工作流。",
+		"displayName": "Formstack 触发器"
+	},
+	"nodeView": {
+		"authentication.displayName": "身份验证",
+		"authentication.options.accessToken.displayName": "访问令牌",
+		"authentication.options.oAuth2.displayName": "OAuth2",
+		"formId.description": "要监控新提交的 Formstack 表单。从列表中选择，或使用<a href=\"https://docs.n8n.io/code/expressions/\">表达式</a>指定 ID。",
+		"formId.displayName": "表单名称或 ID",
+		"simple.description": "是否返回简化版响应而非原始数据",
+		"simple.displayName": "简化"
+	}
+}

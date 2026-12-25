@@ -1,0 +1,16 @@
+{
+	"header": {
+		"description": "从 RSS 源读取数据",
+		"displayName": "RSS 读取"
+	},
+	"nodeView": {
+		"options.displayName": "选项",
+		"options.options.customFields.description": "要包含在输出中的自定义字段的逗号分隔列表。例如，\"author, contentSnippet\"。",
+		"options.options.customFields.displayName": "自定义字段",
+		"options.options.ignoreSSL.description": "是否忽略 SSL/TLS 证书问题",
+		"options.options.ignoreSSL.displayName": "忽略 SSL 问题（不安全）",
+		"options.placeholder": "添加选项",
+		"url.description": "RSS 源的 URL",
+		"url.displayName": "URL"
+	}
+}

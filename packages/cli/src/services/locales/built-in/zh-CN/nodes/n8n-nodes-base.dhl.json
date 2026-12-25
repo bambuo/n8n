@@ -1,0 +1,18 @@
+{
+	"header": {
+		"description": "使用 DHL API",
+		"displayName": "DHL"
+	},
+	"nodeView": {
+		"operation.displayName": "操作",
+		"operation.options.get.action": "获取货件跟踪详情",
+		"operation.options.get.displayName": "获取跟踪详情",
+		"options.displayName": "选项",
+		"options.options.recipientPostalCode.description": "提供收件人邮政编码后，DHL 将返回更详细的货件信息——这相当于一个验证步骤",
+		"options.options.recipientPostalCode.displayName": "收件人邮政编码",
+		"options.placeholder": "添加选项",
+		"resource.displayName": "资源",
+		"resource.options.shipment.displayName": "货件",
+		"trackingNumber.displayName": "跟踪号码"
+	}
+}

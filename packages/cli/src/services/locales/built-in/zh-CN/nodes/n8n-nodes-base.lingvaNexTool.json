@@ -1,0 +1,31 @@
+{
+	"header": {
+		"defaultName": "LingvaNex",
+		"description": "使用 LingvaNex API",
+		"displayName": "LingvaNex 工具"
+	},
+	"nodeView": {
+		"descriptionType.displayName": "工具描述",
+		"descriptionType.options.auto.description": "根据资源和操作自动设置",
+		"descriptionType.options.auto.displayName": "自动设置",
+		"descriptionType.options.manual.description": "手动设置描述",
+		"descriptionType.options.manual.displayName": "手动设置",
+		"operation.displayName": "操作",
+		"operation.options.translate.action": "翻译数据",
+		"operation.options.translate.description": "翻译数据",
+		"operation.options.translate.displayName": "翻译",
+		"options.displayName": "其他选项",
+		"options.options.from.description": "语言代码，格式为“语言代码_国家代码”。如果未提供此参数，则启用自动检测语言模式。从列表中选择，或使用<a href=\"https://docs.n8n.io/code/expressions/\">表达式</a>指定 ID。",
+		"options.options.from.displayName": "来源",
+		"options.options.platform.displayName": "平台",
+		"options.options.translateMode.description": "描述输入文本格式。可能的值是 \"html\"，用于翻译并保留 HTML 结构。如果未指定该值或值不是 \"html\"，则翻译纯文本。",
+		"options.options.translateMode.displayName": "翻译模式",
+		"options.placeholder": "添加选项",
+		"text.description": "要翻译的输入文本",
+		"text.displayName": "文本",
+		"toolDescription.description": "向 LLM 说明此工具的用途，良好且具体的描述可让 LLM 更频繁地产生预期结果",
+		"toolDescription.displayName": "描述",
+		"translateTo.description": "用于翻译输入文本的语言，设置为<a href=\"https://cloud.google.com/translate/docs/languages\">语言支持</a>中列出的语言代码之一。从列表中选择，或使用<a href=\"https://docs.n8n.io/code/expressions/\">表达式</a>指定 ID。",
+		"translateTo.displayName": "翻译为"
+	}
+}

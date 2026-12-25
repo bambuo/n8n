@@ -1,0 +1,35 @@
+{
+	"header": {
+		"description": "通过 webhook 处理 Affinity 事件",
+		"displayName": "Affinity 触发器"
+	},
+	"nodeView": {
+		"events.description": "将为该端点启用的 webhook 事件",
+		"events.displayName": "事件",
+		"events.options.field.created.displayName": "field.created",
+		"events.options.field.deleted.displayName": "field.deleted",
+		"events.options.field.updated.displayName": "field.updated",
+		"events.options.field_value.created.displayName": "field_value.created",
+		"events.options.field_value.deleted.displayName": "field_value.deleted",
+		"events.options.field_value.updated.displayName": "field_value.updated",
+		"events.options.file.created.displayName": "file.created",
+		"events.options.file.deleted.displayName": "file.deleted",
+		"events.options.list.created.displayName": "列表已创建",
+		"events.options.list.deleted.displayName": "列表已删除",
+		"events.options.list.updated.displayName": "列表已更新",
+		"events.options.list_entry.created.displayName": "列表条目已创建",
+		"events.options.list_entry.deleted.displayName": "列表条目已删除",
+		"events.options.note.created.displayName": "备注已创建",
+		"events.options.note.deleted.displayName": "备注已删除",
+		"events.options.note.updated.displayName": "备注已更新",
+		"events.options.opportunity.created.displayName": "商机已创建",
+		"events.options.opportunity.deleted.displayName": "商机已删除",
+		"events.options.opportunity.updated.displayName": "商机已更新",
+		"events.options.organization.created.displayName": "组织已创建",
+		"events.options.organization.deleted.displayName": "组织已删除",
+		"events.options.organization.updated.displayName": "组织已更新",
+		"events.options.person.created.displayName": "人员已创建",
+		"events.options.person.deleted.displayName": "人员已删除",
+		"events.options.person.updated.displayName": "人员已更新"
+	}
+}

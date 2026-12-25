@@ -1,0 +1,16 @@
+{
+	"header": {
+		"description": "将数据拆分为批次并遍历每个批次",
+		"displayName": "循环项目（分批拆分）",
+		"defaultName": "循环项目"
+	},
+	"nodeView": {
+		"batchSize.description": "每次调用返回的项数",
+		"batchSize.displayName": "批大小",
+		"options.displayName": "选项",
+		"options.options.reset.displayName": "重置",
+		"options.placeholder": "添加选项",
+		"splitInBatchesNotice.displayName": "您可能不需要此节点 — n8n 节点会自动对每个输入项运行一次。<a href=\"https://docs.n8n.io/getting-started/key-concepts/looping.html#using-loops-in-n8n\" target=\"_blank\">更多信息</a>",
+		"options.options.reset.description": "节点是否从输入项目的开头重新开始。这会将传入数据视为新集合，而不是继续处理之前的项目。"
+	}
+}

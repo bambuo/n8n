@@ -55,7 +55,7 @@ const segments = computed(() => splitChatTokens(props.text, images.value.length,
 					:thumbnail="thumbnails[segment.imageNumber - 1]"
 					data-testid="agent-chat-message-token"
 				/>
-				<template v-else>[Image {{ segment.imageNumber }}]</template>
+				<template v-else>{{ i18n.baseText('agents.chat.attachments.imageFallback', { interpolate: { number: String(segment.imageNumber) } }) }}</template>
 			</template>
 			<template v-else>{{ segment.text }}</template>
 		</template>

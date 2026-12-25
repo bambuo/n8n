@@ -1,0 +1,39 @@
+{
+	"header": {
+		"description": "使用 Vonage API",
+		"displayName": "Vonage"
+	},
+	"nodeView": {
+		"additionalFields.displayName": "附加字段",
+		"additionalFields.options.account-ref.description": "用于标识使用 SMS 端点进行计费的独立账户的可选字符串。要使用此功能，请发送电子邮件至 support@nexmo.com。",
+		"additionalFields.options.account-ref.displayName": "账户参考",
+		"additionalFields.options.callback.description": "此短信的送达回执发送到的 webhook 端点。此参数会覆盖您在 Dashboard 中设置的 webhook 端点。",
+		"additionalFields.options.callback.displayName": "回拨",
+		"additionalFields.options.client-ref.description": "您可以选择包含最多 40 个字符的自定义参考",
+		"additionalFields.options.client-ref.displayName": "客户端参考",
+		"additionalFields.options.message-class.description": "消息的数据编码方案值",
+		"additionalFields.options.message-class.displayName": "消息类别",
+		"additionalFields.options.message-class.options.0.displayName": "0",
+		"additionalFields.options.message-class.options.1.displayName": "1",
+		"additionalFields.options.message-class.options.2.displayName": "2",
+		"additionalFields.options.message-class.options.3.displayName": "3",
+		"additionalFields.options.protocol-id.description": "要使用的协议标识符值。请确保该值与 udh 保持一致。",
+		"additionalFields.options.protocol-id.displayName": "协议 ID",
+		"additionalFields.options.status-report-req.description": "是否接收送达回执",
+		"additionalFields.options.status-report-req.displayName": "状态报告请求",
+		"additionalFields.options.ttl.description": "默认情况下，Nexmo 会尝试投递 72 小时",
+		"additionalFields.options.ttl.displayName": "TTL（分钟）",
+		"additionalFields.placeholder": "添加字段",
+		"from.description": "消息的发送方名称或号码",
+		"from.displayName": "来源",
+		"message.description": "要发送的消息正文",
+		"message.displayName": "消息",
+		"operation.displayName": "操作",
+		"operation.options.send.action": "发送短信",
+		"operation.options.send.displayName": "发送",
+		"resource.displayName": "资源",
+		"resource.options.sms.displayName": "短信",
+		"to.description": "消息应发送到的号码。号码采用 E.164 格式。",
+		"to.displayName": "至"
+	}
+}

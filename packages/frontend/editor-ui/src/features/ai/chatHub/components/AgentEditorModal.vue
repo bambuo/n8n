@@ -695,7 +695,7 @@ watch(documentVisibility, (visibility) => {
 								:disabled="!canUploadFiles"
 								@click="handleClickUploadArea"
 							>
-								Add file
+								{{ i18n.baseText('chatHub.agent.editor.addFile') }}
 							</N8nButton>
 						</N8nInputLabel>
 					</div>

@@ -16,4 +16,6 @@ export class UserSelfSettingsUpdateRequestDto extends Z.class({
 	easyAIWorkflowOnboarded: z.boolean().optional(),
 	dismissedCallouts: z.record(z.string(), z.boolean()).optional(),
 	mcpJsonNudge: z.object({ impressions: z.number().int().nonnegative() }).optional(),
+	/** Language of the editor for the user, or `null` to use the default locale of the instance. */
+	locale: z.string().nullable().optional(),
 }) {}

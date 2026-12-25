@@ -11,6 +11,8 @@ import ExperimentalCanvasNodeSettings from './ExperimentalCanvasNodeSettings.vue
 import { injectNDVStore } from '@/features/ndv/shared/ndv.store';
 
 import { N8nButton, N8nKeyboardShortcut, N8nText } from '@n8n/design-system';
+import { useI18n } from '@n8n/i18n';
+const i18n = useI18n();
 const { node, nodeIds, isReadOnly } = defineProps<{
 	node: INodeUi;
 	nodeIds: string[];
@@ -48,7 +50,7 @@ provide(ExpressionLocalResolveContextSymbol, expressionResolveCtx);
 <template>
 	<div :class="$style.component">
 		<N8nText v-if="nodeIds.length > 1" tag="div" color="text-base" :class="$style.multipleNodes">
-			<div>{{ nodeIds.length }} nodes selected</div>
+			<div>{{ i18n.baseText('ndv.multipleNodes.selected', { interpolate: { count: String(nodeIds.length) } }) }}</div>
 			<ul :class="$style.multipleNodesActions">
 				<li v-for="action of canvasMenuItems" :key="action.id" :class="$style.multipleNodesAction">
 					<N8nButton

@@ -1,0 +1,38 @@
+{
+	"header": {
+		"defaultName": "Yourls",
+		"description": "使用 Yourls API",
+		"displayName": "Yourls 工具"
+	},
+	"nodeView": {
+		"additionalFields.displayName": "附加字段",
+		"additionalFields.options.keyword.displayName": "关键词",
+		"additionalFields.options.title.description": "自定义短网址的标题",
+		"additionalFields.options.title.displayName": "标题",
+		"additionalFields.placeholder": "添加字段",
+		"descriptionType.displayName": "工具描述",
+		"descriptionType.options.auto.description": "根据资源和操作自动设置",
+		"descriptionType.options.auto.displayName": "自动设置",
+		"descriptionType.options.manual.description": "手动设置描述",
+		"descriptionType.options.manual.displayName": "手动设置",
+		"operation.displayName": "操作",
+		"operation.options.expand.action": "展开网址",
+		"operation.options.expand.description": "展开网址",
+		"operation.options.expand.displayName": "展开",
+		"operation.options.shorten.action": "缩短网址",
+		"operation.options.shorten.description": "缩短网址",
+		"operation.options.shorten.displayName": "缩短",
+		"operation.options.stats.action": "获取网址统计信息",
+		"operation.options.stats.description": "获取一个短网址的统计信息",
+		"operation.options.stats.displayName": "统计信息",
+		"resource.displayName": "资源",
+		"resource.options.url.displayName": "URL",
+		"shortUrl.description": "要获取统计信息的短网址",
+		"shortUrl.displayName": "短网址",
+		"shortUrl.operation.expand.description": "要展开的短网址",
+		"toolDescription.description": "向 LLM 说明此工具的用途，良好且具体的描述可让 LLM 更频繁地产生预期结果",
+		"toolDescription.displayName": "描述",
+		"url.description": "要缩短的网址",
+		"url.displayName": "URL"
+	}
+}

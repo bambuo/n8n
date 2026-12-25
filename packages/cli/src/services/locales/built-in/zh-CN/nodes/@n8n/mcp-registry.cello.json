@@ -1,0 +1,27 @@
+{
+	"header": {
+		"description": "连接到 Cello MCP 服务器",
+		"displayName": "Cello MCP"
+	},
+	"nodeView": {
+		"endpointUrl.displayName": "端点 URL",
+		"excludeTools.description": "要从 MCP 服务器中向代理隐藏的工具。请从列表中选择，或使用<a href=\"https://docs.n8n.io/code/expressions/\">表达式</a>指定 ID。",
+		"excludeTools.displayName": "要排除的工具",
+		"include.description": "如何选择要向 AI Agent 公开的工具",
+		"include.displayName": "要包含的工具",
+		"include.options.all.description": "公开 MCP 服务器中的所有工具",
+		"include.options.all.displayName": "全部",
+		"include.options.except.description": "公开除“要排除的工具”中所列工具之外的所有工具",
+		"include.options.except.displayName": "全部除外",
+		"include.options.selected.description": "仅公开“要包含的工具”中所列的工具",
+		"include.options.selected.displayName": "已选择",
+		"includeTools.description": "要从 MCP 服务器向代理公开的工具。请从列表中选择，或使用<a href=\"https://docs.n8n.io/code/expressions/\">表达式</a>指定 ID。",
+		"includeTools.displayName": "要包含的工具",
+		"options.description": "要添加的附加选项",
+		"options.displayName": "选项",
+		"options.options.timeout.description": "等待工具调用完成的毫秒数",
+		"options.options.timeout.displayName": "超时",
+		"options.placeholder": "添加选项",
+		"serverTransport.displayName": "服务器传输"
+	}
+}

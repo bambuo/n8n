@@ -1,0 +1,15 @@
+{
+	"header": {
+		"description": "已弃用，请使用结构化输出解析器",
+		"displayName": "自动修复输出解析器"
+	},
+	"nodeView": {
+		"info.displayName": "此节点包装另一个输出解析器。如果第一个失败，它会调用 LLM 来修复格式",
+		"notice.displayName": "此节点必须连接到 AI 链。<a data-action='openSelectiveNodeCreator' data-action-parameter-creatorview='AI'>插入一个</a>",
+		"options.displayName": "选项",
+		"options.options.prompt.description": "用于修复输出的提示模板。使用占位符：\"{instructions}\" 表示解析规则，\"{completion}\" 表示失败的尝试，\"{error}\" 表示验证错误消息。",
+		"options.options.prompt.displayName": "重试提示",
+		"options.options.prompt.hint": "应包含 \"{error}\"、\"{instructions}\" 和 \"{completion}\" 占位符",
+		"options.placeholder": "添加选项"
+	}
+}

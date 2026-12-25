@@ -1,0 +1,18 @@
+{
+	"header": {
+		"defaultName": "使用向量存储回答问题",
+		"description": "使用向量存储回答问题",
+		"displayName": "向量存储问答工具"
+	},
+	"nodeView": {
+		"description.description": "描述向量存储中的数据。这将用于填充此工具描述：当你需要回答关于 [name] 的问题时很有用。每当你需要关于 [data description] 的信息时，都应始终使用此工具。输入应为完整的问题。",
+		"description.displayName": "数据描述",
+		"description.placeholder": "[在此描述你的数据，例如用户名、电子邮件等]",
+		"name.description": "向量存储中的数据名称。这将用于填充此工具描述：当你需要回答关于 [name] 的问题时很有用。每当你需要关于 [data description] 的信息时，都应始终使用此工具。输入应为完整的问题。",
+		"name.displayName": "数据名称",
+		"name.placeholder": "例如 users_info",
+		"notice.displayName": "此节点必须连接到 AI 代理。<a data-action='openSelectiveNodeCreator' data-action-parameter-creatorview='AI'>插入一个</a>",
+		"topK.description": "要返回的最大结果数",
+		"topK.displayName": "限制"
+	}
+}

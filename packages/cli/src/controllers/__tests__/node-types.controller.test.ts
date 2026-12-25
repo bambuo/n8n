@@ -60,8 +60,8 @@ describe('NodeTypesController', () => {
 
 		expect(descriptions.map(({ displayName }) => displayName)).toEqual([
 			'Correo',
-			// A tool variant and a node without a file stay English
-			'n8n-nodes-base.gmailTool in en',
+			'Correo',
+			// A node without a translation file stays English
 			'n8n-nodes-base.slack in en',
 		]);
 	});

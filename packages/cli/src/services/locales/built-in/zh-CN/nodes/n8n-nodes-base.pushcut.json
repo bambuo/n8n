@@ -1,0 +1,26 @@
+{
+	"header": {
+		"description": "使用 Pushcut API",
+		"displayName": "Pushcut"
+	},
+	"nodeView": {
+		"additionalFields.displayName": "附加字段",
+		"additionalFields.options.devices.description": "此通知发送到的设备列表（默认为所有设备）。从列表中选择，或使用<a href=\"https://docs.n8n.io/code/expressions/\">表达式</a>指定 ID。",
+		"additionalFields.options.devices.displayName": "设备名称或 ID",
+		"additionalFields.options.input.description": "作为输入传递给通知操作的值",
+		"additionalFields.options.input.displayName": "输入",
+		"additionalFields.options.text.description": "用于替代应用中定义文本的文本",
+		"additionalFields.options.text.displayName": "文本",
+		"additionalFields.options.title.description": "用于替代应用中定义标题的标题",
+		"additionalFields.options.title.displayName": "标题",
+		"additionalFields.placeholder": "添加字段",
+		"notificationName.description": "从列表中选择，或使用<a href=\"https://docs.n8n.io/code/expressions/\">表达式</a>指定 ID",
+		"notificationName.displayName": "通知名称或 ID",
+		"operation.displayName": "操作",
+		"operation.options.send.action": "发送通知",
+		"operation.options.send.description": "发送通知",
+		"operation.options.send.displayName": "发送",
+		"resource.displayName": "资源",
+		"resource.options.notification.displayName": "通知"
+	}
+}

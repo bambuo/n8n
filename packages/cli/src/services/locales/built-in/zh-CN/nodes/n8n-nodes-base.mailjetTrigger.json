@@ -1,0 +1,16 @@
+{
+	"header": {
+		"description": "通过 webhook 处理 Mailjet 事件",
+		"displayName": "Mailjet 触发器"
+	},
+	"nodeView": {
+		"event.description": "确定 webhook 针对哪些资源事件触发",
+		"event.displayName": "事件",
+		"event.options.blocked.displayName": "email.blocked",
+		"event.options.bounce.displayName": "email.bounce",
+		"event.options.open.displayName": "email.open",
+		"event.options.sent.displayName": "email.sent",
+		"event.options.spam.displayName": "email.spam",
+		"event.options.unsub.displayName": "email.unsub"
+	}
+}

@@ -1,0 +1,20 @@
+{
+	"header": {
+		"description": "在 SearXNG 中搜索",
+		"displayName": "SearXNG"
+	},
+	"nodeView": {
+		"notice.displayName": "此节点必须连接到 AI 代理。<a data-action='openSelectiveNodeCreator' data-action-parameter-creatorview='AI'>插入一个</a>",
+		"options.displayName": "选项",
+		"options.options.language.description": "定义要使用的语言。它是两位字母的语言代码（例如，`en` 表示英语，`es` 表示西班牙语，`fr` 表示法语）。更多信息请访问 <a href=\"https://docs.searxng.org/user/search-syntax.html#select-language\">SearXNG 搜索语法页面</a>。",
+		"options.options.language.displayName": "语言",
+		"options.options.numResults.displayName": "结果数量",
+		"options.options.pageNumber.displayName": "搜索页码",
+		"options.options.safesearch.description": "筛选支持安全搜索的引擎的搜索结果",
+		"options.options.safesearch.displayName": "安全搜索",
+		"options.options.safesearch.options.0.displayName": "无",
+		"options.options.safesearch.options.1.displayName": "中等",
+		"options.options.safesearch.options.2.displayName": "严格",
+		"options.placeholder": "添加选项"
+	}
+}

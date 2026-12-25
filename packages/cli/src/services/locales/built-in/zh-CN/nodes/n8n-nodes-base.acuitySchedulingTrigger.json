@@ -1,0 +1,24 @@
+{
+	"header": {
+		"description": "通过 webhook 处理 Acuity Scheduling 事件",
+		"displayName": "Acuity Scheduling 触发器"
+	},
+	"nodeView": {
+		"authentication.displayName": "身份验证",
+		"authentication.options.apiKey.displayName": "API 密钥",
+		"authentication.options.oAuth2.displayName": "OAuth2",
+		"event.displayName": "事件",
+		"event.options.appointment.canceled.description": "每当预约被取消时调用",
+		"event.options.appointment.canceled.displayName": "appointment.canceled",
+		"event.options.appointment.changed.description": "当预约发生任何变更时调用",
+		"event.options.appointment.changed.displayName": "appointment.changed",
+		"event.options.appointment.rescheduled.description": "当预约被重新安排到新时间时调用",
+		"event.options.appointment.rescheduled.displayName": "appointment.rescheduled",
+		"event.options.appointment.scheduled.description": "当预约首次预订时调用一次",
+		"event.options.appointment.scheduled.displayName": "appointment.scheduled",
+		"event.options.order.completed.description": "当订单完成时调用",
+		"event.options.order.completed.displayName": "order.completed",
+		"resolveData.description": "默认情况下，webhook 数据仅包含对象的 ID。如果启用此选项，将自动解析数据。",
+		"resolveData.displayName": "解析数据"
+	}
+}

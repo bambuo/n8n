@@ -1,0 +1,15 @@
+{
+	"header": {
+		"description": "使用 Cohere Reranker 在从向量存储检索后，根据与给定查询的相关性对文档重新排序。",
+		"displayName": "Reranker Cohere"
+	},
+	"nodeView": {
+		"modelName.description": "应用于对文档重新排序的模型。<a href=\"https://docs.cohere.com/docs/models\">了解更多</a>。",
+		"modelName.displayName": "模型",
+		"modelName.options.rerank-english-v3.0.displayName": "rerank-english-v3.0",
+		"modelName.options.rerank-multilingual-v3.0.displayName": "rerank-multilingual-v3.0",
+		"modelName.options.rerank-v3.5.displayName": "rerank-v3.5",
+		"topN.description": "重新排序后返回的最大文档数",
+		"topN.displayName": "Top N"
+	}
+}

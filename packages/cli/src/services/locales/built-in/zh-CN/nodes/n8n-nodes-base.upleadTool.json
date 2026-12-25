@@ -1,0 +1,37 @@
+{
+	"header": {
+		"defaultName": "Uplead",
+		"description": "使用 Uplead API",
+		"displayName": "Uplead 工具"
+	},
+	"nodeView": {
+		"company.description": "公司名称（例如 – amazon）",
+		"company.displayName": "公司",
+		"descriptionType.displayName": "工具描述",
+		"descriptionType.options.auto.description": "根据资源和操作自动设置",
+		"descriptionType.options.auto.displayName": "自动设置",
+		"descriptionType.options.manual.description": "手动设置描述",
+		"descriptionType.options.manual.displayName": "手动设置",
+		"domain.description": "域名（例如 – amazon.com）",
+		"domain.displayName": "域",
+		"domain.resource.person.description": "域名（例如 – salesforce.com）",
+		"email.description": "电子邮件地址（例如 – mbenioff@salesforce.com）",
+		"email.displayName": "电子邮箱",
+		"email.placeholder": "name@email.com",
+		"firstname.description": "名字（例如 – Marc）",
+		"firstname.displayName": "名字",
+		"lastname.description": "姓氏（例如 – Benioff）",
+		"lastname.displayName": "姓氏",
+		"operation.displayName": "操作",
+		"operation.options.enrich.action": "丰富公司信息",
+		"operation.options.enrich.displayName": "丰富信息",
+		"operation.resource.person.options.enrich.action": "丰富人员信息",
+		"resource.displayName": "资源",
+		"resource.options.company.description": "Company API 可通过域名或公司名称查询公司数据",
+		"resource.options.company.displayName": "公司",
+		"resource.options.person.description": "Person API 可根据电子邮件地址，或根据域名 + 名字 + 姓氏查询个人",
+		"resource.options.person.displayName": "人员",
+		"toolDescription.description": "向 LLM 说明此工具的用途，良好且具体的描述可让 LLM 更频繁地产生预期结果",
+		"toolDescription.displayName": "描述"
+	}
+}

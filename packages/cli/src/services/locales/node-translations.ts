@@ -350,6 +350,10 @@ export class DescriptionTranslator {
 		};
 	}
 
+	hasNode(name: string): boolean {
+		return this.files.nodes.has(name);
+	}
+
 	getSummary(): TranslationSummary {
 		const unmatchedFiles = [
 			...[...this.files.nodes.keys()]
@@ -392,6 +396,10 @@ export class NodeTranslator {
 
 	translateNode(description: INodeTypeDescription): INodeTypeDescription {
 		return this.operatorTranslator.translateNode(this.packageTranslator.translateNode(description));
+	}
+
+	hasNode(name: string): boolean {
+		return this.operatorTranslator.hasNode(name) || this.packageTranslator.hasNode(name);
 	}
 
 	translateCredential(credential: ICredentialType): ICredentialType {

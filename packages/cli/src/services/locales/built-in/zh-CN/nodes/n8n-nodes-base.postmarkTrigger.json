@@ -1,0 +1,26 @@
+{
+	"header": {
+		"description": "当 Postmark 事件发生时启动工作流",
+		"displayName": "Postmark 触发器"
+	},
+	"nodeView": {
+		"events.description": "将为该端点启用的 webhook 事件",
+		"events.displayName": "事件",
+		"events.options.bounce.description": "退信时触发",
+		"events.options.bounce.displayName": "退信",
+		"events.options.click.description": "点击时触发",
+		"events.options.click.displayName": "点击",
+		"events.options.delivery.description": "送达时触发",
+		"events.options.delivery.displayName": "送达",
+		"events.options.open.description": "打开时触发 webhook",
+		"events.options.open.displayName": "开放",
+		"events.options.spamComplaint.description": "垃圾邮件投诉时触发",
+		"events.options.spamComplaint.displayName": "垃圾邮件投诉",
+		"events.options.subscriptionChange.description": "订阅变更时触发",
+		"events.options.subscriptionChange.displayName": "订阅变更",
+		"firstOpen.description": "仅在事件 \"Open\" 首次打开时触发",
+		"firstOpen.displayName": "首次打开",
+		"includeContent.description": "是否为事件 \"Bounce\" 和 \"Spam Complaint\" 包含消息内容",
+		"includeContent.displayName": "包含内容"
+	}
+}

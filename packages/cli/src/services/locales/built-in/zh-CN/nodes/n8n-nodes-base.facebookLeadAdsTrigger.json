@@ -1,0 +1,19 @@
+{
+	"header": {
+		"description": "通过 webhook 处理 Facebook Lead Ads 事件",
+		"displayName": "Facebook Lead Ads 触发器"
+	},
+	"nodeView": {
+		"event.displayName": "事件",
+		"event.options.newLead.displayName": "新潜在客户",
+		"facebookLeadAdsNotice.displayName": "由于 Facebook API 的限制，每个 Facebook 应用只能使用一个 Facebook Lead Ads 触发器",
+		"form.description": "要监控的表单，用于在提交时获取潜在客户详情",
+		"form.displayName": "表单",
+		"options.displayName": "选项",
+		"options.options.simplifyOutput.description": "是否返回 webhook 事件的简化版本，而不是所有字段",
+		"options.options.simplifyOutput.displayName": "简化输出",
+		"options.placeholder": "添加选项",
+		"page.description": "与表单关联的页面，用于检索新的潜在客户",
+		"page.displayName": "页面"
+	}
+}

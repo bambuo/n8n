@@ -1,0 +1,37 @@
+{
+	"header": {
+		"description": "用 JS 或 Python 编写工具",
+		"displayName": "代码工具"
+	},
+	"nodeView": {
+		"description.displayName": "描述",
+		"description.placeholder": "调用此工具以获取随机颜色。输入应为以逗号分隔的颜色名称字符串，表示要排除的颜色。",
+		"inputSchema.description": "函数使用的 schema",
+		"inputSchema.displayName": "输入 Schema",
+		"inputSchema.hint": "使用 <a target=\"_blank\" href=\"https://json-schema.org/\">JSON Schema</a> 格式（<a target=\"_blank\" href=\"https://json-schema.org/learn/miscellaneous-examples.html\">示例</a>）。目前不支持 $refs 语法。",
+		"jsCode.description": "例如：将任意文本转换为大写",
+		"jsCode.displayName": "JavaScript",
+		"jsCode.hint": "你可以通过输入属性 \"query\" 访问工具接收的输入。返回值应为单个字符串。",
+		"jsonSchemaExample.description": "用于生成 schema 的示例 JSON 对象",
+		"jsonSchemaExample.displayName": "JSON 示例",
+		"language.displayName": "语言",
+		"language.options.javaScript.displayName": "JavaScript",
+		"language.options.python.displayName": "Python（Beta）",
+		"name.description": "要调用的函数名称，只能包含字母、数字和下划线",
+		"name.displayName": "名称",
+		"noticeTemplateExample.displayName": "查看使用 JavaScript 编写的自定义工具的对话式智能体示例，<a href=\"/templates/1963\" target=\"_blank\">点击此处</a>。",
+		"pythonCode.description": "例如：将任意文本转换为大写",
+		"pythonCode.displayName": "Python",
+		"pythonCode.hint": "你可以通过输入属性 \"_query\" 访问工具接收的输入。返回值应为单个字符串。",
+		"schemaType.description": "如何为函数指定 schema",
+		"schemaType.displayName": "Schema 类型",
+		"schemaType.options.fromJson.description": "从示例 JSON 对象生成 schema",
+		"schemaType.options.fromJson.displayName": "从 JSON 示例生成",
+		"schemaType.options.manual.description": "手动定义 JSON schema",
+		"schemaType.options.manual.displayName": "使用 JSON Schema 定义",
+		"specifyInputSchema.description": "是否指定函数的 schema。这将要求 LLM 以正确格式提供输入，并根据 schema 进行验证。",
+		"specifyInputSchema.displayName": "指定输入 Schema",
+		"notice.displayName": "所有属性都将为必填。如需设为可选，请改用“JSON Schema”schema 类型",
+		"name.placeholder": "My_Tool"
+	}
+}

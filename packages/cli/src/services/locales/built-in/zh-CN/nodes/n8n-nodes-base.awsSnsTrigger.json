@@ -1,0 +1,12 @@
+{
+	"header": {
+		"description": "通过 webhook 处理 AWS SNS 事件",
+		"displayName": "AWS SNS 触发器"
+	},
+	"nodeView": {
+		"authentication.displayName": "身份验证",
+		"authentication.options.assumeRole.displayName": "AWS（代入角色）",
+		"authentication.options.iam.displayName": "AWS（IAM）",
+		"topic.displayName": "主题"
+	}
+}

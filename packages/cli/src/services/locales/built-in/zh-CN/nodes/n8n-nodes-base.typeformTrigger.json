@@ -1,0 +1,17 @@
+{
+	"header": {
+		"description": "在提交 Typeform 表单时启动工作流",
+		"displayName": "Typeform 触发器"
+	},
+	"nodeView": {
+		"authentication.displayName": "身份验证",
+		"authentication.options.accessToken.displayName": "访问令牌",
+		"authentication.options.oAuth2.displayName": "OAuth2",
+		"formId.description": "提交时应触发工作流的表单。从列表中选择，或使用<a href=\"https://docs.n8n.io/code/expressions/\">表达式</a>指定 ID。",
+		"formId.displayName": "表单名称或 ID",
+		"onlyAnswers.description": "是否仅返回表单的答案，而不返回其他任何数据",
+		"onlyAnswers.displayName": "仅答案",
+		"simplifyAnswers.description": "是否将答案转换为键值对（\"FIELD_TITLE\":\"USER_ANSER\"）以便于处理",
+		"simplifyAnswers.displayName": "简化答案"
+	}
+}

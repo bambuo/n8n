@@ -18,41 +18,41 @@ const i18n = useI18n();
 		</template>
 		<template #content>
 			<div :class="$style['accordion-content']">
-				<strong>Host/OS Memory:</strong>
+				<strong>{{ i18n.baseText('workerList.memory.hostOs') }}</strong>
 				<table>
 					<tbody>
 						<tr>
-							<th>Total (os.totalmem)</th>
+							<th>{{ i18n.baseText('workerList.memory.total') }}</th>
 							<td>{{ memAsGb(props.worker.host.memory.total) }}GB</td>
 						</tr>
 						<tr>
-							<th>Free (os.freemem)</th>
+							<th>{{ i18n.baseText('workerList.memory.free') }}</th>
 							<td>{{ memAsGb(props.worker.host.memory.free) }}GB</td>
 						</tr>
 					</tbody>
 				</table>
 				<br />
-				<strong>Process Memory:</strong><br />
+				<strong>{{ i18n.baseText('workerList.memory.process') }}</strong><br />
 				<table>
 					<tbody>
 						<tr v-if="worker.isInContainer">
-							<th>Constraint: (process.constrainedMemory)</th>
+							<th>{{ i18n.baseText('workerList.memory.constraint') }}</th>
 							<td>{{ memAsMb(props.worker.process.memory.constraint) }}MB</td>
 						</tr>
 						<tr>
-							<th>Available: (process.availableMemory)</th>
+							<th>{{ i18n.baseText('workerList.memory.available') }}</th>
 							<td>{{ memAsMb(props.worker.process.memory.available) }}MB</td>
 						</tr>
 						<tr>
-							<th>RSS: (process.memoryUsage().rss)</th>
+							<th>{{ i18n.baseText('workerList.memory.rss') }}</th>
 							<td>{{ memAsMb(props.worker.process.memory.rss) }}MB</td>
 						</tr>
 						<tr>
-							<th>Heap total: (process.memoryUsage().heapTotal)</th>
+							<th>{{ i18n.baseText('workerList.memory.heapTotal') }}</th>
 							<td>{{ memAsMb(props.worker.process.memory.heapTotal) }}MB</td>
 						</tr>
 						<tr>
-							<th>Heap used: (process.memoryUsage().heapUsed)</th>
+							<th>{{ i18n.baseText('workerList.memory.heapUsed') }}</th>
 							<td>{{ memAsMb(props.worker.process.memory.heapUsed) }}MB</td>
 						</tr>
 					</tbody>

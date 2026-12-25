@@ -1,0 +1,42 @@
+{
+	"header": {
+		"description": "当 Brevo 事件发生时启动工作流",
+		"displayName": "Brevo 触发器"
+	},
+	"nodeView": {
+		"events.displayName": "触发条件",
+		"events.options.blocked.description": "当事务性邮件被阻止时触发",
+		"events.options.blocked.displayName": "邮件被阻止",
+		"events.options.deferred.description": "当事务性邮件被延迟时触发",
+		"events.options.deferred.displayName": "邮件被延迟",
+		"events.options.inboundEmailProcessed.description": "当入站邮件被处理时触发",
+		"events.options.inboundEmailProcessed.displayName": "已处理入站邮件",
+		"events.options.invalid.description": "当事务性邮件无效时触发",
+		"events.options.invalid.displayName": "邮件无效",
+		"events.options.listAddition.description": "当营销邮件被点击时触发",
+		"events.options.listAddition.displayName": "添加到营销邮件列表",
+		"events.options.request.description": "当事务性邮件已发送时触发",
+		"events.options.request.displayName": "邮件已发送",
+		"events.options.uniqueOpened.description": "当事务性邮件首次被打开时触发",
+		"events.options.uniqueOpened.displayName": "邮件首次打开",
+		"events.placeholder": "添加事件",
+		"type.displayName": "资源",
+		"type.options.inbound.displayName": "入站",
+		"type.options.marketing.displayName": "市场营销",
+		"type.options.transactional.displayName": "事务性",
+		"events.options.click.displayName": "邮件已点击",
+		"events.options.click.description": "当营销邮件被点击时触发",
+		"events.options.delivered.displayName": "邮件已送达",
+		"events.options.delivered.description": "营销邮件送达时触发",
+		"events.options.hardBounce.displayName": "邮件硬退信",
+		"events.options.hardBounce.description": "营销邮件硬退信时触发",
+		"events.options.spam.displayName": "邮件标记为垃圾邮件",
+		"events.options.spam.description": "营销邮件被标记为垃圾邮件时触发",
+		"events.options.opened.displayName": "邮件已打开",
+		"events.options.opened.description": "营销邮件被打开时触发",
+		"events.options.softBounce.displayName": "邮件软退信",
+		"events.options.softBounce.description": "营销邮件软退信时触发",
+		"events.options.unsubscribed.displayName": "邮件取消订阅",
+		"events.options.unsubscribed.description": "营销邮件取消订阅时触发"
+	}
+}

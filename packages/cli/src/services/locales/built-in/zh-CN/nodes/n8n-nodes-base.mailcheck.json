@@ -1,0 +1,16 @@
+{
+	"header": {
+		"description": "使用 Mailcheck API",
+		"displayName": "Mailcheck"
+	},
+	"nodeView": {
+		"email.description": "要检查的电子邮件地址",
+		"email.displayName": "电子邮箱",
+		"email.placeholder": "name@email.com",
+		"operation.displayName": "操作",
+		"operation.options.check.action": "检查电子邮件",
+		"operation.options.check.displayName": "检查",
+		"resource.displayName": "资源",
+		"resource.options.email.displayName": "电子邮箱"
+	}
+}

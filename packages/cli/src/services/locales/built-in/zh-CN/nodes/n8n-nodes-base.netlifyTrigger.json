@@ -1,0 +1,19 @@
+{
+	"header": {
+		"description": "通过 webhook 处理 Netlify 事件",
+		"displayName": "Netlify 触发器"
+	},
+	"nodeView": {
+		"event.displayName": "事件",
+		"event.options.deployBuilding.displayName": "部署构建中",
+		"event.options.deployCreated.displayName": "部署已创建",
+		"event.options.deployFailed.displayName": "部署失败",
+		"event.options.submissionCreated.displayName": "表单已提交",
+		"formId.description": "选择表单。从列表中选择，或使用 <a href=\"https://docs.n8n.io/code/expressions/\">表达式</a> 指定 ID。",
+		"formId.displayName": "表单名称或 ID",
+		"simple.description": "是否返回简化版响应而非原始数据",
+		"simple.displayName": "简化",
+		"siteId.description": "选择站点 ID。从列表中选择，或使用 <a href=\"https://docs.n8n.io/code/expressions/\">表达式</a> 指定 ID。",
+		"siteId.displayName": "站点名称或 ID"
+	}
+}

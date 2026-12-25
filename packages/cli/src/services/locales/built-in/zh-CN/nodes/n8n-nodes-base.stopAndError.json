@@ -1,0 +1,17 @@
+{
+	"header": {
+		"description": "在工作流中抛出错误",
+		"displayName": "停止并报错"
+	},
+	"nodeView": {
+		"errorMessage.displayName": "错误消息",
+		"errorMessage.placeholder": "发生错误！",
+		"errorObject.description": "包含错误属性的对象",
+		"errorObject.displayName": "错误对象",
+		"errorObject.placeholder": "{\n\t\"code\": \"404\",\n\t\"description\": \"The resource could not be fetched\"\n}",
+		"errorType.description": "要抛出的错误类型",
+		"errorType.displayName": "错误类型",
+		"errorType.options.errorMessage.displayName": "错误消息",
+		"errorType.options.errorObject.displayName": "错误对象"
+	}
+}

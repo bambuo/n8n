@@ -1,0 +1,31 @@
+{
+	"header": {
+		"description": "使用 Google Perspective API",
+		"displayName": "Google Perspective"
+	},
+	"nodeView": {
+		"operation.displayName": "操作",
+		"operation.options.__CUSTOM_API_CALL__.displayName": "自定义 API 调用",
+		"operation.options.analyzeComment.displayName": "分析评论",
+		"options.displayName": "选项",
+		"options.options.languages.description": "文本输入的语言。如果未指定，API 将自动检测评论语言。从列表中选择，或使用<a href=\"https://docs.n8n.io/code/expressions/\">表达式</a>指定 ID。",
+		"options.options.languages.displayName": "语言名称或 ID",
+		"options.placeholder": "添加选项",
+		"requestedAttributesUi.displayName": "要分析的属性",
+		"requestedAttributesUi.options.requestedAttributesValues.displayName": "属性",
+		"requestedAttributesUi.options.requestedAttributesValues.values.attributeName.description": "要分析的文本属性。详情请见<a href=\"https://developers.perspectiveapi.com/s/about-the-api-attributes-and-languages\">此处</a>。",
+		"requestedAttributesUi.options.requestedAttributesValues.values.attributeName.displayName": "属性名称",
+		"requestedAttributesUi.options.requestedAttributesValues.values.attributeName.options.flirtation.displayName": "调情",
+		"requestedAttributesUi.options.requestedAttributesValues.values.attributeName.options.identity_attack.displayName": "身份攻击",
+		"requestedAttributesUi.options.requestedAttributesValues.values.attributeName.options.insult.displayName": "侮辱",
+		"requestedAttributesUi.options.requestedAttributesValues.values.attributeName.options.profanity.displayName": "脏话",
+		"requestedAttributesUi.options.requestedAttributesValues.values.attributeName.options.severe_toxicity.displayName": "严重毒性",
+		"requestedAttributesUi.options.requestedAttributesValues.values.attributeName.options.sexually_explicit.displayName": "性露骨",
+		"requestedAttributesUi.options.requestedAttributesValues.values.attributeName.options.threat.displayName": "威胁",
+		"requestedAttributesUi.options.requestedAttributesValues.values.attributeName.options.toxicity.displayName": "毒性",
+		"requestedAttributesUi.options.requestedAttributesValues.values.scoreThreshold.description": "返回结果的分数阈值。为零时返回所有分数。",
+		"requestedAttributesUi.options.requestedAttributesValues.values.scoreThreshold.displayName": "分数阈值",
+		"requestedAttributesUi.placeholder": "添加属性",
+		"text.displayName": "文本"
+	}
+}

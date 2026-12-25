@@ -1,0 +1,10 @@
+{
+	"header": {
+		"defaultName": "点击“执行工作流”时",
+		"description": "在 n8n 中点击按钮时运行流程",
+		"displayName": "手动触发器"
+	},
+	"nodeView": {
+		"notice.displayName": "此节点是工作流执行的起点（当您点击画布上的“测试”按钮时）。<br><br> <a data-action=\"showNodeCreator\">探索其他触发工作流的方式</a>（例如按计划或通过 webhook）"
+	}
+}

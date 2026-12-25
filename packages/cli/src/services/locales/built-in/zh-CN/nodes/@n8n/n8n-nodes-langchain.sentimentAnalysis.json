@@ -1,0 +1,28 @@
+{
+	"header": {
+		"description": "分析文本的情感",
+		"displayName": "情感分析"
+	},
+	"nodeView": {
+		"detailedResultsNotice.displayName": "情感分数是 LLM 生成的估计值，并非统计上严谨的测量结果。它们在不同运行之间可能不一致，仅应作为粗略指标使用。",
+		"inputText.description": "使用表达式引用之前节点中的数据，或输入静态文本",
+		"inputText.displayName": "要分析的文本",
+		"options.displayName": "选项",
+		"options.options.batching.description": "用于限流的批处理选项",
+		"options.options.batching.displayName": "批处理",
+		"options.options.batching.options.batchSize.description": "并行处理的条目数量。这有助于限流，但可能影响日志输出顺序。",
+		"options.options.batching.options.batchSize.displayName": "批大小",
+		"options.options.batching.options.delayBetweenBatches.description": "批次之间的延迟（毫秒）。这有助于限流。",
+		"options.options.batching.options.delayBetweenBatches.displayName": "批次间延迟",
+		"options.options.batching.placeholder": "添加批处理选项",
+		"options.options.categories.description": "要分析的类别列表，以逗号分隔",
+		"options.options.categories.displayName": "情感类别",
+		"options.options.enableAutoFixing.description": "是否启用自动修复（如果输出损坏，可能会触发额外的 LLM 调用）",
+		"options.options.enableAutoFixing.displayName": "启用自动修复",
+		"options.options.includeDetailedResults.description": "是否在输出中包含情感强度和置信度分数",
+		"options.options.includeDetailedResults.displayName": "包含详细结果",
+		"options.options.systemPromptTemplate.description": "直接用作系统提示词模板的字符串",
+		"options.options.systemPromptTemplate.displayName": "系统提示词模板",
+		"options.placeholder": "添加选项"
+	}
+}

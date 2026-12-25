@@ -1,0 +1,26 @@
+{
+	"header": {
+		"description": "使用 Twake API",
+		"displayName": "Twake"
+	},
+	"nodeView": {
+		"additionalFields.displayName": "附加字段",
+		"additionalFields.options.senderIcon.description": "图片/图标的 URL",
+		"additionalFields.options.senderIcon.displayName": "发送者图标",
+		"additionalFields.options.senderName.displayName": "发件人名称",
+		"additionalFields.placeholder": "添加字段",
+		"channelId.description": "频道 ID。从列表中选择，或使用<a href=\"https://docs.n8n.io/code/expressions/\">表达式</a>指定 ID。",
+		"channelId.displayName": "频道名称或 ID",
+		"content.description": "消息内容",
+		"content.displayName": "内容",
+		"operation.displayName": "操作",
+		"operation.options.__CUSTOM_API_CALL__.displayName": "自定义 API 调用",
+		"operation.options.send.action": "发送消息",
+		"operation.options.send.description": "发送消息",
+		"operation.options.send.displayName": "发送",
+		"resource.displayName": "资源",
+		"resource.options.__CUSTOM_API_CALL__.displayName": "自定义 API 调用",
+		"resource.options.message.description": "将数据发送到消息应用",
+		"resource.options.message.displayName": "消息"
+	}
+}

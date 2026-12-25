@@ -1,0 +1,22 @@
+{
+	"header": {
+		"description": "使用 Google Vertex Embeddings",
+		"displayName": "Embeddings Google Vertex"
+	},
+	"nodeView": {
+		"authentication.displayName": "身份验证",
+		"authentication.options.googleApi.displayName": "Google 服务账号",
+		"authentication.options.googleVertexAiApi.displayName": "Google Vertex AI",
+		"location.description": "模型运行的位置。较新的 Gemini 模型（3.x）仅在 Global 或 EU/US 多区域位置可用。保留为默认值以使用凭据中设置的区域。",
+		"location.displayName": "区域",
+		"location.options..displayName": "默认（使用凭据区域）",
+		"location.options.eu.displayName": "EU（多区域）",
+		"location.options.global.displayName": "全局",
+		"location.options.us.displayName": "US（多区域）",
+		"modelName.description": "将用于生成嵌入的模型。<a href=\"https://cloud.google.com/vertex-ai/generative-ai/docs/model-reference/text-embeddings-api\">了解更多</a>。",
+		"modelName.displayName": "模型名称",
+		"projectId.description": "选择或输入您的 Google Cloud 项目 ID",
+		"projectId.displayName": "项目 ID",
+		"notice.displayName": "每个模型用于嵌入的维度密度不同。请确保为您的向量存储使用相同的维度。默认模型使用 768 维嵌入。您可以在<a href=\"https://cloud.google.com/vertex-ai/generative-ai/docs/model-reference/text-embeddings-api\">此处</a>找到可用模型。"
+	}
+}

@@ -1,0 +1,41 @@
+{
+	"header": {
+		"description": "发送 SMS/MMS 消息或拨打电话",
+		"displayName": "Plivo"
+	},
+	"nodeView": {
+		"answer_method.description": "调用应答 URL 时使用的 HTTP 动词",
+		"answer_method.displayName": "应答方法",
+		"answer_method.options.GET.displayName": "GET",
+		"answer_method.options.POST.displayName": "POST",
+		"answer_url.description": "通话应答后由 Plivo 调用的 URL。它应返回用于处理已应答通话的 XML。",
+		"answer_url.displayName": "应答 URL",
+		"from.description": "要拨打的通话的主叫 ID",
+		"from.displayName": "来源",
+		"from.placeholder": "+14156667777",
+		"from.resource.mms.description": "用于发送 MMS 的 Plivo 号码",
+		"from.resource.sms.description": "用于发送 SMS 的 Plivo 号码",
+		"media_urls.description": "来自文件服务器的媒体文件 URL 列表，以逗号分隔",
+		"media_urls.displayName": "媒体 URL",
+		"message.description": "要发送的消息",
+		"message.displayName": "消息",
+		"operation.displayName": "操作",
+		"operation.options.make.action": "拨打电话",
+		"operation.options.make.description": "拨打语音电话",
+		"operation.options.make.displayName": "拨打",
+		"operation.options.send.action": "发送 MMS",
+		"operation.options.send.description": "发送 MMS 消息（仅限美国/加拿大）",
+		"operation.options.send.displayName": "发送",
+		"operation.resource.sms.options.send.action": "发送短信",
+		"operation.resource.sms.options.send.description": "发送 SMS 消息",
+		"resource.displayName": "资源",
+		"resource.options.call.displayName": "通话",
+		"resource.options.mms.displayName": "MMS",
+		"resource.options.sms.displayName": "短信",
+		"to.description": "要拨打的电话号码",
+		"to.displayName": "至",
+		"to.placeholder": "+14156667778",
+		"to.resource.mms.description": "要发送 MMS 的电话号码",
+		"to.resource.sms.description": "要发送消息的电话号码"
+	}
+}

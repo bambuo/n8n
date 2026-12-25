@@ -1,0 +1,26 @@
+{
+	"header": {
+		"description": "用于 AI 链的高级用法",
+		"displayName": "Mistral Cloud 聊天模型"
+	},
+	"nodeView": {
+		"model.description": "将用于生成补全内容的模型。<a href=\"https://docs.mistral.ai/platform/endpoints/\">了解更多</a>。",
+		"model.displayName": "模型",
+		"notice.displayName": "此节点必须连接到 AI 链。<a data-action='openSelectiveNodeCreator' data-action-parameter-creatorview='AI'>插入一个</a>",
+		"options.description": "要添加的附加选项",
+		"options.displayName": "选项",
+		"options.options.maxRetries.description": "尝试的最大重试次数",
+		"options.options.maxRetries.displayName": "最大重试次数",
+		"options.options.maxTokens.description": "补全内容中可生成的最大 token 数。大多数模型的上下文长度为 2048 个 token（最新模型除外，其支持 32,768 个）。",
+		"options.options.maxTokens.displayName": "最大 Token 数",
+		"options.options.randomSeed.description": "用于随机采样的种子。如果设置，不同调用将生成确定性的结果。",
+		"options.options.randomSeed.displayName": "随机种子",
+		"options.options.safeMode.description": "是否在所有对话前注入安全提示",
+		"options.options.safeMode.displayName": "启用安全模式",
+		"options.options.temperature.description": "控制随机性：降低该值可减少补全内容的随机性。当温度接近零时，模型会变得确定且重复。",
+		"options.options.temperature.displayName": "采样温度",
+		"options.options.topP.description": "通过核采样控制多样性：0.5 表示考虑所有按可能性加权的选项中的一半。通常建议调整此项或温度，但不要同时调整两者。",
+		"options.options.topP.displayName": "Top P",
+		"options.placeholder": "添加选项"
+	}
+}

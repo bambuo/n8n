@@ -1,0 +1,35 @@
+{
+	"header": {
+		"description": "通过 webhook 处理 Mailchimp 事件",
+		"displayName": "Mailchimp 触发器"
+	},
+	"nodeView": {
+		"authentication.displayName": "身份验证",
+		"authentication.options.apiKey.displayName": "API 密钥",
+		"authentication.options.oAuth2.displayName": "OAuth2",
+		"events.description": "可触发 webhook 的事件以及是否启用",
+		"events.displayName": "事件",
+		"events.options.campaign.description": "当营销活动被发送或取消时是否触发 webhook",
+		"events.options.campaign.displayName": "营销活动已发送",
+		"events.options.cleaned.description": "当订阅者的电子邮件地址从列表中清理时是否触发 webhook",
+		"events.options.cleaned.displayName": "已清理",
+		"events.options.profile.description": "当订阅者的个人资料更新时是否触发 webhook",
+		"events.options.profile.displayName": "个人资料已更新",
+		"events.options.subscribe.description": "当列表订阅者被添加时是否触发 webhook",
+		"events.options.subscribe.displayName": "订阅",
+		"events.options.unsubscribe.description": "当列表成员取消订阅时是否触发 webhook",
+		"events.options.unsubscribe.displayName": "取消订阅",
+		"events.options.upemail.description": "当订阅者的电子邮件地址变更时是否触发 webhook",
+		"events.options.upemail.displayName": "电子邮件地址已更新",
+		"list.description": "将触发事件的列表。从列表中选择，或使用<a href=\"https://docs.n8n.io/code/expressions/\">表达式</a>指定 ID。",
+		"list.displayName": "列表名称或 ID",
+		"sources.description": "可触发 webhook 的任何事件的可能来源及其是否启用",
+		"sources.displayName": "来源",
+		"sources.options.admin.description": "webhook 是否由 Web 界面中管理员发起的操作触发",
+		"sources.options.admin.displayName": "管理员",
+		"sources.options.api.description": "webhook 是否由通过 API 发起的操作触发",
+		"sources.options.api.displayName": "API",
+		"sources.options.user.description": "webhook 是否由订阅者发起的操作触发",
+		"sources.options.user.displayName": "用户"
+	}
+}

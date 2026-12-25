@@ -57,8 +57,7 @@ export class TranslatedTypeFilesService {
 
 			try {
 				await writeJsonArrayFile(this.filePath('nodes', code), nodes, (node) =>
-					// A tool variant of a node has no file of its own on disk, and stays English.
-					this.loadNodesAndCredentials.recognizesNode(node.name)
+					this.loadNodesAndCredentials.recognizesNode(node.name) || translator.hasNode(node.name)
 						? translator.translateNode(node)
 						: node,
 				);

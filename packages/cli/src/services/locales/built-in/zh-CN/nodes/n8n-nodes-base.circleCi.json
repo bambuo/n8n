@@ -1,0 +1,43 @@
+{
+	"header": {
+		"description": "使用 CircleCI API",
+		"displayName": "CircleCI"
+	},
+	"nodeView": {
+		"additionalFields.displayName": "附加字段",
+		"additionalFields.options.branch.description": "运行流水线的分支。该分支上的 HEAD 提交用于该流水线。注意：分支和标签互斥。",
+		"additionalFields.options.branch.displayName": "分支",
+		"additionalFields.options.tag.description": "流水线使用的标签。该标签指向的提交用于该流水线。注意：分支和标签互斥",
+		"additionalFields.options.tag.displayName": "标签",
+		"additionalFields.placeholder": "添加字段",
+		"filters.displayName": "筛选条件",
+		"filters.options.branch.description": "VCS 分支的名称",
+		"filters.options.branch.displayName": "分支",
+		"filters.placeholder": "添加筛选条件",
+		"limit.description": "要返回的最大结果数",
+		"limit.displayName": "限制",
+		"operation.displayName": "操作",
+		"operation.options.get.action": "获取流水线",
+		"operation.options.get.description": "获取流水线",
+		"operation.options.get.displayName": "获取",
+		"operation.options.getAll.action": "获取多个流水线",
+		"operation.options.getAll.description": "获取多个流水线",
+		"operation.options.getAll.displayName": "获取多个",
+		"operation.options.trigger.action": "触发流水线",
+		"operation.options.trigger.description": "触发流水线",
+		"operation.options.trigger.displayName": "触发",
+		"pipelineNumber.description": "流水线编号",
+		"pipelineNumber.displayName": "流水线编号",
+		"projectSlug.description": "项目 slug，格式为 org-name/repo-name",
+		"projectSlug.displayName": "项目 Slug",
+		"projectSlug.placeholder": "n8n-io/n8n",
+		"resource.displayName": "资源",
+		"resource.options.pipeline.displayName": "流水线",
+		"returnAll.description": "是返回所有结果，还是仅返回到指定上限",
+		"returnAll.displayName": "返回全部",
+		"vcs.description": "源代码控制系统",
+		"vcs.displayName": "提供商",
+		"vcs.options.bitbucket.displayName": "Bitbucket",
+		"vcs.options.github.displayName": "GitHub"
+	}
+}

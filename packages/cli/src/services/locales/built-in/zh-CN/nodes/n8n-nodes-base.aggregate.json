@@ -1,0 +1,43 @@
+{
+	"header": {
+		"description": "将多个条目中的字段合并到单个条目的列表中",
+		"displayName": "聚合"
+	},
+	"nodeView": {
+		"aggregate.displayName": "聚合",
+		"aggregate.options.aggregateAllItemData.displayName": "所有条目数据（合并为单个列表）",
+		"aggregate.options.aggregateIndividualFields.displayName": "单个字段",
+		"destinationFieldName.description": "用于存放数据的输出字段名称",
+		"destinationFieldName.displayName": "将输出放入字段",
+		"fieldsToAggregate.displayName": "要聚合的字段",
+		"fieldsToAggregate.options.fieldToAggregate.values.fieldToAggregate.description": "输入条目中要聚合在一起的字段名称",
+		"fieldsToAggregate.options.fieldToAggregate.values.fieldToAggregate.displayName": "输入字段名称",
+		"fieldsToAggregate.options.fieldToAggregate.values.fieldToAggregate.hint": "以文本形式输入字段名称",
+		"fieldsToAggregate.options.fieldToAggregate.values.fieldToAggregate.placeholder": "例如 id",
+		"fieldsToAggregate.options.fieldToAggregate.values.outputFieldName.description": "用于存放聚合数据的字段名称。留空则使用输入字段名称。",
+		"fieldsToAggregate.options.fieldToAggregate.values.outputFieldName.displayName": "输出字段名称",
+		"fieldsToAggregate.options.fieldToAggregate.values.renameField.description": "是否在输出中为该字段使用不同的名称",
+		"fieldsToAggregate.options.fieldToAggregate.values.renameField.displayName": "重命名字段",
+		"fieldsToAggregate.placeholder": "添加要聚合的字段",
+		"fieldsToExclude.displayName": "要排除的字段",
+		"fieldsToExclude.placeholder": "例如 email, name",
+		"fieldsToInclude.displayName": "要包含的字段",
+		"fieldsToInclude.placeholder": "例如 email, name",
+		"include.displayName": "包含",
+		"include.options.allFields.displayName": "所有字段",
+		"include.options.allFieldsExcept.displayName": "除以下字段外的所有字段",
+		"include.options.specifiedFields.displayName": "指定字段",
+		"options.displayName": "选项",
+		"options.options.disableDotNotation.description": "是否禁止在字段名称中使用 `parent.child` 引用子字段",
+		"options.options.disableDotNotation.displayName": "禁用点号表示法",
+		"options.options.includeBinaries.description": "是否在新条目中包含二进制数据",
+		"options.options.includeBinaries.displayName": "包含二进制数据",
+		"options.options.keepMissing.description": "当值缺失或为 null 时，是否向聚合列表中添加 null 条目",
+		"options.options.keepMissing.displayName": "保留缺失值和 null 值",
+		"options.options.keepOnlyUnique.description": "是否通过比较 MIME 类型、文件类型、文件大小和文件扩展名来仅保留唯一的二进制数据",
+		"options.options.keepOnlyUnique.displayName": "仅保留唯一的二进制数据",
+		"options.options.mergeLists.description": "如果要聚合的字段是列表，是否将输出合并为单个扁平列表（而不是列表的列表）",
+		"options.options.mergeLists.displayName": "合并列表",
+		"options.placeholder": "添加字段"
+	}
+}

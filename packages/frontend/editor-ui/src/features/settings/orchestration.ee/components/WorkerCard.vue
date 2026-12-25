@@ -70,27 +70,39 @@ onBeforeUnmount(() => {
 				:class="stale ? [$style.cardHeading, $style.stale] : [$style.cardHeading]"
 				data-test-id="worker-card-name"
 			>
-				Name: {{ worker.senderId }} ({{ worker.hostname }}) |
+				{{ i18n.baseText('workerList.item.name', { interpolate: { name: worker.senderId, hostname: worker.hostname } }) }} |
 				{{ i18n.baseText('workerList.item.pool') }}:
 				{{ worker.poolName || i18n.baseText('workerList.item.pool.default') }} |
 				{{ i18n.baseText('workerList.item.queue') }}: {{ worker.queueName }}
 				<br />
-				Average Load: {{ averageWorkerLoadFromLoadsAsString(worker.loadAvg ?? [0]) }} | Free memory:
-				{{ memAsGb(worker.process.memory.available) }}GB /
+				{{ i18n.baseText('workerList.item.averageLoad', { interpolate: { load: averageWorkerLoadFromLoadsAsString(worker.loadAvg ?? [0]) } }) }} |
 				{{
-					memAsGb(
-						worker.isInContainer ? worker.process.memory.constraint : worker.host.memory.total,
-					)
-				}}GB
-				{{ stale ? ' (stale)' : '' }}
+					i18n.baseText('workerList.item.freeMemory', {
+						interpolate: {
+							free: String(memAsGb(worker.process.memory.available)),
+							total: String(
+								memAsGb(
+									worker.isInContainer ? worker.process.memory.constraint : worker.host.memory.total,
+								),
+							),
+						},
+					})
+				}}
+				{{ stale ? ' ' + i18n.baseText('workerList.item.stale') : '' }}
 			</N8nText>
 		</template>
 		<div :class="$style.cardDescription">
 			<N8nText color="text-light" size="small" :class="$style.container">
 				<span
-					>{{ i18n.baseText('workerList.item.lastUpdated') }} {{ secondsSinceLastUpdateString }}s
-					ago | n8n-Version: {{ worker.version }} | Architecture: {{ worker.arch }} (
-					{{ worker.platform }}) | Uptime: {{ upTime(worker.uptime) }}</span
+					>{{ i18n.baseText('workerList.item.lastUpdated') }}
+					{{ i18n.baseText('workerList.item.secondsAgo', { interpolate: { seconds: secondsSinceLastUpdateString } }) }} |
+					{{ i18n.baseText('workerList.item.version', { interpolate: { version: worker.version } }) }} |
+					{{
+						i18n.baseText('workerList.item.architecture', {
+							interpolate: { arch: worker.arch, platform: worker.platform },
+						})
+					}} |
+					{{ i18n.baseText('workerList.item.uptime', { interpolate: { uptime: upTime(worker.uptime) } }) }}</span
 				>
 				<br />
 				<WorkerJobAccordion :items="worker.runningJobsSummary" />

@@ -513,9 +513,9 @@ onMounted(() => {
 			<div v-if="projectId && globalVariables.length" class="mt-xs">
 				<N8nText v-if="projectId" size="small">
 					<N8nLink href="/home/variables" theme="text" size="small">
-						{{ globalVariables.length }} global variables
+						{{ i18n.baseText('variables.globalVariablesInProject', { interpolate: { count: String(globalVariables.length) } }) }}
 					</N8nLink>
-					available in this project
+					{{ i18n.baseText('variables.availableInThisProject') }}
 				</N8nText>
 			</div>
 		</template>

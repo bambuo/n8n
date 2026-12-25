@@ -1,0 +1,18 @@
+{
+	"header": {
+		"description": "Cohere 语言模型",
+		"displayName": "Cohere 模型"
+	},
+	"nodeView": {
+		"notice.displayName": "此节点必须连接到 AI 链。<a data-action='openSelectiveNodeCreator' data-action-parameter-creatorview='AI'>插入一个</a>",
+		"options.description": "要添加的附加选项",
+		"options.displayName": "选项",
+		"options.options.maxTokens.description": "补全内容中可生成的最大 token 数。大多数模型的上下文长度为 2048 个 token（最新模型除外，其支持 32,768 个）。",
+		"options.options.maxTokens.displayName": "最大 Token 数",
+		"options.options.model.description": "要使用的模型名称",
+		"options.options.model.displayName": "模型",
+		"options.options.temperature.description": "控制随机性：降低该值可减少补全内容的随机性。当温度接近零时，模型会变得确定且重复。",
+		"options.options.temperature.displayName": "采样温度",
+		"options.placeholder": "添加选项"
+	}
+}

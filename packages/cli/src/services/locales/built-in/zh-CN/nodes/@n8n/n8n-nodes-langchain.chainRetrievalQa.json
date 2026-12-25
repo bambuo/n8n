@@ -1,0 +1,30 @@
+{
+	"header": {
+		"description": "回答有关检索文档的问题",
+		"displayName": "问答链"
+	},
+	"nodeView": {
+		"notice.displayName": "通过此节点的<a href=\"/templates/1960\" target=\"_blank\">示例</a>节省时间",
+		"options.displayName": "选项",
+		"options.options.batching.description": "用于限流的批处理选项",
+		"options.options.batching.displayName": "批处理",
+		"options.options.batching.options.batchSize.description": "并行处理的条目数量。这有助于限流，但可能影响日志输出顺序。",
+		"options.options.batching.options.batchSize.displayName": "批大小",
+		"options.options.batching.options.delayBetweenBatches.description": "批次之间的延迟（毫秒）。这有助于限流。",
+		"options.options.batching.options.delayBetweenBatches.displayName": "批次间延迟",
+		"options.options.batching.placeholder": "添加批处理选项",
+		"options.options.systemPromptTemplate.displayName": "系统提示词模板",
+		"options.placeholder": "添加选项",
+		"promptType.displayName": "提示词来源（用户消息）",
+		"promptType.options.auto.description": "查找来自直接连接的 Chat Trigger 的名为 'chatInput' 的输入字段",
+		"promptType.options.auto.displayName": "已连接的 Chat Trigger 节点",
+		"promptType.options.define.description": "使用表达式引用之前节点中的数据，或输入静态文本",
+		"promptType.options.define.displayName": "在下方定义",
+		"promptType.options.guardrails.description": "查找来自直接连接的 Guardrails 节点的名为 'guardrailsInput' 的输入字段",
+		"promptType.options.guardrails.displayName": "已连接的 Guardrails 节点",
+		"query.displayName": "查询",
+		"text.displayName": "提示词（用户消息）",
+		"text.placeholder": "例如：你好，你能帮我做什么？",
+		"options.options.systemPromptTemplate.description": "用于系统提示的模板字符串。其中应包含变量 `{context}` 以表示提供的上下文。对于文本补全模型，还应包含变量 `{input}` 以表示用户的查询。"
+	}
+}

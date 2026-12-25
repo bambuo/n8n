@@ -1,0 +1,31 @@
+{
+	"header": {
+		"description": "通过 webhook 处理 WhatsApp 事件",
+		"displayName": "WhatsApp 触发器"
+	},
+	"nodeView": {
+		"options.displayName": "选项",
+		"options.options.messageStatusUpdates.description": "当消息状态发生变化时（例如从“已发送”变为“已送达”，以及从“已送达”变为“已读”），WhatsApp 会向触发器发送通知。为避免一条 WhatsApp 消息触发多次执行，可以将触发器设置为仅在选定的消息状态更新时执行。",
+		"options.options.messageStatusUpdates.displayName": "接收消息状态更新",
+		"options.options.messageStatusUpdates.options.all.displayName": "全部",
+		"options.options.messageStatusUpdates.options.deleted.displayName": "已删除",
+		"options.options.messageStatusUpdates.options.delivered.displayName": "已送达",
+		"options.options.messageStatusUpdates.options.failed.displayName": "失败",
+		"options.options.messageStatusUpdates.options.read.displayName": "读取",
+		"options.options.messageStatusUpdates.options.sent.displayName": "已发送",
+		"options.placeholder": "添加选项",
+		"updates.displayName": "触发条件",
+		"updates.options.account_review_update.displayName": "账户审核更新",
+		"updates.options.account_update.displayName": "账户更新",
+		"updates.options.business_capability_update.displayName": "业务能力更新",
+		"updates.options.message_template_quality_update.displayName": "消息模板质量更新",
+		"updates.options.message_template_status_update.displayName": "消息模板状态更新",
+		"updates.options.messages.displayName": "消息",
+		"updates.options.phone_number_name_update.displayName": "电话号码名称更新",
+		"updates.options.phone_number_quality_update.displayName": "电话号码质量更新",
+		"updates.options.security.displayName": "安全",
+		"updates.options.template_category_update.displayName": "模板类别更新",
+		"whatsAppNotice.displayName": "由于 Facebook API 的限制，每个 Facebook 应用只能使用一个 WhatsApp 触发器",
+		"whatsAppSubscribeNotice.displayName": "要接收消息，请将您的 Meta 应用订阅到您的 WhatsApp Business 账户。<a href=\"https://docs.n8n.io/integrations/builtin/trigger-nodes/n8n-nodes-base.whatsapptrigger/\" target=\"_blank\">更多信息</a>"
+	}
+}

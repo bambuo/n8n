@@ -1,0 +1,20 @@
+{
+	"header": {
+		"description": "添加用于搜索的执行数据",
+		"displayName": "执行数据"
+	},
+	"nodeView": {
+		"dataToSave.displayName": "要保存的数据",
+		"dataToSave.multipleValueButtonText": "添加已保存字段",
+		"dataToSave.options.values.displayName": "值",
+		"dataToSave.options.values.values.key.displayName": "密钥",
+		"dataToSave.options.values.values.key.placeholder": "例如 myKey",
+		"dataToSave.options.values.values.value.displayName": "值",
+		"dataToSave.options.values.values.value.placeholder": "例如 myValue",
+		"dataToSave.placeholder": "添加已保存字段",
+		"notice.displayName": "使用此节点保存重要数据。它将在每次执行时显示以便于参考，并且你可以按它进行筛选。<br />筛选功能适用于 Pro 和 Enterprise 套餐。<a href='https://n8n.io/pricing/' target='_blank'>更多信息</a>",
+		"operation.displayName": "操作",
+		"operation.options.save.action": "保存高亮数据（用于搜索/审查）",
+		"operation.options.save.displayName": "保存高亮数据（用于搜索/审查）"
+	}
+}

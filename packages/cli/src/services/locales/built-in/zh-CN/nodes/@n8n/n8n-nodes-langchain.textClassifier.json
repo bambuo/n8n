@@ -1,0 +1,40 @@
+{
+	"header": {
+		"description": "将文本分类到不同的类别中",
+		"displayName": "文本分类器"
+	},
+	"nodeView": {
+		"categories.displayName": "类别",
+		"categories.options.categories.displayName": "类别",
+		"categories.options.categories.values.category.description": "要添加的类别",
+		"categories.options.categories.values.category.displayName": "类别",
+		"categories.options.categories.values.description.description": "如果类别含义不明显，请对其进行描述",
+		"categories.options.categories.values.description.displayName": "描述",
+		"categories.placeholder": "添加类别",
+		"confidenceScoresNotice.displayName": "置信度分数是模型给出的估计值，并非实测概率。它们可能在多次运行之间发生变化，因此请将其视为粗略信号，而非阈值。",
+		"inputText.description": "使用表达式引用之前节点中的数据，或输入静态文本",
+		"inputText.displayName": "要分类的文本",
+		"options.displayName": "选项",
+		"options.options.batching.description": "用于限流的批处理选项",
+		"options.options.batching.displayName": "批处理",
+		"options.options.batching.options.batchSize.description": "并行处理的条目数量。这有助于限流，但可能影响日志输出顺序。",
+		"options.options.batching.options.batchSize.displayName": "批大小",
+		"options.options.batching.options.delayBetweenBatches.description": "批次之间的延迟（毫秒）。这有助于限流。",
+		"options.options.batching.options.delayBetweenBatches.displayName": "批次间延迟",
+		"options.options.batching.placeholder": "添加批处理选项",
+		"options.options.enableAutoFixing.description": "是否启用自动修复（如果输出损坏，可能会触发额外的 LLM 调用）",
+		"options.options.enableAutoFixing.displayName": "启用自动修复",
+		"options.options.fallback.description": "如何处理与类别不完全匹配的项",
+		"options.options.fallback.displayName": "无明确匹配时",
+		"options.options.fallback.options.discard.description": "忽略该项并将其从输出中丢弃",
+		"options.options.fallback.options.discard.displayName": "丢弃项",
+		"options.options.fallback.options.other.description": "创建一个名为“其他”的单独输出分支",
+		"options.options.fallback.options.other.displayName": "输出到额外“其他”分支",
+		"options.options.includeConfidenceScores.description": "是否为每个项添加一个分类字段，包含模型对每个类别的置信度分数",
+		"options.options.includeConfidenceScores.displayName": "包含置信度分数",
+		"options.options.multiClass.displayName": "允许多个类别同时为真",
+		"options.options.systemPromptTemplate.description": "直接用作系统提示词模板的字符串",
+		"options.options.systemPromptTemplate.displayName": "系统提示词模板",
+		"options.placeholder": "添加选项"
+	}
+}

@@ -1,0 +1,17 @@
+{
+	"header": {
+		"defaultName": "节省时间",
+		"description": "根据工作流的执行路径和处理的项目数量动态跟踪节省的时间",
+		"displayName": "跟踪节省时间"
+	},
+	"nodeView": {
+		"minutesSaved.description": "此工作流执行节省的分钟数",
+		"minutesSaved.displayName": "节省分钟数",
+		"mode.displayName": "计算模式",
+		"mode.options.once.description": "对所有输入项目只计算一次节省的分钟数",
+		"mode.options.once.displayName": "所有项目一次",
+		"mode.options.perItem.description": "将节省的分钟数乘以输入项目数量",
+		"mode.options.perItem.displayName": "每个项目",
+		"notice.displayName": "每次运行时，节省的时间是所有已执行的“节省时间”节点之和。当不同的执行路径或项目节省的时间不同时使用此选项。"
+	}
+}

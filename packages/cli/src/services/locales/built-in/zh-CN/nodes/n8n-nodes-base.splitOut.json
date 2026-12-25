@@ -1,0 +1,28 @@
+{
+	"header": {
+		"description": "将项内的列表拆分为单独的项",
+		"displayName": "拆分"
+	},
+	"nodeView": {
+		"fieldToSplitOut.description": "要拆分为单独项的输入字段名称。多个字段名称用逗号分隔。对于二进制数据，请使用 $binary。",
+		"fieldToSplitOut.displayName": "要拆分的字段",
+		"fieldToSplitOut.hint": "使用 $binary 按二进制数据拆分输入项",
+		"fieldToSplitOut.placeholder": "从左侧拖动字段或输入字段名称",
+		"fieldsToInclude.description": "要聚合在一起的输入项字段",
+		"fieldsToInclude.displayName": "要包含的字段",
+		"fieldsToInclude.placeholder": "例如 email, name",
+		"include.description": "是否将其他字段复制到新项中",
+		"include.displayName": "包含",
+		"include.options.allOtherFields.displayName": "所有其他字段",
+		"include.options.noOtherFields.displayName": "无其他字段",
+		"include.options.selectedOtherFields.displayName": "选定的其他字段",
+		"options.displayName": "选项",
+		"options.options.destinationFieldName.description": "输出中用于存放拆分字段内容的字段",
+		"options.options.destinationFieldName.displayName": "目标字段名称",
+		"options.options.disableDotNotation.description": "是否禁止在字段名称中使用 `parent.child` 引用子字段",
+		"options.options.disableDotNotation.displayName": "禁用点号表示法",
+		"options.options.includeBinary.description": "是否在新项中包含二进制数据",
+		"options.options.includeBinary.displayName": "包含二进制数据",
+		"options.placeholder": "添加字段"
+	}
+}

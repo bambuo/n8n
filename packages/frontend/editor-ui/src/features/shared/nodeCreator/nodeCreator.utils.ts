@@ -17,6 +17,7 @@ import {
 	AI_CATEGORY_HUMAN_IN_THE_LOOP,
 	AI_CATEGORY_MCP_NODES,
 	AI_CATEGORY_OTHER_TOOLS,
+	AI_CATEGORY_TOOLS,
 	AI_CATEGORY_VECTOR_STORES,
 	AI_SUBCATEGORY,
 	CORE_NODES_CATEGORY,
@@ -769,7 +770,12 @@ export function getRootSearchCallouts(
 }
 
 export const shouldShowCommunityNodeDetails = (communityNode: boolean, viewStack: ViewStack) => {
-	if (viewStack.rootView === 'AI Other' && viewStack.title === 'Tools') {
+	if (
+		viewStack.rootView === 'AI Other' &&
+		(viewStack.connectionType === NodeConnectionTypes.AiTool ||
+			viewStack.subcategory === AI_CATEGORY_TOOLS ||
+			viewStack.title === AI_CATEGORY_TOOLS)
+	) {
 		return false;
 	}
 

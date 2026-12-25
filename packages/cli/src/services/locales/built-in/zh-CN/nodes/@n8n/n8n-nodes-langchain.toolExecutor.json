@@ -1,0 +1,14 @@
+{
+	"header": {
+		"description": "无需 AI 智能体即可执行工具的节点",
+		"displayName": "工具执行器"
+	},
+	"nodeView": {
+		"node.description": "正在执行的节点名称",
+		"node.displayName": "节点",
+		"query.description": "键值对，其中键是工具名称，值是要传递给工具的参数",
+		"query.displayName": "查询",
+		"toolName.description": "如果连接的工具是工具包，则为要执行的工具名称",
+		"toolName.displayName": "工具名称"
+	}
+}

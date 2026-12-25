@@ -1,0 +1,38 @@
+{
+	"header": {
+		"description": "在 QuestDB 中获取、添加和更新数据",
+		"displayName": "QuestDB"
+	},
+	"nodeView": {
+		"additionalFields.displayName": "附加字段",
+		"additionalFields.options.mode.description": "查询发送到数据库的方式。可与 <b>失败时继续</b> 一起使用。更多示例请参阅<a href=\"https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.questdb/\">文档</a>。",
+		"additionalFields.options.mode.displayName": "模式",
+		"additionalFields.options.mode.options.independently.description": "独立执行每个查询",
+		"additionalFields.options.mode.options.independently.displayName": "独立执行",
+		"additionalFields.options.mode.options.transaction.description": "在单个事务中执行所有查询",
+		"additionalFields.options.mode.options.transaction.displayName": "事务",
+		"additionalFields.options.queryParams.description": "用作查询参数的属性列表，以逗号分隔",
+		"additionalFields.options.queryParams.displayName": "查询参数",
+		"additionalFields.options.queryParams.placeholder": "quantity,price",
+		"additionalFields.placeholder": "添加字段",
+		"columns.description": "用作新行各列的属性列表，以逗号分隔",
+		"columns.displayName": "列",
+		"columns.placeholder": "id,name,description",
+		"operation.displayName": "操作",
+		"operation.options.executeQuery.action": "执行 SQL 查询",
+		"operation.options.executeQuery.description": "执行 SQL 查询",
+		"operation.options.executeQuery.displayName": "执行查询",
+		"operation.options.insert.action": "在数据库中插入行",
+		"operation.options.insert.description": "在数据库中插入行",
+		"operation.options.insert.displayName": "插入",
+		"query.description": "要执行的 SQL 查询。可结合查询参数使用 n8n 表达式或 $1 和 $2。",
+		"query.displayName": "查询",
+		"query.placeholder": "SELECT id, name FROM product WHERE quantity > $1 AND price <= $2",
+		"returnFields.description": "操作将返回的字段列表，以逗号分隔",
+		"returnFields.displayName": "返回字段",
+		"schema.description": "表所属架构的名称",
+		"schema.displayName": "模式",
+		"table.description": "要插入数据的表名称",
+		"table.displayName": "表"
+	}
+}

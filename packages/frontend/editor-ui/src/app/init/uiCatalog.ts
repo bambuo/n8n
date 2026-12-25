@@ -1,5 +1,6 @@
 import axios from 'axios';
 import { locale as designSystemLocale } from '@n8n/design-system';
+import { BUILT_IN_LOCALES } from '@n8n/constants';
 import { i18n, loadLanguage, setLanguage } from '@n8n/i18n';
 import { useRootStore } from '@n8n/stores/useRootStore';
 import { useSettingsStore } from '@n8n/stores/settings.store';
@@ -25,7 +26,8 @@ export function switchLocale(code: string) {
  * default locale.
  *
  * The instance offers translations only in canvas-only mode with a locales folder. In each
- * other case no language has a catalog URL, and this function sends no request.
+ * other case no language has a catalog URL, and this function sends no request. A built-in
+ * locale, such as `zh-CN`, has its catalog in the editor bundle, so it also needs no request.
  */
 export async function loadUiCatalog(code: string): Promise<void> {
 	const request = ++latestRequest;
@@ -76,7 +78,9 @@ async function showDefaultLocale(failedCode: string) {
  */
 export function resolveLocale(userLocale?: string): string {
 	const availableLocales = useSettingsStore().settings.availableLocales ?? [];
-	const isAvailable = availableLocales.some((locale) => locale.code === userLocale);
+	const isAvailable =
+		availableLocales.some((locale) => locale.code === userLocale) ||
+		(BUILT_IN_LOCALES as readonly string[]).includes(userLocale ?? '');
 	return userLocale && isAvailable ? userLocale : useRootStore().defaultLocale;
 }
 

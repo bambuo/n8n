@@ -1,0 +1,30 @@
+{
+	"header": {
+		"description": "更改项的顺序",
+		"displayName": "排序"
+	},
+	"nodeView": {
+		"code.description": "用于确定任意两个项顺序的 Javascript 代码",
+		"code.displayName": "代码",
+		"options.displayName": "选项",
+		"options.options.disableDotNotation.description": "是否禁止在字段名称中使用 `parent.child` 引用子字段",
+		"options.options.disableDotNotation.displayName": "禁用点号表示法",
+		"options.placeholder": "添加字段",
+		"sortFieldsUi.description": "要排序的输入项字段",
+		"sortFieldsUi.displayName": "排序字段",
+		"sortFieldsUi.options.sortField.values.fieldName.description": "用于排序的字段",
+		"sortFieldsUi.options.sortField.values.fieldName.displayName": "字段名称",
+		"sortFieldsUi.options.sortField.values.fieldName.hint": "以文本形式输入字段名称",
+		"sortFieldsUi.options.sortField.values.fieldName.placeholder": "例如 id",
+		"sortFieldsUi.options.sortField.values.order.description": "排序顺序",
+		"sortFieldsUi.options.sortField.values.order.displayName": "顺序",
+		"sortFieldsUi.options.sortField.values.order.options.ascending.displayName": "升序",
+		"sortFieldsUi.options.sortField.values.order.options.descending.displayName": "降序",
+		"sortFieldsUi.placeholder": "添加排序字段",
+		"type.description": "要执行的排序类型",
+		"type.displayName": "类型",
+		"type.options.code.displayName": "代码",
+		"type.options.random.displayName": "随机",
+		"type.options.simple.displayName": "简单"
+	}
+}

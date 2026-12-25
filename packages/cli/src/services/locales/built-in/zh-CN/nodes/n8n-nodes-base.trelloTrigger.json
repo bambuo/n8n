@@ -1,0 +1,14 @@
+{
+	"header": {
+		"description": "当 Trello 事件发生时启动工作流",
+		"displayName": "Trello 触发器"
+	},
+	"nodeView": {
+		"authentication.displayName": "身份验证",
+		"authentication.options.apiKey.displayName": "API 密钥",
+		"authentication.options.oAuth1.displayName": "OAuth1",
+		"id.description": "要订阅事件的模型 ID",
+		"id.displayName": "模型 ID",
+		"id.placeholder": "4d5ea62fd76aa1136000000c"
+	}
+}

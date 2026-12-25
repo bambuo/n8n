@@ -1,0 +1,21 @@
+{
+	"header": {
+		"description": "当 Currents 事件发生时启动工作流",
+		"displayName": "Currents 触发器"
+	},
+	"nodeView": {
+		"events.description": "要监听的事件",
+		"events.displayName": "事件",
+		"events.options.RUN_CANCELED.description": "当运行被手动取消时触发",
+		"events.options.RUN_CANCELED.displayName": "运行已取消",
+		"events.options.RUN_FINISH.description": "当运行完成时触发",
+		"events.options.RUN_FINISH.displayName": "运行已完成",
+		"events.options.RUN_START.description": "当新运行开始时触发",
+		"events.options.RUN_START.displayName": "运行已开始",
+		"events.options.RUN_TIMEOUT.description": "当运行超出时间限制时触发",
+		"events.options.RUN_TIMEOUT.displayName": "运行超时",
+		"noticeGroups.displayName": "Currents 会为运行中的每个组发送单独的 webhook 事件。如果您的运行包含多个组，您将收到每个组的单独事件。",
+		"projectId.description": "Currents 项目",
+		"projectId.displayName": "项目"
+	}
+}

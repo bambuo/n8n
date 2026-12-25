@@ -1,0 +1,14 @@
+{
+	"header": {
+		"description": "限制项目数量",
+		"displayName": "限制"
+	},
+	"nodeView": {
+		"keep.description": "移除项目时，保留开头还是结尾的项目",
+		"keep.displayName": "保留",
+		"keep.options.firstItems.displayName": "前几项",
+		"keep.options.lastItems.displayName": "后几项",
+		"maxItems.description": "如果项目数量超过此数值，将移除部分项目",
+		"maxItems.displayName": "最大项目数"
+	}
+}

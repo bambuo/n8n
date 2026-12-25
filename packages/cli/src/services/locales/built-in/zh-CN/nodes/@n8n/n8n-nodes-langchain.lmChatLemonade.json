@@ -1,0 +1,26 @@
+{
+	"header": {
+		"description": "Lemonade 聊天语言模型",
+		"displayName": "Lemonade 聊天模型"
+	},
+	"nodeView": {
+		"model.description": "将用于生成补全的模型。模型通过 Lemonade 服务器加载和管理。",
+		"model.displayName": "模型",
+		"notice.displayName": "此节点必须连接到 AI 链。<a data-action='openSelectiveNodeCreator' data-action-parameter-creatorview='AI'>插入一个</a>",
+		"options.description": "要添加的附加选项",
+		"options.displayName": "选项",
+		"options.options.frequencyPenalty.description": "调整对已出现在生成文本中的 token 的惩罚。正值会抑制重复，负值会鼓励重复。",
+		"options.options.frequencyPenalty.displayName": "频率惩罚",
+		"options.options.maxTokens.description": "要生成的最大 token 数量。设为 -1 表示不限制。设置较大值时要谨慎，因为这可能导致输出非常长。",
+		"options.options.maxTokens.displayName": "最大生成 token 数",
+		"options.options.presencePenalty.description": "根据 token 在目前已生成文本中的出现情况调整惩罚。正值会惩罚已出现的 token，从而鼓励多样性。",
+		"options.options.presencePenalty.displayName": "存在惩罚",
+		"options.options.stop.description": "以逗号分隔的序列列表，模型遇到这些序列时将停止生成文本",
+		"options.options.stop.displayName": "停止序列",
+		"options.options.temperature.description": "控制生成文本的随机性。较低的值使输出更聚焦、更确定，较高的值使输出更多样、更随机。",
+		"options.options.temperature.displayName": "采样温度",
+		"options.options.topP.description": "从累计概率超过 top_p 的最小可能 token 集合中进行选择。通过减少重复来帮助生成更像人类的文本。",
+		"options.options.topP.displayName": "Top P",
+		"options.placeholder": "添加选项"
+	}
+}

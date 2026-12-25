@@ -1,0 +1,13 @@
+{
+	"header": {
+		"defaultName": "思考",
+		"description": "邀请 AI 智能体进行一些思考",
+		"displayName": "思考工具"
+	},
+	"nodeView": {
+		"description.description": "思考工具的描述",
+		"description.displayName": "思考工具描述",
+		"description.placeholder": "[在此描述你的思考工具，说明它将如何帮助 AI 思考]",
+		"notice.displayName": "此节点必须连接到 AI 代理。<a data-action='openSelectiveNodeCreator' data-action-parameter-creatorview='AI'>插入一个</a>"
+	}
+}

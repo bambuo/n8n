@@ -1,0 +1,34 @@
+{
+	"header": {
+		"description": "通过 webhook 处理 Eventbrite 事件",
+		"displayName": "Eventbrite 触发器"
+	},
+	"nodeView": {
+		"actions.description": "要订阅的一个或多个操作",
+		"actions.displayName": "操作",
+		"actions.options.attendee.checked_in.displayName": "attendee.checked_in",
+		"actions.options.attendee.checked_out.displayName": "attendee.checked_out",
+		"actions.options.attendee.updated.displayName": "attendee.updated",
+		"actions.options.event.created.displayName": "event.created",
+		"actions.options.event.published.displayName": "event.published",
+		"actions.options.event.unpublished.displayName": "event.unpublished",
+		"actions.options.event.updated.displayName": "event.updated",
+		"actions.options.order.placed.displayName": "order.placed",
+		"actions.options.order.refunded.displayName": "order.refunded",
+		"actions.options.order.updated.displayName": "order.updated",
+		"actions.options.organizer.updated.displayName": "organizer.updated",
+		"actions.options.ticket_class.created.displayName": "ticket_class.created",
+		"actions.options.ticket_class.deleted.displayName": "ticket_class.deleted",
+		"actions.options.ticket_class.updated.displayName": "ticket_class.updated",
+		"actions.options.venue.updated.displayName": "venue.updated",
+		"authentication.displayName": "身份验证",
+		"authentication.options.oAuth2.displayName": "OAuth2",
+		"authentication.options.privateKey.displayName": "私钥",
+		"event.description": "将触发器限制为此事件。从列表中选择，或使用<a href=\"https://docs.n8n.io/code/expressions/\">表达式</a>指定 ID。",
+		"event.displayName": "活动名称或 ID",
+		"organization.description": "要操作的 Eventbrite 组织。从列表中选择，或使用<a href=\"https://docs.n8n.io/code/expressions/\">表达式</a>指定 ID。",
+		"organization.displayName": "组织名称或 ID",
+		"resolveData.description": "默认情况下，webhook 数据仅包含用于手动接收对象数据的 URL。如果启用此选项，它将自动解析数据。",
+		"resolveData.displayName": "解析数据"
+	}
+}

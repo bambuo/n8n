@@ -63,11 +63,7 @@ onMounted(async () => {
 		<div :class="$style.separator"></div>
 		<div :class="$style.container">
 			<N8nText v-if="installedPackage" size="small" color="text-light" style="margin-right: auto">
-				Package version {{ installedPackage.installedVersion }} ({{
-					hasUpdateAvailable
-						? i18n.baseText('communityNodeFooter.legacy')
-						: i18n.baseText('nodeSettings.latest')
-				}})
+				{{ i18n.baseText('communityNodeFooter.packageVersion', { interpolate: { version: installedPackage.installedVersion, status: hasUpdateAvailable ? i18n.baseText('communityNodeFooter.legacy') : i18n.baseText('nodeSettings.latest') } }) }}
 			</N8nText>
 			<template v-if="props.showManage">
 				<N8nLink theme="text" @click="openSettingsPage">

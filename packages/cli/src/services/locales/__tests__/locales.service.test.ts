@@ -58,15 +58,26 @@ describe('LocalesService', () => {
 		rmSync(rootDir, { recursive: true, force: true });
 	});
 
-	it('offers only English before a locales folder is loaded', async () => {
+	it('offers English and the built-in locales before a locales folder is loaded', async () => {
 		const service = createService();
 
 		await service.removeCopies();
 
-		expect(service.getAvailableLocales()).toEqual([{ code: 'en' }]);
+		expect(service.getAvailableLocales()).toEqual([{ code: 'en' }, { code: 'zh-CN' }]);
 		expect(service.isAvailable('en')).toBe(true);
 		expect(service.isAvailable('de')).toBe(false);
 		expect(publishedFiles()).toEqual([]);
+	});
+
+	it('offers a built-in locale without a locales folder', async () => {
+		const service = createService();
+
+		await service.removeCopies();
+
+		expect(service.isAvailable('zh-CN')).toBe(true);
+		expect(service.toAvailableCode('zh-cn')).toBe('zh-CN');
+		expect(service.resolveLocale('zh-CN')).toBe('zh-CN');
+		expect(service.getDefaultLocale()).toBe('en');
 	});
 
 	it('publishes the UI catalog of each language folder', async () => {
@@ -78,6 +89,7 @@ describe('LocalesService', () => {
 
 		expect(service.getAvailableLocales()).toEqual([
 			{ code: 'en' },
+			{ code: 'zh-CN' },
 			{ code: 'de', uiCatalogUrl: 'locales/de.6fa8ce5ab2f85192.json' },
 			{ code: 'es', uiCatalogUrl: 'locales/es.db55cf118bb84659.json' },
 		]);
@@ -92,7 +104,7 @@ describe('LocalesService', () => {
 			writeUiCatalog('de', content);
 			const service = createService();
 			await service.loadFromDir(localesDir);
-			return service.getAvailableLocales()[1].uiCatalogUrl;
+			return service.getAvailableLocales().find(({ code }) => code === 'de')?.uiCatalogUrl;
 		};
 
 		expect(await urlOf('{"generic.save":"Speichern"}')).toBe('locales/de.6fa8ce5ab2f85192.json');
@@ -119,7 +131,7 @@ describe('LocalesService', () => {
 
 		await service.loadFromDir(missingDir);
 
-		expect(service.getAvailableLocales()).toEqual([{ code: 'en' }]);
+		expect(service.getAvailableLocales()).toEqual([{ code: 'en' }, { code: 'zh-CN' }]);
 		expect(warnings()).toEqual([
 			`Could not read the locales folder "${missingDir}". Only English is available.`,
 		]);
@@ -132,7 +144,7 @@ describe('LocalesService', () => {
 
 		await service.loadFromDir(localesDir);
 
-		expect(service.getAvailableLocales()).toEqual([{ code: 'en' }]);
+		expect(service.getAvailableLocales()).toEqual([{ code: 'en' }, { code: 'zh-CN' }]);
 		expect(warnings()).toEqual([
 			`Skipped the locale folder "${path.join(localesDir, 'german')}", because "german" is not a language tag. Use a language tag, for example "de", "es" or "pt-BR".`,
 			`Skipped the locale folder "${path.join(localesDir, 'pt_BR')}", because "pt_BR" is not a language tag. Rename it to "pt-BR".`,
@@ -147,6 +159,7 @@ describe('LocalesService', () => {
 
 		expect(service.getAvailableLocales()).toEqual([
 			{ code: 'en' },
+			{ code: 'zh-CN' },
 			{ code: 'pt-BR', uiCatalogUrl: 'locales/pt-BR.6dd67c0a2ba80721.json' },
 		]);
 		expect(service.getDefaultLocale()).toBe('pt-BR');
@@ -161,7 +174,11 @@ describe('LocalesService', () => {
 
 		await service.loadFromDir(localesDir);
 
-		expect(service.getAvailableLocales()).toEqual([{ code: 'en' }, { code: 'xx' }]);
+		expect(service.getAvailableLocales()).toEqual([
+			{ code: 'en' },
+			{ code: 'zh-CN' },
+			{ code: 'xx' },
+		]);
 		expect(warnings()).toEqual([
 			`The locale folder "${path.join(localesDir, 'xx')}" supplies the locale "xx", which has no known language name. Make sure that the folder name is correct.`,
 		]);
@@ -173,7 +190,7 @@ describe('LocalesService', () => {
 
 		await service.loadFromDir(localesDir);
 
-		expect(service.getAvailableLocales()).toEqual([{ code: 'en' }]);
+		expect(service.getAvailableLocales()).toEqual([{ code: 'en' }, { code: 'zh-CN' }]);
 		expect(publishedFiles()).toEqual([]);
 		expect(warnings()).toEqual([
 			`Ignored the locale folder "${path.join(localesDir, 'en')}", because English is built in.`,
@@ -189,7 +206,7 @@ describe('LocalesService', () => {
 
 		await service.loadFromDir(localesDir);
 
-		expect(service.getAvailableLocales().map(({ code }) => code)).toEqual(['en', 'pt-BR']);
+		expect(service.getAvailableLocales().map(({ code }) => code)).toEqual(['en', 'zh-CN', 'pt-BR']);
 		expect(readFileSync(path.join(staticCacheDir, 'locales', publishedFiles()[0]), 'utf-8')).toBe(
 			'{"generic.save":"Primeiro"}',
 		);
@@ -209,6 +226,7 @@ describe('LocalesService', () => {
 
 		expect(service.getAvailableLocales()).toEqual([
 			{ code: 'en' },
+			{ code: 'zh-CN' },
 			{ code: 'de', uiCatalogUrl: 'locales/de.6fa8ce5ab2f85192.json' },
 		]);
 		expect(warnings()).toEqual([]);
@@ -220,7 +238,11 @@ describe('LocalesService', () => {
 
 		await service.loadFromDir(localesDir);
 
-		expect(service.getAvailableLocales()).toEqual([{ code: 'en' }, { code: 'de' }]);
+		expect(service.getAvailableLocales()).toEqual([
+			{ code: 'en' },
+			{ code: 'zh-CN' },
+			{ code: 'de' },
+		]);
 		expect(warnings()).toEqual([]);
 	});
 
@@ -243,7 +265,11 @@ describe('LocalesService', () => {
 
 			await service.loadFromDir(localesDir);
 
-			expect(service.getAvailableLocales()).toEqual([{ code: 'en' }, { code: 'de' }]);
+			expect(service.getAvailableLocales()).toEqual([
+				{ code: 'en' },
+				{ code: 'zh-CN' },
+				{ code: 'de' },
+			]);
 			expect(warnings()).toEqual([warning.replace('%s', path.join(localesDir, 'de', 'ui.json'))]);
 		},
 	);
@@ -275,7 +301,11 @@ describe('LocalesService', () => {
 
 		await service.loadFromDir(localesDir);
 
-		expect(service.getAvailableLocales()).toEqual([{ code: 'en' }, { code: 'de' }]);
+		expect(service.getAvailableLocales()).toEqual([
+			{ code: 'en' },
+			{ code: 'zh-CN' },
+			{ code: 'de' },
+		]);
 		expect(publishedFiles()).toEqual([]);
 		expect(warnings()).toEqual([
 			`Skipped the translation file "${file}", because ${reason}. The locale "de" shows English text.`,
@@ -291,7 +321,11 @@ describe('LocalesService', () => {
 
 		await service.loadFromDir(localesDir);
 
-		expect(service.getAvailableLocales()).toEqual([{ code: 'en' }, { code: 'de' }]);
+		expect(service.getAvailableLocales()).toEqual([
+			{ code: 'en' },
+			{ code: 'zh-CN' },
+			{ code: 'de' },
+		]);
 		expect(publishedFiles()).toEqual([]);
 	});
 
@@ -306,6 +340,7 @@ describe('LocalesService', () => {
 
 		expect(service.getAvailableLocales()).toEqual([
 			{ code: 'en' },
+			{ code: 'zh-CN' },
 			{ code: longCode },
 			{ code: 'es', uiCatalogUrl: 'locales/es.db55cf118bb84659.json' },
 		]);
@@ -323,7 +358,11 @@ describe('LocalesService', () => {
 
 		await service.loadFromDir(localesDir);
 
-		expect(service.getAvailableLocales()).toEqual([{ code: 'en' }, { code: 'de' }]);
+		expect(service.getAvailableLocales()).toEqual([
+			{ code: 'en' },
+			{ code: 'zh-CN' },
+			{ code: 'de' },
+		]);
 		expect(warnings()).toEqual([
 			`Could not remove the folder "${path.join(staticCacheDir, 'locales')}" of the translation files. Each language shows English text.`,
 		]);
@@ -348,7 +387,7 @@ describe('LocalesService', () => {
 
 			expect(readFileSync(operatorFile, 'utf-8')).toBe('{"generic.save":"Speichern"}');
 			expect(existsSync(fileOfEarlierStart)).toBe(true);
-			expect(service.getAvailableLocales()).toEqual([{ code: 'en' }]);
+			expect(service.getAvailableLocales()).toEqual([{ code: 'en' }, { code: 'zh-CN' }]);
 			expect(service.getDefaultLocale()).toBe('en');
 			expect(warnings()).toEqual([
 				`Ignored the locales folder "${overlappingDir}", because it overlaps the folder "${path.join(staticCacheDir, 'locales')}", where n8n writes its own files. Use a different folder. Only English is available.`,
@@ -375,6 +414,7 @@ describe('LocalesService', () => {
 		it.each([
 			['de', 'de'],
 			['en', 'en'],
+			['zh-CN', 'zh-CN'],
 			['fr', 'en'],
 			['not a tag', 'en'],
 		])(
@@ -403,6 +443,7 @@ describe('LocalesService', () => {
 			['an available language', 'es', 'es'],
 			['an available language in a different letter case', 'ES', 'es'],
 			['English', 'en', 'en'],
+			['a built-in language', 'zh-CN', 'zh-CN'],
 			['a language that is not available', 'fr', 'de'],
 			['no language', undefined, 'de'],
 		])('for %s (%s) returns "%s"', async (_case, userLocale, expected) => {

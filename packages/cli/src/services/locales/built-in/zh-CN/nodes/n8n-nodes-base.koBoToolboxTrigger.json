@@ -1,0 +1,33 @@
+{
+	"header": {
+		"description": "处理 KoBoToolbox 提交",
+		"displayName": "KoBoToolbox 触发器"
+	},
+	"nodeView": {
+		"formId.description": "表单 ID（例如 aSAvYreNzVEkrWg5Gdcvg）。请从列表中选择，或使用<a href=\"https://docs.n8n.io/code/expressions/\">表达式</a>指定 ID。",
+		"formId.displayName": "表单名称或 ID",
+		"formatOptions.displayName": "选项",
+		"formatOptions.options.binaryNamingScheme.displayName": "附件命名方案",
+		"formatOptions.options.binaryNamingScheme.options.question.displayName": "使用原始表单问题 ID",
+		"formatOptions.options.binaryNamingScheme.options.sequence.displayName": "序列（例如 attachment_N）",
+		"formatOptions.options.dataPropertyAttachmentsPrefixName.description": "用于写入附件的二进制属性名称前缀。将添加从 0 开始的索引。因此，如果名称为 \"attachment_\"，第一个附件将保存到 \"attachment_0\"",
+		"formatOptions.options.dataPropertyAttachmentsPrefixName.displayName": "附件前缀",
+		"formatOptions.options.download.description": "是否下载提交的附件",
+		"formatOptions.options.download.displayName": "下载附件",
+		"formatOptions.options.numberMask.description": "以逗号分隔的通配符样式选择器列表，用于指定应视为数字的字段",
+		"formatOptions.options.numberMask.displayName": "数字掩码",
+		"formatOptions.options.reformat.description": "是否对提交数据进行一些重新格式化，例如解析 GeoJSON 坐标",
+		"formatOptions.options.reformat.displayName": "重新格式化",
+		"formatOptions.options.selectMask.description": "以逗号分隔的通配符样式选择器列表，用于指定应视为多选字段（即解析为数组）的字段。",
+		"formatOptions.options.selectMask.displayName": "多选掩码",
+		"formatOptions.options.version.description": "要检索的附件大小（如果有多个版本可用）",
+		"formatOptions.options.version.displayName": "文件大小",
+		"formatOptions.options.version.options.download_large_url.displayName": "大",
+		"formatOptions.options.version.options.download_medium_url.displayName": "中等",
+		"formatOptions.options.version.options.download_small_url.displayName": "小",
+		"formatOptions.options.version.options.download_url.displayName": "原始",
+		"formatOptions.placeholder": "添加选项",
+		"triggerOn.displayName": "触发条件",
+		"triggerOn.options.formSubmission.displayName": "表单提交时"
+	}
+}

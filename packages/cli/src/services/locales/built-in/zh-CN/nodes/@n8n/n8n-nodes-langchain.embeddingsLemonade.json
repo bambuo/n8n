@@ -1,0 +1,11 @@
+{
+	"header": {
+		"description": "使用 Lemonade Embeddings",
+		"displayName": "Embeddings Lemonade"
+	},
+	"nodeView": {
+		"model.description": "将用于生成补全的模型。模型通过 Lemonade 服务器加载和管理。",
+		"model.displayName": "模型",
+		"notice.displayName": "此节点必须连接到向量存储。<a data-action='openSelectiveNodeCreator' data-action-parameter-connectiontype='ai_vectorStore'>插入一个</a>"
+	}
+}

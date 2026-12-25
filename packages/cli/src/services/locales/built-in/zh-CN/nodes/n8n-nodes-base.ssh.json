@@ -1,0 +1,41 @@
+{
+	"header": {
+		"description": "通过 SSH 执行命令",
+		"displayName": "SSH"
+	},
+	"nodeView": {
+		"authentication.displayName": "身份验证",
+		"authentication.options.password.displayName": "密码",
+		"authentication.options.privateKey.displayName": "私钥",
+		"binaryPropertyName.description": "保存二进制数据的对象属性名称",
+		"binaryPropertyName.displayName": "文件属性",
+		"binaryPropertyName.hint": "包含要上传文件的输入二进制字段名称",
+		"binaryPropertyName.operation.upload.displayName": "输入二进制字段",
+		"command.description": "要在远程设备上执行的命令",
+		"command.displayName": "命令",
+		"cwd.displayName": "工作目录",
+		"operation.displayName": "操作",
+		"operation.options.download.action": "下载文件",
+		"operation.options.download.description": "下载文件",
+		"operation.options.download.displayName": "下载",
+		"operation.options.execute.action": "执行命令",
+		"operation.options.execute.description": "执行命令",
+		"operation.options.execute.displayName": "执行",
+		"operation.options.upload.action": "上传文件",
+		"operation.options.upload.description": "上传文件",
+		"operation.options.upload.displayName": "上传",
+		"options.displayName": "选项",
+		"options.options.fileName.description": "覆盖二进制数据文件名",
+		"options.options.fileName.displayName": "文件名",
+		"options.placeholder": "添加选项",
+		"path.description": "要上传文件到的目录。无需指定文件名，它将取自二进制数据文件名。要覆盖此行为，请在选项中设置参数 \"File Name\"。",
+		"path.displayName": "路径",
+		"path.operation.download.description": "要下载的文件路径。必须包含完整路径和文件名。",
+		"path.operation.download.placeholder": "/home/user/invoice.txt",
+		"path.operation.upload.displayName": "目标目录",
+		"path.placeholder": "/home/user",
+		"resource.displayName": "资源",
+		"resource.options.command.displayName": "命令",
+		"resource.options.file.displayName": "文件"
+	}
+}

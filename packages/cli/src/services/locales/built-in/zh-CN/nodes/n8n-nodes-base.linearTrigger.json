@@ -1,0 +1,24 @@
+{
+	"header": {
+		"description": "当 Linear 事件发生时启动工作流",
+		"displayName": "Linear 触发器"
+	},
+	"nodeView": {
+		"authentication.displayName": "身份验证",
+		"authentication.options.apiToken.displayName": "API 令牌",
+		"authentication.options.oAuth2.displayName": "OAuth2",
+		"notice.displayName": "请确保您的凭据具有“Admin”范围以创建 webhook。",
+		"resources.displayName": "监听资源",
+		"resources.options.attachment.displayName": "附件",
+		"resources.options.comment.displayName": "议题评论",
+		"resources.options.cycle.displayName": "周期",
+		"resources.options.document.displayName": "文档",
+		"resources.options.initiative.displayName": "倡议",
+		"resources.options.issue.displayName": "问题",
+		"resources.options.issueLabel.displayName": "问题标签",
+		"resources.options.project.displayName": "项目",
+		"resources.options.reaction.displayName": "评论回应",
+		"teamId.description": "从列表中选择，或使用<a href=\"https://docs.n8n.io/code/expressions/\">表达式</a>指定 ID",
+		"teamId.displayName": "团队名称或 ID"
+	}
+}

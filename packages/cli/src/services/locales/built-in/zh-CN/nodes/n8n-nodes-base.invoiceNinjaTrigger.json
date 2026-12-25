@@ -1,0 +1,17 @@
+{
+	"header": {
+		"description": "当 Invoice Ninja 事件发生时启动工作流",
+		"displayName": "Invoice Ninja 触发器"
+	},
+	"nodeView": {
+		"apiVersion.displayName": "API 版本",
+		"apiVersion.options.v4.displayName": "版本 4",
+		"apiVersion.options.v5.displayName": "版本 5",
+		"event.displayName": "事件",
+		"event.options.create_client.displayName": "客户已创建",
+		"event.options.create_invoice.displayName": "已创建发票",
+		"event.options.create_payment.displayName": "付款已创建",
+		"event.options.create_quote.displayName": "报价已创建",
+		"event.options.create_vendor.displayName": "供应商已创建"
+	}
+}

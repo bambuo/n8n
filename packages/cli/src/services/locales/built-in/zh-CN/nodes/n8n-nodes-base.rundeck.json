@@ -1,0 +1,31 @@
+{
+	"header": {
+		"description": "管理 Rundeck API",
+		"displayName": "Rundeck"
+	},
+	"nodeView": {
+		"arguments.displayName": "参数",
+		"arguments.options.arguments.displayName": "参数",
+		"arguments.options.arguments.values.name.displayName": "名称",
+		"arguments.options.arguments.values.value.displayName": "值",
+		"arguments.placeholder": "添加参数",
+		"filter.description": "按名称筛选 Rundeck 节点",
+		"filter.displayName": "筛选",
+		"filter.placeholder": "添加筛选条件",
+		"jobid.description": "要执行的作业 ID",
+		"jobid.displayName": "作业 ID",
+		"jobid.operation.getMetadata.description": "要获取元数据的作业 ID",
+		"jobid.placeholder": "Rundeck 作业 ID",
+		"operation.displayName": "操作",
+		"operation.options.__CUSTOM_API_CALL__.displayName": "自定义 API 调用",
+		"operation.options.execute.action": "执行作业",
+		"operation.options.execute.description": "执行作业",
+		"operation.options.execute.displayName": "执行",
+		"operation.options.getMetadata.action": "获取作业的元数据",
+		"operation.options.getMetadata.description": "获取作业的元数据",
+		"operation.options.getMetadata.displayName": "获取元数据",
+		"resource.displayName": "资源",
+		"resource.options.__CUSTOM_API_CALL__.displayName": "自定义 API 调用",
+		"resource.options.job.displayName": "任务"
+	}
+}

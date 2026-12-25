@@ -1,0 +1,22 @@
+{
+	"header": {
+		"description": "通过 MSG91 发送事务性短信",
+		"displayName": "MSG91"
+	},
+	"nodeView": {
+		"from.description": "发送消息的号码",
+		"from.displayName": "发送方 ID",
+		"from.placeholder": "4155238886",
+		"message.description": "要发送的消息",
+		"message.displayName": "消息",
+		"operation.displayName": "操作",
+		"operation.options.send.action": "发送短信",
+		"operation.options.send.description": "发送短信",
+		"operation.options.send.displayName": "发送",
+		"resource.displayName": "资源",
+		"resource.options.sms.displayName": "短信",
+		"to.description": "要发送消息的号码（含国家代码）",
+		"to.displayName": "至",
+		"to.placeholder": "+14155238886"
+	}
+}

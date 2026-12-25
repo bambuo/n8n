@@ -1,0 +1,22 @@
+{
+	"header": {
+		"description": "使用 Databricks Embeddings",
+		"displayName": "Embeddings Databricks"
+	},
+	"nodeView": {
+		"model.description": "Unity AI Gateway 模型服务。请从列表中选择，或输入其完整名称（catalog.schema.service）。",
+		"model.displayName": "模型",
+		"notice.displayName": "此节点必须连接到向量存储。<a data-action='openSelectiveNodeCreator' data-action-parameter-connectiontype='ai_vectorStore'>插入一个</a>",
+		"options.description": "要添加的附加选项",
+		"options.displayName": "选项",
+		"options.options.batchSize.description": "每次请求中发送的最大文档数",
+		"options.options.batchSize.displayName": "批大小",
+		"options.options.maxRetries.description": "尝试的最大重试次数",
+		"options.options.maxRetries.displayName": "最大重试次数",
+		"options.options.stripNewLines.description": "是否从输入文本中去除换行符",
+		"options.options.stripNewLines.displayName": "去除换行符",
+		"options.options.timeout.description": "请求允许的最长时间（毫秒）",
+		"options.options.timeout.displayName": "超时",
+		"options.placeholder": "添加选项"
+	}
+}

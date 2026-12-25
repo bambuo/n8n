@@ -1,0 +1,16 @@
+{
+	"header": {
+		"description": "通过 webhook 处理 Flow 事件",
+		"displayName": "Flow 触发器"
+	},
+	"nodeView": {
+		"listIds.description": "列表 ID（可能更常称为“项目”），以逗号 (,) 分隔",
+		"listIds.displayName": "项目 ID",
+		"resource.description": "触发 webhook 的资源",
+		"resource.displayName": "资源",
+		"resource.options.list.displayName": "项目",
+		"resource.options.task.displayName": "任务",
+		"taskIds.description": "任务 ID，以逗号 (,) 分隔",
+		"taskIds.displayName": "任务 ID"
+	}
+}

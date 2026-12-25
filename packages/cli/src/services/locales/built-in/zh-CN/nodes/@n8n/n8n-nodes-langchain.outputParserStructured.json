@@ -1,0 +1,29 @@
+{
+	"header": {
+		"description": "以定义的 JSON 格式返回数据",
+		"displayName": "结构化输出解析器"
+	},
+	"nodeView": {
+		"autoFix.description": "当输出格式不正确时是否自动修复。将导致另一次 LLM 调用。",
+		"autoFix.displayName": "自动修复格式",
+		"customizeRetryPrompt.description": "是否自定义用于重试输出解析的提示。如果禁用，将使用默认提示。",
+		"customizeRetryPrompt.displayName": "自定义重试提示",
+		"inputSchema.description": "函数使用的 schema",
+		"inputSchema.displayName": "输入 Schema",
+		"inputSchema.hint": "使用 <a target=\"_blank\" href=\"https://json-schema.org/\">JSON Schema</a> 格式（<a target=\"_blank\" href=\"https://json-schema.org/learn/miscellaneous-examples.html\">示例</a>）。目前不支持 $refs 语法。",
+		"jsonSchema.description": "用于构建和验证输出的 JSON Schema",
+		"jsonSchema.displayName": "JSON Schema",
+		"jsonSchemaExample.description": "用于生成 schema 的示例 JSON 对象",
+		"jsonSchemaExample.displayName": "JSON 示例",
+		"prompt.description": "用于修复输出的提示模板。使用占位符：\"{instructions}\" 表示解析规则，\"{completion}\" 表示失败的尝试，\"{error}\" 表示验证错误消息。",
+		"prompt.displayName": "自定义提示",
+		"prompt.hint": "应包含 \"{error}\"、\"{instructions}\" 和 \"{completion}\" 占位符",
+		"schemaType.description": "如何为函数指定 schema",
+		"schemaType.displayName": "Schema 类型",
+		"schemaType.options.fromJson.description": "从示例 JSON 对象生成 schema",
+		"schemaType.options.fromJson.displayName": "从 JSON 示例生成",
+		"schemaType.options.manual.description": "手动定义 JSON schema",
+		"schemaType.options.manual.displayName": "使用 JSON Schema 定义",
+		"notice.displayName": "所有属性都将为必填。如需设为可选，请改用“JSON Schema”schema 类型"
+	}
+}

@@ -1,0 +1,9 @@
+{
+	"header": {
+		"description": "当 Agent 请求工具审批时启动工作流",
+		"displayName": "来自 Agent 的请求"
+	},
+	"nodeView": {
+		"notice.displayName": "Agent 会在 <code>$json.toolInput</code> 中发送工具输入。请在审核步骤中使用它，然后返回一个包含 <code>approved</code> 布尔值的条目。发送并等待审批节点可以直接返回此结果。"
+	}
+}

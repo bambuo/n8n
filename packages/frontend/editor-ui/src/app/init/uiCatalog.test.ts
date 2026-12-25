@@ -83,6 +83,14 @@ describe('loadUiCatalog()', () => {
 		expect(fetchMock).not.toHaveBeenCalled();
 	});
 
+	it('shows the bundled catalog of a built-in locale without a request', async () => {
+		await loadUiCatalog('zh-CN');
+
+		expect(fetchMock).not.toHaveBeenCalled();
+		expect(i18n.baseText('generic.save')).toBe('保存');
+		expect(document.documentElement.getAttribute('lang')).toBe('zh-CN');
+	});
+
 	describe('applyLocale()', () => {
 		beforeEach(() => {
 			useSettingsStore().settings.availableLocales = [
@@ -105,6 +113,15 @@ describe('loadUiCatalog()', () => {
 			await applyLocale('fr');
 
 			expect(i18n.baseText('generic.save')).toBe('Enregistrer');
+		});
+
+		it('shows the bundled language of a built-in locale', async () => {
+			useSettingsStore().settings.availableLocales = [{ code: 'en' }];
+
+			await applyLocale('zh-CN');
+
+			expect(fetchMock).not.toHaveBeenCalled();
+			expect(i18n.baseText('generic.save')).toBe('保存');
 		});
 
 		it.each([
